@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-"""LGD-DP2 D05 fit prototype. PCB top is Z=0, front is negative Y. All units mm."""
+"""LGD-DP2 D06 fit prototype. PCB top is Z=0, front is negative Y. All units mm."""
 from pathlib import Path
 import sys
 import cadquery as cq
@@ -76,33 +76,28 @@ sx, sy = marks["SW6"]
 lid = lid.cut(box(sx+3, sy, 5, 5.8, -2, 3.2))
 ports.extend([box(sx, sy, 2.8, 6.7, 0, 1.4),
               box(sx+2.2, sy, 1.6, 3.1, .1, 1.4)])
-# Recessed legends and direction arrows. No font files are distributed.
+# Recessed functional legends. No font files are distributed.
 def legend(x, y, text, size):
     return WP("XY").text(text, size, 1, font="Arial", combine=True).translate((x, -y, 11.05))
 
 
-for x, y, text, size in [(25.75, 8, "IN 1", 3.2), (47, 8, "IN 2", 3.2),
+for x, y, text, size in [(25.75, 8, "IN 1", 2.6), (47, 8, "IN 2", 2.6),
                          (53, 25.2, "RS-485", 2.3), (55, 28.5, "B -", 2),
                          (55, 32, "A +", 2), (55, 35.5, "COM", 2),
                          (57, 20.65, "120R", 2.4), (63, 17.6, "ON", 2.1),
                          (63, 23.2, "OFF", 2.1), (9, 29.25, "OUT", 3), (9, 68, "USB", 2.8),
-                         (32, 22, "LGD-DP2", 2.4), (32, 28, "LINK GATE", 4.2), (32, 33, "D U O", 2.8),
                          (47, 64, "RST", 2.4), (47, 73, "BOOT", 2.4)]:
     lid = lid.cut(legend(x, y, text, size))
-for x, y, angle in [(25.75, 3, 0), (47, 3, 0), (2.5, 29.25, -90)]:
-    arrow = WP("XY").polyline([(-1.65, 1), (1.65, 1), (0, -1)]).close().extrude(1)
-    lid = lid.cut(arrow.rotate((0, 0, 0), (0, 0, 1), angle).translate((x, -y, 11.05)))
 for ref in ("SW4", "SW5"):
     lid = lid.cut(pin(*marks[ref], 1.1, 8, 13))
 
-for y, caption in [(29, "LINK GATE DUO"), (34, "LGD-DP2"), (40, "REV D05   /   5V DC   1A MIN"),
-                   (46, "Designed by Hyunoh Ryu")]:
-    mark = WP("XY").text(caption, 2.9, .6, font="Arial", combine=True)
-    base = base.cut(mark.rotate((0,0,0), (0,1,0), 180).translate((33, -y, Z+.4)))
+# Keep the supply rating on the underside and leave the rest blank.
+rating = WP("XY").text("5V DC   1A MIN", 2.5, .6, font="Arial", combine=True)
+base = base.cut(rating.rotate((0,0,0), (0,1,0), 180).translate((33, -69, Z+.4)))
 parts = {"base": base}
-for i, name in enumerate(("IN 1", "IN 2", "OFF"), 1):
+for i, name in enumerate(("1", "2", "OFF"), 1):
     x, y = marks[f"SW{i}"]
-    lid = lid.cut(pin(x, y, 3.85, 8, 13)).cut(legend(x, y+8, name, 3))
+    lid = lid.cut(pin(x, y, 3.85, 8, 13)).cut(legend(x, y+8, name, 2.5))
     lid = lid.cut(pin(*marks[f"LED{i}"], 1.3, 8, 13))
     # Captive flange, nominal actuator at 1.50. No preload spring.
     cap = pin(x, y, 1.45, 1.5, 7.4).union(pin(x, y, 4.5, 7.2, 8.3))
@@ -119,10 +114,11 @@ for key, solid in parts.items():
 clear(base, lid, "seam")
 
 assembly = cq.Assembly(name="Link Gate Duo LGD-DP2")
+colors = {"base": (.12, .14, .16), "lid": (.72, .73, .71), "key3": (.36, .39, .4)}
 for key, solid in parts.items():
     if len(solid.solids().vals()) != 1 or not solid.val().isValid():
         raise ValueError(key)
-    assembly.add(solid, name=key, color=cq.Color("teal" if key.startswith("key") else "gray"))
+    assembly.add(solid, name=key, color=cq.Color(*colors.get(key, (.16, .19, .2))))
     path = ROOT / (key+".stl")
     # Put the flat outside face on the bed for the lid and keys.
     oriented = solid if key == "base" else solid.rotate((0,0,0), (1,0,0), 180)
@@ -132,7 +128,10 @@ for key, solid in parts.items():
     if not mesh.is_volume:
         raise ValueError(key+" STL")
     print(key, mesh.extents, round(mesh.volume, 1), "mm3")
-assembly.export(str(ROOT / "duo.step"))
+step = ROOT / "duo.step"
+assembly.export(str(step))
+# Normalize Open CASCADE line endings before validating the exported assembly.
+step.write_bytes(b"".join(row.rstrip() + b"\n" for row in step.read_bytes().splitlines()))
 loaded = cq.importers.importStep(str(ROOT / "duo.step"))
 if len(loaded.solids().vals()) != 5 or not loaded.val().isValid():
     raise ValueError("STEP round trip")

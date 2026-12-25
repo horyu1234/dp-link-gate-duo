@@ -10,11 +10,11 @@
 | **PCB 앞면** | **PCB 뒷면** |
 | ![PCB 앞면](docs/duo/pcb-top.png) | ![PCB 뒷면](docs/duo/pcb-bottom.png) |
 
-LGD-DP2 REV D05 · 케이스와 부품 실장 전 PCB의 설계 렌더링 / CAD renders of the enclosure and bare PCB
+LGD-DP2 REV D06 · 케이스와 부품 실장 전 PCB의 설계 렌더링 / CAD renders of the enclosure and bare PCB
 
-> [D05 변경 사항과 남은 제작 조건](docs/duo/revision-d05.md) · HPD 개방과 AP63203 벅을 유지합니다.
+> [D06 변경 사항과 남은 제작 조건](docs/duo/revision-d06.md) · HPD 개방과 AP63203 벅을 유지합니다.
 >
-> **Link Gate Duo · LGD-DP2 · REV D05 · [KiCad 회로도](duo/link-gate-duo.kicad_sch)** — DP 2:1 MUX, 독립 HPD 게이트, ESP32-C3와 USB-C 전원·다운로드 회로를 포함합니다. [전체 배선](docs/duo/wiring.md), [후보 BOM](docs/duo/bom.csv), [풋프린트 검증](docs/duo/footprints.md)을 확인하세요. [4층 PCB](duo/link-gate-duo.kicad_pcb)의 배치·배선과 [정적 검사](docs/duo/pcb.md)를 마쳤습니다. 제작 검토와 실물 시험은 남아 있으며 펌웨어는 포함하지 않습니다. 루트 프로젝트와 발주 기록은 기존 1:1 보드용입니다.
+> **Link Gate Duo · LGD-DP2 · REV D06 · [KiCad 회로도](duo/link-gate-duo.kicad_sch)** — DP 2:1 MUX, 독립 HPD 게이트, ESP32-C3와 USB-C 전원·다운로드 회로를 포함합니다. [전체 배선](docs/duo/wiring.md), [후보 BOM](docs/duo/bom.csv), [풋프린트 검증](docs/duo/footprints.md)을 확인하세요. [4층 PCB](duo/link-gate-duo.kicad_pcb)의 배치·배선과 [정적 검사](docs/duo/pcb.md)를 마쳤습니다. 제작 검토와 실물 시험은 남아 있으며 펌웨어는 포함하지 않습니다. 루트 프로젝트와 발주 기록은 기존 1:1 보드용입니다.
 
 66×80mm 보드 오른쪽에 [비절연 RS-485 나사 단자대](docs/duo/control-options.md)와 120Ω 종단 스위치를 배치했습니다. 버스 끝에서 별도 종단이 없을 때만 SW6을 켭니다. Modbus RTU 펌웨어는 미구현입니다. DP 입력 두 개는 후면, 모니터 출력은 왼쪽입니다. [케이스 STEP·STL과 조립 안내](mechanical/README.md), [케이스 기준 도면](docs/duo/enclosure.dxf)과 [4K 60Hz 필수 시험](docs/duo/validation.md)을 확인하세요. 실물 성능은 아직 검증하지 않았습니다.
 

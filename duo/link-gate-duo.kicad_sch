@@ -6,8 +6,8 @@
 	(paper "User" 594 520)
 	(title_block
 		(title "Link Gate Duo / LGD-DP2 / 2:1 Video Switch + RS-485")
-		(date "2026-12-25")
-		(rev "D05")
+		(date "2026-12-26")
+		(rev "D06")
 		(company "Hyunoh Ryu")
 	)
 	(lib_symbols
@@ -4327,14 +4327,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Management:TPS22917DBV"
+		(symbol "Power_Management:TPS22810DBV"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -6.35 6.35 0)
+			(property "Reference" "U2"
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4343,8 +4343,8 @@
 					)
 				)
 			)
-			(property "Value" "TPS22917DBV"
-				(at 2.54 6.35 0)
+			(property "Value" "TPS22810DBV"
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4354,7 +4354,7 @@
 				)
 			)
 			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-				(at 0 12.7 0)
+				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -4364,18 +4364,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps22917.pdf"
-				(at 1.27 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "1V to 5.5V, 2A, 80mΩ Ultra-Low Leakage Load Switch, SOT23-6"
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps22810.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4386,7 +4375,18 @@
 					)
 				)
 			)
-			(property "ki_keywords" "high-side power distribution switch"
+			(property "Description" "2.7..18V, 2A, 79mohms On-Resistance Load Switch With Thermal Protection, SOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "thermal-protection QOD quick-output-discharge"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4408,7 +4408,7 @@
 					)
 				)
 			)
-			(symbol "TPS22917DBV_0_1"
+			(symbol "TPS22810DBV_1_1"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -4420,8 +4420,6 @@
 						(type background)
 					)
 				)
-			)
-			(symbol "TPS22917DBV_1_1"
 				(pin power_in line
 					(at -10.16 2.54 0)
 					(length 2.54)
@@ -4459,9 +4457,9 @@
 					)
 				)
 				(pin input line
-					(at -10.16 -2.54 0)
+					(at -10.16 0 0)
 					(length 2.54)
-					(name "ON"
+					(name "EN/UVLO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4477,7 +4475,7 @@
 					)
 				)
 				(pin output line
-					(at -10.16 0 0)
+					(at 10.16 -2.54 180)
 					(length 2.54)
 					(name "CT"
 						(effects
@@ -4495,7 +4493,7 @@
 					)
 				)
 				(pin open_collector line
-					(at 10.16 -2.54 180)
+					(at 10.16 0 180)
 					(length 2.54)
 					(name "QOD"
 						(effects
@@ -5892,7 +5890,7 @@
 		)
 		(uuid "0db29331-fc07-4248-8599-4c209c80ff16")
 	)
-	(text "Pins 13, 14 and 19 held open pending review. Pin 20 always NC."
+	(text "13/14: 1M each to GND. 19: GND. 20: NC."
 		(exclude_from_sim no)
 		(at 274.32 160.02 0)
 		(effects
@@ -6068,7 +6066,7 @@
 		)
 		(uuid "85a55086-8271-47b4-abef-103c50266477")
 	)
-	(text "D05    ENGINEERING DRAFT    /    NOT FOR FABRICATION"
+	(text "D06    ENGINEERING DRAFT    /    NOT FOR FABRICATION"
 		(exclude_from_sim no)
 		(at 106.68 25.4 0)
 		(effects
@@ -6145,7 +6143,7 @@
 		)
 		(uuid "b6e6d87a-d37e-472c-bfdc-c1342a39b9a6")
 	)
-	(text "V5 SOFT START    /    CT to VIN"
+	(text "V5 SOFT START    /    CT to GND"
 		(exclude_from_sim no)
 		(at 229.87 40.64 0)
 		(effects
@@ -6194,16 +6192,8 @@
 		(uuid "0afd81e5-4635-44d4-9ded-cd51254737d1")
 	)
 	(no_connect
-		(at 60.96 201.93)
-		(uuid "1c4223e9-7049-46f4-a18c-6511885473be")
-	)
-	(no_connect
 		(at 218.44 119.38)
 		(uuid "1f2b0f92-4cbd-44fe-8520-66331891ed38")
-	)
-	(no_connect
-		(at 346.71 74.93)
-		(uuid "1f7a6a64-39f3-49d9-9074-4776d8ce17b6")
 	)
 	(no_connect
 		(at 218.44 99.06)
@@ -6218,7 +6208,7 @@
 		(uuid "4a3e6dfb-af5b-44c4-818d-2fa0fdb0d9c6")
 	)
 	(no_connect
-		(at 266.7 66.04)
+		(at 266.7 63.5)
 		(uuid "4b2de2f1-d3b1-4b83-bb4d-6698ef531d3a")
 	)
 	(no_connect
@@ -6234,10 +6224,6 @@
 		(uuid "687d350d-0b3e-48ec-858a-e6a2f18e4d54")
 	)
 	(no_connect
-		(at 60.96 71.12)
-		(uuid "68ae46a7-78a0-4f33-a877-dfdca6eeacf0")
-	)
-	(no_connect
 		(at 59.69 317.5)
 		(uuid "68cd5cd1-de99-4f3b-a13b-5dd3a9aa325d")
 	)
@@ -6250,10 +6236,6 @@
 		(uuid "813dabb7-8cd6-4d23-853b-1e7cd3f165bf")
 	)
 	(no_connect
-		(at 60.96 220.98)
-		(uuid "87bc8ae1-e1d2-4f94-ab32-1b714b08fd4a")
-	)
-	(no_connect
 		(at 60.96 224.79)
 		(uuid "8e749abe-78d5-49eb-92a7-7ef28063998a")
 	)
@@ -6264,18 +6246,6 @@
 	(no_connect
 		(at 278.13 370.84)
 		(uuid "92dab24d-6875-452c-9302-a24059577edc")
-	)
-	(no_connect
-		(at 60.96 74.93)
-		(uuid "9883de68-0032-46d9-a068-0c32a8baa70c")
-	)
-	(no_connect
-		(at 60.96 198.12)
-		(uuid "9ce1631c-9b0c-4a65-80b4-4d0073a789bc")
-	)
-	(no_connect
-		(at 346.71 93.98)
-		(uuid "a5cb0b8d-b030-422f-827a-f45d0418d66b")
 	)
 	(no_connect
 		(at 254 240.03)
@@ -6300,14 +6270,6 @@
 	(no_connect
 		(at 218.44 114.3)
 		(uuid "d2bf6526-d627-410e-a83c-19e0c8b9ee0b")
-	)
-	(no_connect
-		(at 346.71 71.12)
-		(uuid "e047203d-9139-4b5c-ba27-f386d897daf3")
-	)
-	(no_connect
-		(at 60.96 93.98)
-		(uuid "f8e5a6d2-0fc3-47cf-9185-c720edd79fbd")
 	)
 	(wire
 		(pts
@@ -9139,6 +9101,16 @@
 		)
 		(uuid "0bf4ad64-c4b0-4c6c-a945-44774fa643be")
 	)
+	(label "A_CFG1"
+		(at 101.6 59.69 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "0d3dcee6-4f16-5a9e-9f18-827a63a1262d")
+	)
 	(label "V3V3"
 		(at 223.52 133.35 0)
 		(effects
@@ -9589,6 +9561,16 @@
 		)
 		(uuid "28c25340-e269-463b-859d-806594b6ddb5")
 	)
+	(label "SEL_RC"
+		(at 127 143.51 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "28d4b4d0-83a2-55c8-8cb7-56ff83bae036")
+	)
 	(label "SEL_B"
 		(at 149.86 219.71 0)
 		(effects
@@ -9809,7 +9791,7 @@
 		)
 		(uuid "3576d2ef-fe54-443b-baaa-a3ae795557ce")
 	)
-	(label "SEL_B"
+	(label "SEL_RC"
 		(at 157.48 151.13 180)
 		(effects
 			(font
@@ -9868,6 +9850,16 @@
 			(justify right bottom)
 		)
 		(uuid "39a2990b-001b-47c2-bceb-2d83b690fe96")
+	)
+	(label "C_CFG2"
+		(at 127 110.49 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "3aac9dd5-c667-5996-8da1-390cf31ae44a")
 	)
 	(label "B_ML3_P"
 		(at 430.53 449.58 180)
@@ -9980,6 +9972,16 @@
 		(uuid "41cbf9c6-f427-4400-9497-6b918a4ee6a3")
 	)
 	(label "GND"
+		(at 127 135.89 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "41f2bfab-1b8f-5300-b84c-efafea97d8d5")
+	)
+	(label "GND"
 		(at 223.52 148.59 0)
 		(effects
 			(font
@@ -10038,6 +10040,16 @@
 			(justify right bottom)
 		)
 		(uuid "476f7d96-074d-44de-9a55-9877fe77bd15")
+	)
+	(label "SEL_B"
+		(at 101.6 135.89 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "49518307-671f-571c-abed-02477226c560")
 	)
 	(label "GND"
 		(at 508 59.69 180)
@@ -10238,6 +10250,16 @@
 			(justify right bottom)
 		)
 		(uuid "559adc51-d62c-4199-91dc-c296c7ca2136")
+	)
+	(label "C_CFG1"
+		(at 346.71 71.12 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "56379c79-d789-5be6-9ae8-1a28d15f6fac")
 	)
 	(label "B_ML0_P"
 		(at 66.04 152.4 0)
@@ -10499,6 +10521,16 @@
 		)
 		(uuid "64acd0a1-8da9-49e5-a539-cec267315295")
 	)
+	(label "C_CFG2"
+		(at 346.71 74.93 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "64b37470-5c3d-5d21-985a-9e1baba1385d")
+	)
 	(label "GND"
 		(at 223.52 140.97 0)
 		(effects
@@ -10530,6 +10562,36 @@
 		(uuid "66f59b70-976e-41e3-a442-636b16b6df29")
 	)
 	(label "GND"
+		(at 101.6 92.71 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "678099dc-becc-539b-93e4-947fe189881b")
+	)
+	(label "B_CFG1"
+		(at 101.6 85.09 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "6832aeea-fd28-5406-96e6-3627201e947f")
+	)
+	(label "GND"
+		(at 60.96 93.98 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "68743573-e42f-5556-b80a-2806823397e7")
+	)
+	(label "GND"
 		(at 373.38 468.63 0)
 		(effects
 			(font
@@ -10558,6 +10620,26 @@
 			(justify right bottom)
 		)
 		(uuid "6a614b8d-f2ff-4d28-b575-123e25363473")
+	)
+	(label "SEL_RC"
+		(at 101.6 143.51 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "6a9a402a-76a4-5dfe-b712-d69208dd48a5")
+	)
+	(label "GND"
+		(at 101.6 67.31 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "6b94f311-13e2-5a44-8c7a-2a1887a9cbec")
 	)
 	(label "BUCK_SW"
 		(at 273.05 327.66 180)
@@ -10759,7 +10841,7 @@
 		)
 		(uuid "7bae3bf2-7e8d-4c02-8ae5-97ed39d829e6")
 	)
-	(label "SEL_B"
+	(label "SEL_RC"
 		(at 185.42 213.36 180)
 		(effects
 			(font
@@ -10838,6 +10920,16 @@
 			(justify left bottom)
 		)
 		(uuid "82d75738-a174-4238-884e-05d844bc56d5")
+	)
+	(label "B_CFG2"
+		(at 60.96 201.93 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "82e7cdc7-17e1-5442-bc08-f1b913f3ba47")
 	)
 	(label "MUX_EN"
 		(at 435.61 48.26 180)
@@ -10939,6 +11031,16 @@
 		)
 		(uuid "8b95fa62-343a-4b42-821a-ab393eb297cf")
 	)
+	(label "B_CFG1"
+		(at 60.96 198.12 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "8bfa7437-f49c-5e14-a254-a9605ab8e61f")
+	)
 	(label "AN_OFF"
 		(at 563.88 184.15 0)
 		(effects
@@ -10968,6 +11070,16 @@
 			(justify left bottom)
 		)
 		(uuid "8eda5595-b120-42cb-a863-22e515a0580a")
+	)
+	(label "GND"
+		(at 127 67.31 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "8f0bfc79-e205-50b5-8357-47027840faec")
 	)
 	(label "GND"
 		(at 438.15 487.68 0)
@@ -11219,7 +11331,7 @@
 		)
 		(uuid "a4fe0ccb-2399-4f0c-aea4-5da3b7274469")
 	)
-	(label "V5"
+	(label "GND"
 		(at 270.51 90.17 180)
 		(effects
 			(font
@@ -11340,7 +11452,7 @@
 		(uuid "adbd2dbf-90c9-4a1c-a42a-462afea82bdf")
 	)
 	(label "V5"
-		(at 246.38 66.04 180)
+		(at 246.38 63.5 180)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -11489,6 +11601,16 @@
 		)
 		(uuid "b61254a0-e79b-47ce-afce-c373ed222bc8")
 	)
+	(label "A_CFG1"
+		(at 60.96 71.12 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "b62ca170-739a-54ca-98c3-29acd1159ee8")
+	)
 	(label "V3V3"
 		(at 549.91 59.69 180)
 		(effects
@@ -11538,6 +11660,16 @@
 			(justify left bottom)
 		)
 		(uuid "b9f8bbea-9511-4307-987b-518d3e81ef5f")
+	)
+	(label "A_CFG2"
+		(at 60.96 74.93 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb89230d-c22f-5800-90e9-091fe9a7b5d2")
 	)
 	(label "GND"
 		(at 243.84 430.53 0)
@@ -11629,6 +11761,16 @@
 		)
 		(uuid "bebd76b4-4069-4758-a764-f9c32c2cbf9d")
 	)
+	(label "GND"
+		(at 127 118.11 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "c045fdd9-389a-5efa-8d4e-ae302669eddb")
+	)
 	(label "B_ML1_P"
 		(at 66.04 163.83 0)
 		(effects
@@ -11670,14 +11812,24 @@
 		(uuid "c5e365fa-6151-4526-ba91-8ca6e7d2d82b")
 	)
 	(label "SLEW"
-		(at 246.38 63.5 180)
+		(at 266.7 66.04 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "c688d794-2902-4dec-ad7f-fccb7df1b71d")
+	)
+	(label "C_CFG1"
+		(at 101.6 110.49 180)
 		(effects
 			(font
 				(size 1.016 1.016)
 			)
 			(justify right bottom)
 		)
-		(uuid "c688d794-2902-4dec-ad7f-fccb7df1b71d")
+		(uuid "c6b1bba5-15f4-5262-9db2-3f4bce9d0fdf")
 	)
 	(label "A_HPD"
 		(at 314.96 372.11 180)
@@ -11708,6 +11860,16 @@
 			(justify left bottom)
 		)
 		(uuid "c824f365-930f-4c60-8d5a-6f71a8bc3c05")
+	)
+	(label "GND"
+		(at 101.6 118.11 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "c925492c-8f1e-5e86-bdf1-38bfab669af8")
 	)
 	(label "GND"
 		(at 114.3 449.58 0)
@@ -11759,6 +11921,16 @@
 		)
 		(uuid "ce0a2db2-b3ce-4196-b149-cd0ca563ffe4")
 	)
+	(label "B_CFG2"
+		(at 127 85.09 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "ce10de35-55ff-55dc-9147-6b72b35b5909")
+	)
 	(label "GND"
 		(at 223.52 156.21 0)
 		(effects
@@ -11788,6 +11960,26 @@
 			(justify right bottom)
 		)
 		(uuid "d4ad2580-4bf8-4e13-89fe-f24fe69d7ca6")
+	)
+	(label "GND"
+		(at 60.96 220.98 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "d4ec8423-bd67-5c7a-b833-9785a87d0b76")
+	)
+	(label "A_CFG2"
+		(at 127 59.69 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "d563700e-becb-5cea-b704-3adbbbcea05a")
 	)
 	(label "RS_B"
 		(at 541.02 364.49 180)
@@ -11908,6 +12100,16 @@
 			(justify left bottom)
 		)
 		(uuid "dee8685c-688d-4d2a-9d4c-5caa0b2f1304")
+	)
+	(label "GND"
+		(at 127 92.71 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "df99baf6-2e3a-5adf-a436-f6ed65d1d9db")
 	)
 	(label "C_ML3_N"
 		(at 495.3 468.63 180)
@@ -12188,6 +12390,16 @@
 			(justify right bottom)
 		)
 		(uuid "f17b6983-66c4-4a30-8f1f-c0c708954c77")
+	)
+	(label "GND"
+		(at 346.71 93.98 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "f1874daa-84ef-5662-af5d-f2539946907d")
 	)
 	(label "KEY1"
 		(at 171.45 487.68 180)
@@ -13403,6 +13615,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 127 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "129077ba-f55b-51f3-946c-4651aba50365")
+		(property "Reference" "R27"
+			(at 133.35 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 133.35 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 127 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C22935"
+			(at 127 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1004T5E"
+			(at 127 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 127 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94a0f90f-85b7-59eb-99e5-5171fd50b175")
+		)
+		(pin "2"
+			(uuid "7c988b79-8245-5c07-bb19-7bfaa07eb2fb")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 511.81 38.1 0)
 		(unit 1)
@@ -14262,6 +14585,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 101.6 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a937042-c165-5f20-a272-20861c05a3f7")
+		(property "Reference" "R28"
+			(at 107.95 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 107.95 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C21190"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "634adb13-d367-5757-8096-a7275dbff358")
+		)
+		(pin "2"
+			(uuid "172d96c2-f886-5515-9d32-4c3e8855605d")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -15686,6 +16120,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "D19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 101.6 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a67da89-5521-5727-8d6e-7559ef7f2cc8")
+		(property "Reference" "R24"
+			(at 107.95 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 107.95 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C22935"
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1004T5E"
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 101.6 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "800e9c75-bdbf-5040-b4f3-f9d979a22ad9")
+		)
+		(pin "2"
+			(uuid "6ceeb276-e194-56c4-9148-a7f44d6c3c58")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -17174,6 +17719,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 101.6 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "662244a8-249f-53eb-85b9-4a7fd4af3695")
+		(property "Reference" "R26"
+			(at 107.95 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 107.95 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 101.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C22935"
+			(at 101.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1004T5E"
+			(at 101.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 101.6 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41634210-6612-5d1c-bda9-79dd7258e3d1")
+		)
+		(pin "2"
+			(uuid "b3264d1b-8d6d-5719-adf9-02be57a6493f")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_TVS")
 		(at 240.03 487.68 0)
 		(unit 1)
@@ -18185,7 +18841,118 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Management:TPS22917DBV")
+		(lib_id "Device:R")
+		(at 101.6 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7edda31b-a46b-58a9-9043-84d4ed58d277")
+		(property "Reference" "R22"
+			(at 107.95 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 107.95 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C22935"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1004T5E"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 101.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11e58f51-3276-50cb-963e-f525fc3e975a")
+		)
+		(pin "2"
+			(uuid "12d918a1-90d4-58e7-9021-70065c264c3f")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Management:TPS22810DBV")
 		(at 256.54 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -18205,7 +18972,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS22917DBVR"
+		(property "Value" "TPS22810DBVR"
 			(at 256.54 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18226,7 +18993,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps22917.pdf"
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps22810.pdf"
 			(at 256.54 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -18247,7 +19014,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2681320"
+		(property "LCSC Part" "C205990"
 			(at 256.54 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -18258,7 +19025,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS22917DBVR"
+		(property "MPN" "TPS22810DBVR"
 			(at 256.54 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -19448,6 +20215,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 127 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96518b3c-038e-5e2c-b02b-0157c8932d57")
+		(property "Reference" "R25"
+			(at 133.35 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 133.35 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C22935"
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1004T5E"
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 127 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee3472cd-000a-52f1-975c-d51dd8576a2d")
+		)
+		(pin "2"
+			(uuid "63ab17a4-eab9-5dfe-aff0-2ad76846f0c4")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -20684,6 +21562,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 127 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "adfa82ba-643f-5cf8-8bbd-5ddba7d2de0d")
+		(property "Reference" "C15"
+			(at 133.35 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "1n"
+			(at 133.35 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 133.35 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1636"
+			(at 127 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603CG102J500NT"
+			(at 127 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 127 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "985ea5db-3fcf-51a3-a694-c7936c21e1e0")
+		)
+		(pin "2"
+			(uuid "9eaa73db-f19e-5f75-8aee-86e45a0e2dac")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 288.29 198.12 0)
 		(unit 1)
@@ -21112,7 +22101,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "1k"
 			(at 237.49 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21154,7 +22143,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C25804"
+		(property "LCSC Part" "C21190"
 			(at 231.14 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -21165,7 +22154,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0603WAF1001T5E"
 			(at 231.14 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -22726,7 +23715,7 @@
 				)
 			)
 		)
-		(property "Value" "1n"
+		(property "Value" "27n"
 			(at 276.86 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22768,7 +23757,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C1636"
+		(property "LCSC Part" "C107086"
 			(at 270.51 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -22779,7 +23768,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603CG102J500NT"
+		(property "MPN" "CC0603KRX7R9BB273"
 			(at 270.51 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -22790,7 +23779,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "Manufacturer" "YAGEO"
 			(at 270.51 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -23627,6 +24616,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 127 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f18452f0-a7f2-58d3-9c50-c6bc19adf0e1")
+		(property "Reference" "R23"
+			(at 133.35 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 133.35 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 127 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C22935"
+			(at 127 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1004T5E"
+			(at 127 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 127 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18281c88-fef8-549a-97ae-1c4af9710ef0")
+		)
+		(pin "2"
+			(uuid "f93eceb4-6bee-5570-affc-8df5b3b23328")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "R23")
 					(unit 1)
 				)
 			)

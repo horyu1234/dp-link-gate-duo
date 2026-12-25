@@ -5,7 +5,7 @@
  (constraint via_count (max 0)))
 (rule "U1 ZXH local pad escape"
  (condition "A.Type == 'Pad' && A.memberOfFootprint('U1') && B.Type == 'Track'")
- (constraint clearance (min 0.08mm)))
+ (constraint clearance (min 0.10mm)))
 (rule "Main Link matched pairs"
  (condition "A.NetName == '/*_ML?_?'")
  (constraint length (max 25mm))

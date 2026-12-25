@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "D05"
+      "sch_revision": "D06"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -631,6 +631,10 @@
       {
         "netclass": "Signal",
         "pattern": "/SEL_B"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "/SEL_RC"
       },
       {
         "netclass": "Signal",

@@ -1,4 +1,4 @@
-# Link Gate Duo · LGD-DP2 · REV D05 · 외부 제어 — RS-485 + Modbus RTU
+# Link Gate Duo · LGD-DP2 · REV D06 · 외부 제어 — RS-485 + Modbus RTU
 
 선정한 회로는 **비절연 2선식 반이중 + 공통선**이다. [배선표](wiring.md)와 [케이스](../../mechanical/README.md)에 반영했다. 아래 명령 형식은 펌웨어 구현과 상호운용 시험을 위한 초안이다. 현재 펌웨어는 없다.
 

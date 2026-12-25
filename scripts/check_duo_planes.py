@@ -8,8 +8,39 @@ from pathlib import Path
 import pcbnew as pcb
 
 
+def check_fanout(board):
+    """Check the actual F.Cu segments, including pad pairs omitted by DRC deduplication."""
+    chip = board.FindFootprintByReference('U1')
+    pads = list(chip.Pads())
+    if len(pads) != 50 or chip.GetLocalSolderMaskMargin() != pcb.FromMM(.01):
+        raise SystemExit('Review U1 ball count and mask expansion')
+    tracks = [t for t in board.GetTracks()
+              if not isinstance(t, pcb.PCB_VIA) and t.GetLayer() == pcb.F_Cu]
+    gap = math.inf
+    for pad in pads:
+        if (pad.GetShape() != pcb.PAD_SHAPE_CIRCLE or pad.GetSize().x != pcb.FromMM(.22)
+                or pad.GetSize().y != pcb.FromMM(.22)):
+            raise SystemExit('Review U1 land geometry')
+        x, y = pad.GetPosition()
+        for t in tracks:
+            if t.GetNetCode() == pad.GetNetCode():
+                continue
+            u, v = t.GetStart()
+            dx, dy = t.GetEnd().x - u, t.GetEnd().y - v
+            projection = ((x-u)*dx + (y-v)*dy) / max(1, dx*dx + dy*dy)
+            fraction = min(1, max(0, projection))
+            distance = math.hypot(x-u-fraction*dx, y-v-fraction*dy)
+            gap = min(gap, distance - (pad.GetSize().x + t.GetWidth())/2)
+    opening_gap = gap - chip.GetLocalSolderMaskMargin()
+    if round(gap) < pcb.FromMM(.10) or round(opening_gap) < pcb.FromMM(.09):
+        raise SystemExit('U1 pad or mask opening too close to adjacent trace')
+    print('U1 minimum copper / mask clearance (mm):', pcb.ToMM(round(gap)),
+          pcb.ToMM(round(opening_gap)))
+
+
 def main():
     board = pcb.LoadBoard(str(Path(__file__).resolve().parents[1] / 'duo/link-gate-duo.kicad_pcb'))
+    check_fanout(board)
     planes = {z.GetLayer(): z.GetFilledPolysList(z.GetLayer())
               for z in board.Zones() if z.GetNetname() == '/GND'}
     reference = {pcb.F_Cu: pcb.In1_Cu, pcb.B_Cu: pcb.In2_Cu}

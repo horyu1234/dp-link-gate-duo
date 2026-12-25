@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: AGPL-3.0-only
-"""Check the D05 pin map, assembly table and ERC with KiCad 10."""
+"""Check the D06 pin map, assembly table and ERC with KiCad 10."""
 import csv
 import json
 import subprocess
@@ -31,11 +31,13 @@ def expected_pins():
         data = pairs[:8] if i < 2 else pairs[7::-1]
         lanes = [f'{data[j]} GND {data[j+1]}' for j in range(0, 8, 2)]
         assign(f'J{i+1}', ' '.join(lanes) +
-               f' - - {pairs[8]} GND {pairs[9]} {hpd} - - GND GND GND GND')
+               f' {port}_CFG1 {port}_CFG2 {pairs[8]} GND {pairs[9]} {hpd} GND - GND GND GND GND')
+        for j in range(2):
+            assign(f'R{22+2*i+j}', f'{port}_CFG{j+1} GND')
         assign(f'D{i+2}', f'- - {pairs[8]} GND {pairs[9]}')
         assign(f'D{i+6}', hpd + ' GND')
     for net, group in [('V3V3', 'A2 J4'), ('GND', 'B3 C8 G2 G8 H4 H7 C2'),
-                       ('-', 'H8 J8 H5 J5 J3 J7'), ('MUX_EN', 'B7'), ('SEL_B', 'A1')]:
+                       ('-', 'H8 J8 H5 J5 J3 J7'), ('MUX_EN', 'B7'), ('SEL_RC', 'A1')]:
         for ball in group.split():
             pins['U1.' + ball] = net
     assign('U2', 'HPD_LED GND C_HPD MON_HPD')
@@ -45,10 +47,12 @@ def expected_pins():
     assign('U3', 'V3V3 EN LED1 LED2 LED_OFF KEY1 STRAP8 BOOT GND KEY2 MB_RX '
                  'OFF_IN USB_DM_M USB_DP_M HPD_EN STRAP2 SEL_B MUX_EN GND')
     assign('U4', 'V3V3 V5_SW V5_SW GND BUCK_SW BST')
+    assign('R28', 'SEL_B SEL_RC')
+    assign('C15', 'GND SEL_RC')
     assign('R21', 'KEY_OFF OFF_IN')
     assign('U6', 'V5 GND V5 SLEW - V5_SW')
     assign('C13', 'V5 GND')
-    assign('C14', 'V5 SLEW')
+    assign('C14', 'GND SLEW')
     for i, signal in enumerate('CC1 CC2 KEY1 KEY2 KEY_OFF BOOT EN'.split(), 33):
         assign(f'D{i}', signal + ' GND')
     assign('J4', 'V3V3 GND SEL_B MUX_EN')
@@ -70,7 +74,7 @@ def expected_pins():
     for i, net in enumerate('AN1 AN2 AN_OFF'.split(), 1):
         assign(f'LED{i}', 'GND ' + net)
     for i, nets in enumerate([
-        'SEL_B GND', 'MUX_EN GND', 'EN V3V3', 'STRAP2 V3V3', 'STRAP8 V3V3',
+        'SEL_RC GND', 'MUX_EN GND', 'EN V3V3', 'STRAP2 V3V3', 'STRAP8 V3V3',
         'BOOT V3V3', 'KEY1 V3V3', 'KEY2 V3V3', 'KEY_OFF V3V3', 'LED1 AN1',
         'LED2 AN2', 'LED_OFF AN_OFF', 'HPD_EN GND', 'CC1 GND', 'CC2 GND',
         'USB_DM USB_DM_M', 'USB_DP USB_DP_M'

@@ -1,8 +1,8 @@
-# Link Gate Duo · LGD-DP2 · REV D05 · 2:1 스위치와 전원·제어부
+# Link Gate Duo · LGD-DP2 · REV D06 · 2:1 스위치와 전원·제어부
 
-2026-12-25 · [KiCad 프로젝트](../../duo/link-gate-duo.kicad_pro) · [단일 루트 회로도](../../duo/link-gate-duo.kicad_sch) · [전용 심볼](../../duo/Duo.kicad_sym) · [시험 계획](validation.md)
+2026-12-26 · [KiCad 프로젝트](../../duo/link-gate-duo.kicad_pro) · [단일 루트 회로도](../../duo/link-gate-duo.kicad_sch) · [전용 심볼](../../duo/Duo.kicad_sym) · [시험 계획](validation.md)
 
-**연결 검토용 초안이다.** J1과 J2는 각각 PC 1과 PC 2 입력, J3는 모니터 출력이다. **D01과 달리 J4와 TP1~TP9는 뒷면 관측 전용이다. J4에 전원이나 외부 GPIO를 연결하지 않는다.** J5가 USB-C 전원과 데이터 입력이다. 기존 1:1 보드와 부품 번호를 공유하지 않는다. 105개 위치의 [후보 BOM](bom.csv)과 [랜드 검토 기록](footprints.md)이 있다. J4와 TP1~TP9는 DNP다. [패드별 넷과 측정 위치](pcb.md#뒷면-디버깅-패드)를 참고한다.
+**연결 검토용 초안이다.** J1과 J2는 각각 PC 1과 PC 2 입력, J3는 모니터 출력이다. **D01과 달리 J4와 TP1~TP9는 뒷면 관측 전용이다. J4에 전원이나 외부 GPIO를 연결하지 않는다.** J5가 USB-C 전원과 데이터 입력이다. 기존 1:1 보드와 부품 번호를 공유하지 않는다. 113개 위치의 [후보 BOM](bom.csv)과 [랜드 검토 기록](footprints.md)이 있다. J4와 TP1~TP9는 DNP다. [패드별 넷과 측정 위치](pcb.md#뒷면-디버깅-패드)를 참고한다.
 
 ## DP 포트와 U1 HD3SS214ZXHR
 
@@ -18,7 +18,7 @@
 | HPD | 18 | J2 | H3 | J1 | U2.3 → U2.4 → 18 |
 
 - 각 커넥터 2/5/8/11/16과 실드 21~24는 공통 GND다. DP_PWR 20은 각각 NC다.
-- **CONFIG 13/14 및 RETURN 19의 NC 표시는 잠정 조치다.** 두 PC의 해당 핀을 서로 단락하지 않도록 각각 분리했다. 적용 규격과 실물 케이블을 확인한 뒤 종단·선택 회로를 결정해야 한다.
+- J1의 13/14는 A_CFG1/2 → R22/23, J2는 B_CFG1/2 → R24/25, J3는 C_CFG1/2 → R26/27이다. 각 핀은 별도 1MΩ을 통해 GND로 연결한다. 세 포트 19 RETURN은 공통 GND다. [설계 근거](revision-d06.md)를 참조한다.
 - U1 C2(AUX_SEL)는 GND다. DDC 전용 H8/J8, H5/J5, J3/J7은 NC다. [TI SLAS907C](https://www.ti.com/lit/ds/symlink/hd3ss214.pdf) 5절 핀 표와 7절 기능표를 참조한다.
 
 ## 분리 시퀀스와 J4
@@ -27,8 +27,8 @@ J4.1=V3V3, 2=GND, 3=SEL_B, 4=MUX_EN이다. 고임피던스 계측기만 사용�
 
 | 기능 | U3 모듈 핀 | 제어 대상 | 기본값 |
 |---|---|---|---|
-| MUX_EN | 18 / GPIO0 | U1 B7 OE | R2 10kΩ LOW |
-| SEL_B | 17 / GPIO1 | U1 A1 Dx_SEL | R1 10kΩ LOW, A 선택 |
+| MUX_EN | 18 / GPIO0 | U1 B7 OE | R2 1kΩ LOW |
+| SEL_B | 17 / GPIO1 | R28 1kΩ → SEL_RC → U1 A1 Dx_SEL | R1 10kΩ 및 C15 1nF로 GND, 기본 LOW, A 선택 |
 | HPD_EN | 15 / GPIO3 | R20 180Ω → U2.1 | R13 10kΩ LOW, HPD 개방 |
 
 [Panasonic AQY212GS](https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy212gs) U2의 1/2는 HPD_LED/GND, 3/4는 C_HPD/MON_HPD다. 기존 C6은 제거했다. R13은 GPIO3 제어선에만 걸린다. HPD 신호에는 풀업·풀다운을 두지 않는다. 전환 전 HPD_EN을 내리고 접점이 열린 뒤 MUX_EN을 내린다. [전환 조건](behavior.md)을 따른다.
@@ -67,13 +67,13 @@ J6은 뒤에서 앞 순서로 1 B−, 2 A+, 3 GND다. RS_B → SW6.2(COM) → SW
 ## 전원과 보호
 
 - J5 TYPE-C-31-M-12의 A5/B5에 R14/R15 각각 5.1kΩ Rd, SBU는 NC다. A4/A9/B4/B9 → F1 1A PTC → V5. D1 SMF5.0A의 K는 V5, A는 GND다.
-- [U6 TPS22917DBVR](https://www.ti.com/lit/ds/symlink/tps22917.pdf) 1 VIN·3 ON=V5, 2 GND, 4 CT=SLEW, 5 QOD=NC, 6 VOUT=V5_SW. C13 1µF는 V5–GND, C14 1nF는 VIN–CT다. TP1은 스위치 앞이며 출력은 C7에서 측정한다.
+- [U6 TPS22810DBVR](https://www.ti.com/lit/ds/symlink/tps22810.pdf) 1 VIN·3 EN/UVLO=V5, 2 GND, 4 CT=SLEW, 5 QOD=NC, 6 VOUT=V5_SW. C13 1µF는 V5–GND, C14 27nF는 GND–CT다. TP1은 스위치 앞이며 출력은 C7에서 측정한다.
 - [U4 AP63203WU-7](https://www.diodes.com/datasheet/download/AP63200-AP63201-AP63203-AP63205.pdf)은 2 EN·3 IN=V5_SW, 4=GND, 5 SW → L1 4.7µH → V3V3, 1 FB=V3V3다. C9 100nF는 6 BST와 SW 사이, C7/C8 22µF/100nF는 입력, C10/C11 각 22µF는 출력이다.
 - [TPD2E2U06DRLR](https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf) D2~4는 각각 A/B/C AUX, D5는 USB에 배정한다. 3=+, 5=−, 4=GND, 1/2=NC다. D6~8은 각 DP 포트 HPD와 GND 사이의 양방향 PESD5V0S1BA다. D9~16 / D17~24 / D25~32는 각각 A/B/C의 ML0 P,N부터 ML3 P,N까지 순서대로 연결한다. D33~39는 CC1, CC2, KEY1, KEY2, KEY_OFF, BOOT, EN 순이다. 모두 1번 신호, 2번 GND다.
 - 별도 안정화 5V 전원으로 시작한다. PC 직접 연결 전 VBUS 돌입전류, 열거 전 소비전류, suspend와 Wi-Fi 피크 부하를 검토한다. U6의 상승시간과 실제 돌입전류를 측정한다. 다운로드 시험에는 전원 충돌을 방지한 데이터·전원 분리 지그를 사용한다.
 
 ## 확인 결과와 보류 사항
 
-2026-12-25 KiCad 10.0.9에서 단일 루트 페이지 1을 열고 저장·재열기했으며 자동 복구 알림은 없었다. 저장 후 XML 넷리스트의 부품 105개, 핀 380개, 넷 101개를 확인했다. J3.18은 MON_HPD이며 U1의 공통 HPD는 U2.3에 연결된다.
+2026-12-26 KiCad 10.0.9에서 단일 루트 페이지 1을 열고 저장·재열기했으며 자동 복구 알림은 없었다. 저장 후 XML 넷리스트의 부품 113개, 핀 396개, 넷 99개를 확인했다. J3.18은 MON_HPD이며 U1의 공통 HPD는 U2.3에 연결된다.
 
-ERC 오류 0, 경고 0, 제외 0. 기본 무시 항목은 단독 전역 라벨, 4방향 접합, SPICE 모델, 풋프린트 필터 불일치다. 105개 위치의 심볼 핀과 풋프린트 패드 번호 집합을 확인했다. U5의 EN 공유와 STRAP8 송신은 유지한다. [PCB 배선과 DRC](pcb.md), [부품별 미해결 항목](footprints.md)을 함께 확인한다.
+ERC 오류 0, 경고 0, 제외 0. 기본 무시 항목은 단독 전역 라벨, 4방향 접합, SPICE 모델, 풋프린트 필터 불일치다. 113개 위치의 심볼 핀과 풋프린트 패드 번호 집합을 확인했다. U5의 EN 공유와 STRAP8 송신은 유지한다. [PCB 배선과 DRC](pcb.md), [부품별 미해결 항목](footprints.md)을 함께 확인한다.

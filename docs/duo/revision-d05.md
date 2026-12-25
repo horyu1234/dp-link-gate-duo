@@ -2,7 +2,7 @@
 
 2026-12-25 설계 · 2026-12-26 최종 재검사 · **제작 보류**
 
-[회로도](../../duo/link-gate-duo.kicad_sch) · [PCB](../../duo/link-gate-duo.kicad_pcb) · [배선표](wiring.md) · [BOM](bom.csv) · [시험 계획](validation.md)
+[회로도](../../duo/link-gate-duo.kicad_sch) · [PCB](../../duo/link-gate-duo.kicad_pcb) · [배선표](wiring.md) · [BOM](bom.csv) · [시험 계획](validation.md) · [제작 전 재검토](preflight-d05.md) · [D06 후속 조치](revision-d06.md)
 
 ## D04에서 바꾼 부분
 
