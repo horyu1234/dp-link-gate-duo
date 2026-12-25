@@ -1,5 +1,7 @@
 # 02 · DP Passthrough 시트 확인
 
+> **1:1 v1.1-dev 참고 자료** · [Duo 2:1 설계 문서로 이동](../README.md)
+
 원본: `sheets/dp_passthrough.kicad_sch`. J1/J2 두 부품의 Value는 `3VD51203-3D6A-7H`다. J1=GPU, J2=MONITOR 표기를 유지한다.
 
 > 표준 DP 케이블 두 개에 맞춰 메인 링크를 교차했다. [수정·검증 기록](../revision-v1.1.md#open-hpd-fix)을 따른다.

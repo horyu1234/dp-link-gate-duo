@@ -1,5 +1,7 @@
 # 05 · Buttons 시트 확인
 
+> **1:1 v1.1-dev 참고 자료** · [Duo 2:1 설계 문서로 이동](../README.md)
+
 원본: `sheets/buttons.kicad_sch`. `Switch:SW_Push` 심볼 3개이며 각 심볼은 두 전기적 핀을 갖는다. 지정 풋프린트는 `Button_Switch_SMD:SW_SPST_TL3342`다.
 
 | Ref / Value | 핀 1 | 핀 2 | MCU 측 풀업 |

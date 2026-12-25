@@ -1,5 +1,7 @@
 # 01 · Power 시트 확인
 
+> **1:1 v1.1-dev 참고 자료** · [Duo 2:1 설계 문서로 이동](../README.md)
+
 v1.1-dev 기준. 원본은 `sheets/power.kicad_sch`, 전체 넷은 [wiring](../wiring.md)이다.
 
 J3=HRO TYPE-C-31-M-12(C165948). A/B의 VBUS는 F1 1A PTC(BSMD1206-100-6V, C883129)를 거쳐 +5V_USB, CC1/CC2는 각각 5.1kΩ로 GND, D±는 같은 신호끼리 합친다. SBU는 NC다. D3 SMF5.0A의 K=+5V_USB, A=GND이고 C1 10uF도 레일에 병렬이다. U5 AP63203WU-7(C780769)은 FB1=+3V3, EN2/VIN3=+5V_USB, GND4, SW5=BUCK_SW, BST6=BUCK_BST다. SW→L1 4.7µH→+3V3이며 C12 100nF는 BST–SW다. C2 22µF와 C13 100nF가 입력, C3/C6 각 22µF가 출력 바이패스다. C2/C3/C6는 25V X5R 1206(C12891), L1은 TDK VLS5045EX-4R7M(C307876) 전용 랜드다. 핀 기능과 실제 번호는 [선정·열 계산](../power-budget.md)을 따른다.

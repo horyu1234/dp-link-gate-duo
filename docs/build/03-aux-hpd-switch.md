@@ -1,5 +1,7 @@
 # 03 · AUX/HPD Switch 시트 확인
 
+> **1:1 v1.1-dev 참고 자료** · [Duo 2:1 설계 문서로 이동](../README.md)
+
 v1.1-dev 기준. 원본은 `sheets/aux_hpd_switch.kicad_sch`다.
 
 | 부품 | 핀 연결 |

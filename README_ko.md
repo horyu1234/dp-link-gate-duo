@@ -1,6 +1,6 @@
 # DP Link Gate Duo
 
-[English](README.md) · [현재 1:1 보드](#동작-구조) · [실험 기록과 DP 시험 계획](docs/link-control.md)
+[English](README.md) · [Duo 설계 문서](docs/README.md) · [현재 1:1 보드](#동작-구조) · [실험 기록과 DP 시험 계획](docs/link-control.md)
 
 **PC 두 대가 모니터 한 대를 공유합니다.** PC 1을 선택하면 PC 2에서는 모니터 케이블을 뽑았을 때처럼 활성 디스플레이 목록에서 해당 모니터가 사라지는 것이 목표입니다. OFF를 누르면 두 PC 모두에서 모니터를 분리합니다.
 

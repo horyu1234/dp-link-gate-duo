@@ -1,5 +1,7 @@
 # 04 · MCU 시트 확인
 
+> **1:1 v1.1-dev 참고 자료** · [Duo 2:1 설계 문서로 이동](../README.md)
+
 v1.1-dev 기준. 원본은 `sheets/mcu.kicad_sch`, 전체 핀 번호는 [wiring](../wiring.md)이다.
 
 U3 ESP-12F의 KiCad 번호에 맞춘 `DPLinkGate:ESP-12F_KiCadPins`를 사용한다. VCC8/GND15, RXD21/TXD22다. 원래 EasyEDA 9~16 측면 패드는 KiCad 15~22이며 하단 17~22는 KiCad 9~14다. 실물 위치를 유지하면서 번호를 바꿨다.

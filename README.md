@@ -1,6 +1,6 @@
 # DP Link Gate Duo
 
-[한국어](README_ko.md) · [Current 1:1 board](#how-it-works) · [Experiment notes and DP test plan (Korean)](docs/link-control.md)
+[한국어](README_ko.md) · [Duo design guide (Korean)](docs/README.md) · [Current 1:1 board](#how-it-works) · [Experiment notes and DP test plan (Korean)](docs/link-control.md)
 
 **Two PCs share one DisplayPort monitor.** Select PC 1 and the monitor should disappear from PC 2’s active display list just as it would if you unplugged the cable. Press OFF to disconnect both PCs.
 
