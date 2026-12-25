@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: AGPL-3.0-only
+"""Check the D04 pin map, assembly table and ERC with KiCad 10."""
+import csv
+import json
+import subprocess
+import tempfile
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCH = ROOT / 'duo/link-gate-duo.kicad_sch'
+
+
+def expected_pins():
+    pins = {}
+
+    def assign(ref, nets):
+        for i, name in enumerate(nets.split(), 1):
+            pins[f'{ref}.{i}'] = name
+
+    balls = ('B4 A4 B5 A5 B6 A6 A8 A9 H9 J9 J2',
+             'B8 B9 D8 D9 E8 E9 F8 F9 H6 J6 H3',
+             'B2 B1 D2 D1 E2 E1 F2 F1 H2 H1 J1')
+    for i, port in enumerate('ABC'):
+        pairs = [f'{port}_ML{lane}_{pol}' for lane in range(4) for pol in 'PN']
+        pairs += [f'{port}_AUX_P', f'{port}_AUX_N', f'{port}_HPD']
+        for ball, net in zip(balls[i].split(), pairs):
+            pins['U1.' + ball] = net
+        hpd = 'MON_HPD' if port == 'C' else pairs[-1]
+        data = pairs[:8] if i < 2 else pairs[7::-1]
+        lanes = [f'{data[j]} GND {data[j+1]}' for j in range(0, 8, 2)]
+        assign(f'J{i+1}', ' '.join(lanes) +
+               f' - - {pairs[8]} GND {pairs[9]} {hpd} - - GND GND GND GND')
+        assign(f'D{i+2}', f'- - {pairs[8]} GND {pairs[9]}')
+        assign(f'D{i+6}', hpd + ' GND')
+    for net, group in [('V3V3', 'A2 J4'), ('GND', 'B3 C8 G2 G8 H4 H7 C2'),
+                       ('-', 'H8 J8 H5 J5 J3 J7'), ('MUX_EN', 'B7'), ('SEL_B', 'A1')]:
+        for ball in group.split():
+            pins['U1.' + ball] = net
+    assign('U2', 'MON_HPD GND - C_HPD V5 HPD_EN')
+    assign('U3', 'V3V3 EN LED1 LED2 LED_OFF KEY1 STRAP8 BOOT GND KEY2 KEY_OFF '
+                 'MB_RX USB_DM_M USB_DP_M HPD_EN STRAP2 SEL_B MUX_EN GND')
+    assign('U4', 'V3V3 V5 V5 GND BUCK_SW BST')
+    assign('J4', 'V3V3 GND SEL_B MUX_EN')
+    for side, cc in [('A', 'CC1'), ('B', 'CC2')]:
+        for pin, net in zip([1, 4, 5, 6, 7, 8, 9, 12],
+                            ['GND', 'VBUS', cc, 'USB_DP', 'USB_DM', '-', 'VBUS', 'GND']):
+            pins[f'J5.{side}{pin}'] = net
+    pins['J5.SH'] = 'GND'
+    assign('D1', 'V5 GND')
+    assign('D5', '- - USB_DP GND USB_DM')
+    assign('L1', 'BUCK_SW V3V3')
+    assign('F1', 'VBUS V5')
+    for i, net in enumerate('V3V3 V3V3 V3V3 V3V3 EN V5 V5 V5 BST V3V3 V3V3'.split(), 1):
+        assign(f'C{i}', net + (' BUCK_SW' if i == 9 else ' GND'))
+    for i, net in enumerate('KEY1 KEY2 KEY_OFF BOOT EN'.split(), 1):
+        assign(f'SW{i}', net + ' GND')
+    for i, net in enumerate('AN1 AN2 AN_OFF'.split(), 1):
+        assign(f'LED{i}', 'GND ' + net)
+    for i, nets in enumerate([
+        'SEL_B GND', 'MUX_EN GND', 'EN V3V3', 'STRAP2 V3V3', 'STRAP8 V3V3',
+        'BOOT V3V3', 'KEY1 V3V3', 'KEY2 V3V3', 'KEY_OFF V3V3', 'LED1 AN1',
+        'LED2 AN2', 'LED_OFF AN_OFF', 'HPD_EN GND', 'CC1 GND', 'CC2 GND',
+        'USB_DM USB_DM_M', 'USB_DP USB_DP_M'
+    ], 1):
+        assign(f'R{i}', nets)
+    assign('U5', 'MB_RO GND EN STRAP8 GND RS_A RS_B V3V3')
+    assign('C12', 'V3V3 GND')
+    assign('R18', 'MB_RO MB_RX')
+    assign('J6', 'RS_B RS_A GND')
+    assign('SW6', '- RS_B RS_TERM')
+    pins['SW6.SH'] = 'GND'
+    assign('R19', 'RS_TERM RS_A')
+    return pins
+
+
+def verify(netlist):
+    expected = expected_pins()
+    nets = netlist.findall('./nets/net')
+    for net in nets:
+        name = net.attrib['name']
+        nodes = net.findall('node')
+        for node in nodes:
+            pin = node.attrib['ref'] + '.' + node.attrib['pin']
+            target = expected.pop(pin, None)
+            if target == '-':
+                if len(nodes) != 1 or 'no_connect' not in node.get('pintype', ''):
+                    raise ValueError(f'{pin} must be explicitly NC')
+            elif target is None or name != '/' + target:
+                raise ValueError(f'{pin}: expected {target}, found {name}')
+    if expected:
+        raise ValueError(f'Missing pins: {expected}')
+    with (ROOT / 'docs/duo/bom.csv').open(encoding='utf-8-sig', newline='') as f:
+        rows = list(csv.DictReader(f))
+    parts = {row['Reference']: row for row in rows}
+    if len(parts) != len(rows):
+        raise ValueError('Duplicate BOM reference')
+    for comp in netlist.findall('./components/comp'):
+        ref = comp.attrib['ref']
+        row = parts.pop(ref)
+        fields = {v.get('name'): v.text or '' for v in comp.findall('fields/field')}
+        dnp = comp.find("property[@name='dnp']") is not None
+        if dnp != (ref == 'J4') or row['DNP'] != ('DNP' if dnp else '') or row['Qty'] != '1':
+            raise ValueError(f'{ref}: assembly status')
+        fields.update(Value=comp.findtext('value'), Footprint=comp.findtext('footprint'))
+        for key in ('Value', 'Footprint', 'Manufacturer', 'MPN', 'LCSC Part'):
+            if row[key] != fields.get(key, '') or (not row[key] and not dnp):
+                raise ValueError(f'{ref}: {key}')
+    if parts:
+        raise ValueError(f'Extra BOM entries: {list(parts)}')
+    print(f'{len(rows)} positions, {len(nets)} nets, {len(expected_pins())} pins checked')
+
+
+if __name__ == '__main__':
+    with tempfile.TemporaryDirectory() as temp:
+        xml, report = Path(temp) / 'root.xml', Path(temp) / 'erc.json'
+        subprocess.run(['kicad-cli', 'sch', 'export', 'netlist', '--format', 'kicadxml',
+                        '-o', xml, SCH], check=True)
+        verify(ET.parse(xml))
+        subprocess.run(['kicad-cli', 'sch', 'erc', '--format', 'json', '--severity-all',
+                        '-o', report, SCH], check=True)
+        erc = json.loads(report.read_text())
+        for sheet in erc['sheets']:
+            if sheet['violations']:
+                raise SystemExit(sheet['violations'])
+        print('ERC: no reported violations. Ignored tests:', erc.get('ignored_checks', []))
