@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1120" role="img" aria-labelledby="title description">
+<title id="title">DP Link Gate — 현재 회로도 연결</title>
+<desc id="description">메인 링크 4쌍은 케이블 두 개에 맞춰 교차 직결. AUX와 HPD에는 USB 전원에 따른 K1/K2 우회 릴레이가 있다. 외부 5V는 릴레이와 U2에 공급되고 AP63203이 CH340C와 ESP 및 U1용 3.3V를 만든다.</desc>
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans CJK KR', sans-serif; fill:#183047; }
+.title {font-size:30px;font-weight:700;} .head {font-size:19px;font-weight:650;}
+.body {font-size:16px;} .note {font-size:14px;fill:#455d70;}
+.wire {fill:none;stroke:#344f64;stroke-width:2.5;stroke-linejoin:round;}
+.bypass {fill:none;stroke:#b87924;stroke-width:2.5;stroke-linejoin:round;}
+</style>
+<rect width="1440" height="1120" fill="#f7f9fc"/>
+
+<text x="50" y="55" class="title">DP Link Gate · 현재 회로도 연결</text>
+<text x="50" y="88" class="note">2026-09-20 후속 수정 기준 · 선은 배선, 접점 도통은 상태에 따른 해석 · 실물 동작 미검증</text>
+<rect x="50" y="130" width="230" height="545" rx="10" fill="#eef3f9" stroke="#bbc9d5"/>
+<rect x="1160" y="130" width="230" height="545" rx="10" fill="#eef3f9" stroke="#bbc9d5"/>
+<text x="75" y="170" class="head">J1 · GPU / IN · Top</text>
+<text x="1185" y="170" class="head">J2 · MONITOR · Top</text>
+<path d="M280 215 H1160" class="wire"/>
+<path d="M280 260 H1160" class="wire"/>
+<path d="M280 295 H1160" class="wire"/>
+<text x="720" y="205" class="body" text-anchor="middle">ML0±  ML1±  ML2±  ML3± · 4쌍 / 8개 신호선 교차 직결</text>
+<text x="720" y="250" class="body" text-anchor="middle">CONFIG1 / CONFIG2 / RETURN(19번) 각각 직결</text>
+<text x="720" y="285" class="note" text-anchor="middle">2·5·8·11·16번 및 SHELL → 공통 GND</text>
+<text x="75" y="212" class="note">1/3 · 4/6 · 7/9 · 10/12</text>
+<text x="1185" y="212" class="note">12/10 · 9/7 · 6/4 · 3/1</text>
+<text x="75" y="258" class="body">13 / 14 / 19</text>
+<text x="1185" y="258" class="note">19번은 GND와 별도</text>
+<text x="75" y="293" class="body">GND / SHELL</text>
+<text x="1185" y="293" class="body">GND / SHELL</text>
+<text x="75" y="383" class="body">15 / 17 · AUX_GPU±</text>
+<text x="1185" y="383" class="body">15 / 17 · AUX_MON±</text>
+<rect x="475" y="402" width="300" height="80" rx="10" fill="#e8f2ff" stroke="#bbc9d5"/>
+<text x="495" y="430" class="head">U1 · TS3USB221A</text>
+<text x="495" y="453" class="body">1/2 ↔ 8/7 · S(9)=GND</text>
+<text x="495" y="474" class="note">OE#(6)=GPIO5 · LOW 연결</text>
+<rect x="865" y="330" width="220" height="160" rx="10" fill="#fff2dc" stroke="#bbc9d5"/>
+<text x="885" y="355" class="head">K1 · AUX 릴레이</text>
+<text x="880" y="383" class="body">NC 2/9</text>
+<text x="880" y="449" class="body">NO 4/7</text>
+<text x="1065" y="412" class="note" text-anchor="end">COM 3/8</text>
+<path d="M280 380 H345 V380 H865" class="bypass"/>
+<path d="M345 380 V445 H475" class="wire"/>
+<path d="M775 445 H865" class="wire"/>
+<path d="M1085 410 H1120 V380 H1160" class="wire"/>
+<text x="620" y="368" class="note" text-anchor="middle">코일 OFF: NC 우회 경로</text>
+<text x="1185" y="420" class="note">D1 → GND</text>
+<text x="1185" y="442" class="note">Value: TPD2E2U06DRLR</text>
+<text x="75" y="553" class="body">18 · HPD_GPU</text>
+<text x="1185" y="553" class="body">18 · HPD_MON</text>
+<rect x="475" y="580" width="300" height="85" rx="10" fill="#e8f2ff" stroke="#bbc9d5"/>
+<text x="495" y="608" class="head">U2 · TS5A3160</text>
+<text x="495" y="632" class="note">COM4 ↔ NO1 / NC3: 미연결</text>
+<text x="495" y="654" class="note">IN(6)=GPIO4 · LOW: 개방</text>
+<rect x="865" y="510" width="220" height="160" rx="10" fill="#fff2dc" stroke="#bbc9d5"/>
+<text x="885" y="535" class="head">K2 · HPD 릴레이</text>
+<text x="880" y="562" class="body">NC 2</text>
+<text x="880" y="623" class="body">NO 4</text>
+<text x="1065" y="590" class="note" text-anchor="end">COM 3</text>
+<path d="M280 550 H345 V550 H865" class="bypass"/>
+<path d="M345 550 V620 H475" class="wire"/>
+<path d="M775 620 H865" class="wire"/>
+<path d="M1085 590 H1120 V550 H1160" class="wire"/>
+<text x="620" y="538" class="note" text-anchor="middle">코일 OFF: NC 우회 경로</text>
+<text x="1185" y="593" class="note">D2 → GND · 풀다운 없음</text>
+<text x="75" y="633" class="body">20 · DP_PWR = NC</text>
+<text x="1185" y="633" class="body">20 · DP_PWR = NC</text>
+<text x="50" y="707" class="body">코일 ON: NO 선택 · 두 코일은 +5V_USB에 직접 연결 · D4/D5: K=5V, A=GND</text>
+<text x="50" y="733" class="note">AUX는 양방향, HPD는 모니터→GPU. 우회 중에도 U1/U2의 GPU 측 핀은 배선에 남는다.</text>
+<rect x="50" y="770" width="315" height="230" rx="10" fill="#fff" stroke="#bbc9d5"/>
+<text x="68" y="801" class="head">외부 5V DC / 1A 이상</text>
+<text x="68" y="834" class="note">J3 VBUS → F1 1A → 5V</text>
+<text x="68" y="857" class="note">D3 / C1은 5V↔GND 병렬</text>
+<text x="68" y="880" class="note">CC1/CC2: 각 5.1kΩ → GND</text>
+<text x="68" y="903" class="note">D+/D−: J3 A/B 핀을 각각 묶음</text>
+<text x="68" y="926" class="note">USB D+ → U4.5 / D− → U4.6</text>
+<text x="68" y="949" class="note">SBU1/SBU2 = NC</text>
+<rect x="390" y="770" width="305" height="230" rx="10" fill="#fff" stroke="#bbc9d5"/>
+<text x="408" y="801" class="head">전원 분배</text>
+<text x="408" y="834" class="note">+5V_USB: U5 VIN/EN,</text>
+<text x="408" y="857" class="note">K1/K2 코일, U2/C5, LED1</text>
+<text x="408" y="880" class="note">U5 AP63203: 5V → +3V3</text>
+<text x="408" y="903" class="note">+3V3: U1 / U3 / U4</text>
+<text x="408" y="926" class="note">U4 V3(4) / VCC(16) = +3V3</text>
+<text x="408" y="949" class="note">C9 / C10: 각 100nF 바이패스</text>
+<rect x="720" y="770" width="315" height="230" rx="10" fill="#fff" stroke="#bbc9d5"/>
+<text x="738" y="801" class="head">CH340C · 교차 결합 리셋</text>
+<text x="738" y="834" class="note">U4.16 VCC=3.3V, U4.1 GND</text>
+<text x="738" y="857" class="note">TXD(2) → R13 → ESP RX(21)</text>
+<text x="738" y="880" class="note">RXD(3) ← R14 ← ESP TX(22)</text>
+<text x="738" y="903" class="note">RTS(14) → R15 → Q1 → GPIO0</text>
+<text x="738" y="926" class="note">DTR(13) → R16 → Q2 → EN</text>
+<text x="738" y="949" class="note">Q1 E=DTR / Q2 E=RTS</text>
+<text x="738" y="972" class="note">C11: EN → 1uF → GND</text>
+<rect x="1060" y="770" width="330" height="230" rx="10" fill="#fff" stroke="#bbc9d5"/>
+<text x="1078" y="801" class="head">ESP-12F · 조작부</text>
+<text x="1078" y="834" class="note">GPIO5=AUX_EN / GPIO4=HPD_EN</text>
+<text x="1078" y="857" class="note">SW1 → GPIO0 / SW2 → EN</text>
+<text x="1078" y="880" class="note">SW3 → GPIO13 (USER)</text>
+<text x="1078" y="903" class="note">RST#(1) = NC</text>
+<text x="1078" y="926" class="note">LED2: GPIO2 LOW 점등</text>
+<text x="1078" y="949" class="note">LED3: GPIO12 HIGH 점등</text>
+<text x="1078" y="972" class="note">펌웨어·자동 다운로드 미검증</text>
+<rect x="50" y="1020" width="1340" height="70" rx="10" fill="#fff2dc" stroke="#bbc9d5"/>
+<text x="70" y="1046" class="body">v1.1-dev · 부품 핀맵/패키지 수정 · HBR3·전원/열·실물 시험과 JLCPCB 최종 매칭은 확인 필요</text>
+<text x="70" y="1072" class="note">연결·상태·검증의 상세 근거: docs/wiring.md / docs/revision-v1.1.md</text>
+</svg>

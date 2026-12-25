@@ -1,0 +1,60 @@
+(version 1)
+# TI DRL land pattern has 0.15 mm pad gaps; JLCPCB SMD pad-to-pad minimum is 0.15 mm.
+(rule "D1 DRL package pad spacing"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('D1') && B.memberOfFootprint('D1')")
+  (constraint clearance (min 0.15mm)))
+
+(rule "Main link geometry"
+  (condition "A.NetName == '/DP_Passthrough/ML*'")
+  (constraint track_width (min 0.1552mm) (max 0.1552mm))
+  (constraint length (max 30mm))
+  (constraint skew (max 0.127mm) (within_diff_pairs))
+  (constraint via_count (max 0)))
+
+(rule "AUX geometry"
+  (condition "A.NetName == '/AUX_GPU_*' || A.NetName == '/AUX_MON_*' || A.NetName == '/AUX_HPD_Switch/AUX_SW_OUT_*'")
+  (constraint track_width (min 0.1552mm) (max 0.1552mm))
+  (constraint diff_pair_gap (min 0.13mm) (opt 0.13mm)))
+
+# Maximum parallel gap is checked by scripts/verify_hardware.py; KiCad also pairs nonparallel bend segments.
+(rule "DP coupled trunk spacing"
+  (condition "A.memberOfGroup('ML coupled trunks') || A.memberOfGroup('AUX coupled trunks')")
+  (constraint diff_pair_gap (min 0.13mm) (opt 0.13mm)))
+
+(rule "AUX switch output"
+  (condition "A.NetName == '/AUX_HPD_Switch/AUX_SW_OUT_*'")
+  (constraint length (max 12mm))
+  (constraint skew (max 0.127mm) (within_diff_pairs))
+  (constraint via_count (max 0)))
+
+(rule "AUX paired transitions"
+  (condition "A.NetName == '/AUX_GPU_*' || A.NetName == '/AUX_MON_*'")
+  (constraint via_count (min 2) (max 2)))
+
+(rule "USB coupled trunk spacing"
+  (condition "A.memberOfGroup('USB coupled trunk')")
+  (constraint diff_pair_gap (min 0.15mm) (opt 0.15mm)))
+
+(rule "USB track width"
+  (condition "A.NetName == '/Power/USB_D?'")
+  (constraint track_width (min 0.2mm) (max 0.2mm)))
+
+# Retain the 5 mil target as visible warnings on branched pad-to-pad paths.
+# See docs/04-pcb-routing.md for fanout exceptions and physical qualification.
+(rule "AUX GPU connector to bypass skew target"
+  (condition "A.fromTo('J1-15', 'K1-2') || A.fromTo('J1-17', 'K1-9')")
+  (constraint skew (max 0.127mm))
+  (severity warning))
+
+(rule "AUX monitor path skew target"
+  (condition "A.fromTo('K1-3', 'J2-15') || A.fromTo('K1-8', 'J2-17')")
+  (constraint skew (max 0.127mm))
+  (severity warning))
+
+(rule "ESP supply path width"
+  (condition "A.fromTo('C3-1', 'U3-8')")
+  (constraint track_width (min 0.6mm)))
+
+(rule "Keep drill holes out of SMD lands"
+  (condition "A.Type == 'Via' && B.Pad_Type == 'SMD'")
+  (constraint physical_hole_clearance (min 0.1mm)))

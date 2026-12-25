@@ -1,0 +1,1154 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b4510a6c-8f60-4cd6-bb8a-87358a6397a1")
+	(paper "A4")
+	(title_block
+		(title "dp-link-gate-hw — root")
+		(date "2026-09-19")
+		(rev "v1.1-dev")
+		(company "horyu")
+		(comment 1 "DisplayPort logical disconnect board")
+		(comment 2 "Main link: 4 differential pairs (8 signals); AUX/HPD gated by U1/U2")
+		(comment 3 "Pin 20 NC on both sides")
+		(comment 4 "See AGENTS.md and docs/wiring.md")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 69.85 17.78) (xy 72.39 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06174463-f5cf-48b0-8ddf-7d747fb90579")
+	)
+	(wire
+		(pts
+			(xy 227.33 30.48) (xy 224.79 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cae724a-609b-4843-bee4-f095cb2e3c1f")
+	)
+	(wire
+		(pts
+			(xy 71.12 142.24) (xy 73.66 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "264624bd-7fbc-4a06-9e76-f088a51a343e")
+	)
+	(wire
+		(pts
+			(xy 69.85 30.48) (xy 72.39 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f36d414-54bd-460d-8737-349bf9daa2a1")
+	)
+	(wire
+		(pts
+			(xy 71.12 137.16) (xy 73.66 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "351e3260-f28f-43bb-b60f-37191a43f396")
+	)
+	(wire
+		(pts
+			(xy 226.06 129.54) (xy 223.52 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "426da715-3a22-44fa-ab7f-2bcd75f2b991")
+	)
+	(wire
+		(pts
+			(xy 227.33 53.34) (xy 224.79 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a4338dd-6162-4720-8001-6ba3bc3fe541")
+	)
+	(wire
+		(pts
+			(xy 71.12 132.08) (xy 73.66 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d8d6c30-7a2b-42d6-b859-ee0089ab29e6")
+	)
+	(wire
+		(pts
+			(xy 71.12 77.47) (xy 73.66 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a155e8d-5fd6-4046-a69c-270499bc1d15")
+	)
+	(wire
+		(pts
+			(xy 226.06 124.46) (xy 223.52 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63e7760e-4a8e-4e64-8a14-d3f8f87c1f78")
+	)
+	(wire
+		(pts
+			(xy 71.12 72.39) (xy 73.66 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "646d0bc2-0ad7-43cd-9d8c-e1568e211141")
+	)
+	(wire
+		(pts
+			(xy 71.12 129.54) (xy 73.66 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "708b8e0a-4ec5-4f82-88f9-f2ab29b12d84")
+	)
+	(wire
+		(pts
+			(xy 227.33 20.32) (xy 224.79 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70c9b118-fe47-4ba3-851e-f15d3efeffd3")
+	)
+	(wire
+		(pts
+			(xy 227.33 25.4) (xy 224.79 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8450359a-3761-4cf4-ac16-f358c7031c66")
+	)
+	(wire
+		(pts
+			(xy 69.85 20.32) (xy 72.39 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85168be5-fa12-410e-bf33-a293d9839baa")
+	)
+	(wire
+		(pts
+			(xy 227.33 57.15) (xy 224.79 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9156e7a2-198f-4d51-8e27-352cb897d402")
+	)
+	(wire
+		(pts
+			(xy 69.85 25.4) (xy 72.39 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92ab2fc7-bcac-4a8b-b16f-184f339256b6")
+	)
+	(wire
+		(pts
+			(xy 226.06 119.38) (xy 223.52 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "988380c9-8fb8-4a27-95e1-0ec8bd7fd14c")
+	)
+	(wire
+		(pts
+			(xy 71.12 124.46) (xy 73.66 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f4f18e8-cbed-4929-9b96-1772b6b6c2cf")
+	)
+	(wire
+		(pts
+			(xy 71.12 134.62) (xy 73.66 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a27af271-cc89-4e23-91a7-f5c8a9bd7c58")
+	)
+	(wire
+		(pts
+			(xy 71.12 69.85) (xy 73.66 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4d7a2f1-b0cd-4905-9b77-7643ad52bf23")
+	)
+	(wire
+		(pts
+			(xy 71.12 127) (xy 73.66 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6bb2955-b07d-46fa-9fac-a2c4ed64e8dd")
+	)
+	(wire
+		(pts
+			(xy 71.12 74.93) (xy 73.66 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7804bc4-a240-4ad7-9004-4cf3341d21a1")
+	)
+	(wire
+		(pts
+			(xy 71.12 139.7) (xy 73.66 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba1d3c6f-c1fb-4734-8cdc-e0dd3401d7ec")
+	)
+	(wire
+		(pts
+			(xy 227.33 27.94) (xy 224.79 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be140c2f-0408-4a84-a4d3-27f20dfe99ad")
+	)
+	(wire
+		(pts
+			(xy 71.12 121.92) (xy 73.66 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0f4b3f0-ae07-4e1c-98b9-11659b50ff82")
+	)
+	(wire
+		(pts
+			(xy 227.33 17.78) (xy 224.79 17.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de4b8803-2dd6-41ee-ae50-a55042c64bf2")
+	)
+	(wire
+		(pts
+			(xy 69.85 22.86) (xy 72.39 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e78e6b8d-a820-4346-aa2a-ff2354b41469")
+	)
+	(wire
+		(pts
+			(xy 227.33 22.86) (xy 224.79 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8e4e639-3a0c-450c-bcc0-751a41a252c8")
+	)
+	(wire
+		(pts
+			(xy 69.85 27.94) (xy 72.39 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec1b119d-76fd-4d8f-b2aa-56378046274c")
+	)
+	(label "CH340_DTR"
+		(at 73.66 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "04cbbb54-5416-4569-b415-b51c8d9abf66")
+	)
+	(label "ESP_GPIO0"
+		(at 223.52 124.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "16e10dcd-26ad-4d79-8295-bdc9cc6e532e")
+	)
+	(label "HPD_MON"
+		(at 72.39 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1cca3edd-c573-45db-8c6d-352cd6621779")
+	)
+	(label "AUX_EN"
+		(at 224.79 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1dc37d46-e1e8-4550-85ca-2a3d9c33fe3b")
+	)
+	(label "HPD_GPU"
+		(at 72.39 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "229ec621-2f57-4454-bd22-a0575d9ce209")
+	)
+	(label "HPD_GPU"
+		(at 224.79 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "272cbee9-4f3b-4665-a317-59661b3254b8")
+	)
+	(label "CH340_RTS"
+		(at 73.66 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2943422e-340f-47f9-a4f2-5ba32f683000")
+	)
+	(label "CH340_RTS"
+		(at 73.66 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c11af1b-2977-4e63-99d1-3337480b4d59")
+	)
+	(label "UART_TX_ESP"
+		(at 73.66 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4445cd58-7c34-466e-8ded-983060873f5c")
+	)
+	(label "ESP_GPIO0"
+		(at 73.66 132.08 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a2c2f0f-45d8-4141-a0a0-ba7524014484")
+	)
+	(label "USER_BTN"
+		(at 73.66 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c5bbb5d-e930-4d66-906c-907a1cf91e9f")
+	)
+	(label "AUX_GPU_N"
+		(at 224.79 17.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5fd69407-a249-4af9-9ebb-175550792536")
+	)
+	(label "AUX_MON_N"
+		(at 224.79 22.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6759ab21-76f6-4cd3-aba8-e40f093a0d77")
+	)
+	(label "AUX_MON_N"
+		(at 72.39 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "804a356c-b162-4074-adbc-ad03e87d09a1")
+	)
+	(label "USER_BTN"
+		(at 223.52 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "94189693-514f-4226-bfed-d4c984d6ff8c")
+	)
+	(label "AUX_MON_P"
+		(at 224.79 25.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "94ec4e45-fd12-4672-b63d-4037c9456d4d")
+	)
+	(label "UART_TX_ESP"
+		(at 73.66 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9812b716-5d71-4c08-9605-803bc613a5f1")
+	)
+	(label "CH340_DTR"
+		(at 73.66 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6ebee98-4656-4426-89df-17b243b688e9")
+	)
+	(label "HPD_EN"
+		(at 224.79 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ac7650f9-b0bc-4ae4-a82f-804d6647c066")
+	)
+	(label "AUX_MON_P"
+		(at 72.39 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad48dee3-7bab-4603-865d-3aa6247da205")
+	)
+	(label "HPD_MON"
+		(at 224.79 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b0972782-4504-47b1-a2a2-838d16ebc788")
+	)
+	(label "HPD_EN"
+		(at 73.66 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b6346eaa-02d1-4030-9920-cb871e8c80c0")
+	)
+	(label "ESP_EN"
+		(at 223.52 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b992fce6-64f3-4899-ad76-28f6905b1bc9")
+	)
+	(label "ESP_EN"
+		(at 73.66 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c1da8a59-503a-4dc3-b492-92efbc1b5ff9")
+	)
+	(label "AUX_GPU_P"
+		(at 72.39 20.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce81900e-c6c8-4b86-a4d2-e66a1ddd2d4a")
+	)
+	(label "UART_RX_ESP"
+		(at 73.66 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d122f25f-a9f3-4175-8153-5a33045fd6a6")
+	)
+	(label "UART_RX_ESP"
+		(at 73.66 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e38ce59a-e0b3-4014-bdfe-b6564c240295")
+	)
+	(label "AUX_EN"
+		(at 73.66 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e43064fa-ed09-495e-b8bb-d45617fe7571")
+	)
+	(label "AUX_GPU_P"
+		(at 224.79 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f5d918a2-296c-4476-a618-ecc070e457f5")
+	)
+	(label "AUX_GPU_N"
+		(at 72.39 17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f994c288-e00a-403f-8b92-4c8f15dee720")
+	)
+	(sheet
+		(at 16.51 68.58)
+		(size 54.61 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "11111111-1111-1111-1111-111111111111")
+		(property "Sheetname" "Power"
+			(at 16.19 67.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/power.kicad_sch"
+			(at 16.19 113.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CH340_DTR" output
+			(at 71.12 69.85 0)
+			(uuid "86a0e2d2-7c00-4470-91a6-a264edfcdf62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CH340_RTS" output
+			(at 71.12 72.39 0)
+			(uuid "d75686cb-0cf2-4208-abd0-d8e20d7d2c2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_RX_ESP" output
+			(at 71.12 74.93 0)
+			(uuid "034b8970-dc91-4607-a6e4-d4c64598c4aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX_ESP" input
+			(at 71.12 77.47 0)
+			(uuid "a818b87e-df40-4d4f-85ad-72bafa1ddfea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "dp-link-gate-hw"
+				(path "/b4510a6c-8f60-4cd6-bb8a-87358a6397a1"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 16.51)
+		(size 54.61 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "22222222-2222-2222-2222-222222222222")
+		(property "Sheetname" "DP_Passthrough"
+			(at 15.24 15.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/dp_passthrough.kicad_sch"
+			(at 15.24 62.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AUX_GPU_N" bidirectional
+			(at 69.85 17.78 0)
+			(uuid "d23a2301-6d34-4cea-bc6c-fc61b2450c18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AUX_GPU_P" bidirectional
+			(at 69.85 20.32 0)
+			(uuid "656dd104-0581-4eb4-a644-aa5406f30efc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AUX_MON_N" bidirectional
+			(at 69.85 22.86 0)
+			(uuid "bcdba8b3-0cd0-48b5-bb59-66dd8f579daf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AUX_MON_P" bidirectional
+			(at 69.85 25.4 0)
+			(uuid "767bfa42-77a1-4919-9dc3-00471642cea5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HPD_GPU" input
+			(at 69.85 27.94 0)
+			(uuid "d4cfa351-aa43-4842-8991-e422bf89d37b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HPD_MON" output
+			(at 69.85 30.48 0)
+			(uuid "2ead0932-ea89-4d84-8e8a-ea8c3a9a7844")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "dp-link-gate-hw"
+				(path "/b4510a6c-8f60-4cd6-bb8a-87358a6397a1"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 227.33 16.51)
+		(size 54.61 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "33333333-3333-3333-3333-333333333333")
+		(property "Sheetname" "AUX_HPD_Switch"
+			(at 227.47 15.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/aux_hpd_switch.kicad_sch"
+			(at 227.47 61.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AUX_EN" input
+			(at 227.33 53.34 180)
+			(uuid "3b09a8ca-51de-4b13-90d8-42b77fd39806")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AUX_GPU_N" bidirectional
+			(at 227.33 17.78 180)
+			(uuid "15ab25fe-21ae-41ef-9b80-ed3b3598c287")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AUX_GPU_P" bidirectional
+			(at 227.33 20.32 180)
+			(uuid "03d8c437-dfa7-461b-bbe9-1a71cd84fbcc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AUX_MON_N" bidirectional
+			(at 227.33 22.86 180)
+			(uuid "eeedb376-6b1e-45bc-8036-1ee7f6f84afe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AUX_MON_P" bidirectional
+			(at 227.33 25.4 180)
+			(uuid "fca760ee-6b25-4357-960c-dce8a3555b2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HPD_EN" input
+			(at 227.33 57.15 180)
+			(uuid "e08354da-6f6a-4f07-a7da-cd7cfed759e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HPD_GPU" output
+			(at 227.33 27.94 180)
+			(uuid "29fc99ec-3a76-45b3-a267-f5560d7dbd68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HPD_MON" input
+			(at 227.33 30.48 180)
+			(uuid "dfeef30c-f0d9-48e3-a5d4-b2ac9d777504")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "dp-link-gate-hw"
+				(path "/b4510a6c-8f60-4cd6-bb8a-87358a6397a1"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 16.51 120.65)
+		(size 54.61 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "44444444-4444-4444-4444-444444444444")
+		(property "Sheetname" "MCU"
+			(at 16.19 119.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/mcu.kicad_sch"
+			(at 16.19 165.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AUX_EN" output
+			(at 71.12 121.92 0)
+			(uuid "87decc38-0c85-41ee-a096-b2d2b2a652ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CH340_DTR" input
+			(at 71.12 124.46 0)
+			(uuid "ab5da9e8-aaad-4002-b151-6bbb13df3e66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CH340_RTS" input
+			(at 71.12 127 0)
+			(uuid "69077502-d16e-4bdb-8780-0fa50febd079")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ESP_EN" passive
+			(at 71.12 129.54 0)
+			(uuid "41b70a91-106f-442b-8fb7-ee1ab9a83dff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ESP_GPIO0" passive
+			(at 71.12 132.08 0)
+			(uuid "7cda5c4a-6745-4894-b339-d02c85b7e988")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HPD_EN" output
+			(at 71.12 134.62 0)
+			(uuid "546f876f-65ab-462b-8e68-c13297e0f5a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_RX_ESP" input
+			(at 71.12 137.16 0)
+			(uuid "f13ae085-8da3-410d-8d1f-7fd4481db174")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "UART_TX_ESP" output
+			(at 71.12 139.7 0)
+			(uuid "b0f7626d-9b67-4aea-9f70-fdd5368e959c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USER_BTN" input
+			(at 71.12 142.24 0)
+			(uuid "1180e05d-e6de-4a12-a818-ceffab34ab58")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "dp-link-gate-hw"
+				(path "/b4510a6c-8f60-4cd6-bb8a-87358a6397a1"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 226.06 116.84)
+		(size 54.61 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "55555555-5555-5555-5555-555555555555")
+		(property "Sheetname" "Buttons"
+			(at 225.97 115.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/buttons.kicad_sch"
+			(at 225.97 162.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ESP_EN" passive
+			(at 226.06 119.38 180)
+			(uuid "a88906e3-8c13-4794-95c7-69c36e6a4943")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ESP_GPIO0" passive
+			(at 226.06 124.46 180)
+			(uuid "91fd65b1-384e-4688-ba43-a8310200ad7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USER_BTN" passive
+			(at 226.06 129.54 180)
+			(uuid "b738224d-52d9-4992-9800-853f08d13da4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "dp-link-gate-hw"
+				(path "/b4510a6c-8f60-4cd6-bb8a-87358a6397a1"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

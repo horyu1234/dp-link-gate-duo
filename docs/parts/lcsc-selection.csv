@@ -1,0 +1,55 @@
+Reference,Manufacturer,MPN,LCSC Part,LCSC stock shown,Checked,Source,Notes
+J1,FOXCONN,3VD51203-3D6A-7H,C2761456,1402,2026-09-19,https://www.lcsc.com/product-detail/C2761456.html,Search index last month; HBR3 connector rating not established
+J2,FOXCONN,3VD51203-3D6A-7H,C2761456,1402,2026-09-19,https://www.lcsc.com/product-detail/C2761456.html,Search index last month; HBR3 connector rating not established
+J3,HRO,TYPE-C-31-M-12,C165948,190515,2026-09-19,https://www.lcsc.com/product-detail/C165948.html,
+U1,Texas Instruments,TS3USB221ARSER,C128396,59855,2026-09-19,https://www.lcsc.com/product-detail/C128396.html,
+U2,Texas Instruments,TS5A3160DBVR,C185770,860,2026-09-19,https://www.lcsc.com/product-detail/C185770.html,Refreshed public page snapshot crawled last week; refresh at order
+U3,Ai-Thinker,ESP-12F(ESP8266MOD),C82891,38038,2026-09-19,https://www.lcsc.com/product-detail/C82891.html,
+U4,WCH,CH340C,C84681,44359,2026-09-19,https://www.lcsc.com/product-detail/C84681.html,
+U5,Diodes Incorporated,AP63203WU-7,C780769,8861,2026-09-20,https://www.lcsc.com/product-detail/C780769.html,"TSOT26; fixed 3.3V buck; public search snapshot, refresh at order"
+K1,Panasonic,TQ2SA-5V,C2858038,1957,2026-09-19,https://www.lcsc.com/product-detail/C2858038.html,JLCPCB assembly listing confirmed; order-time quantity not exposed in public page
+K2,Panasonic,TQ2SA-5V,C2858038,1957,2026-09-19,https://www.lcsc.com/product-detail/C2858038.html,JLCPCB assembly listing confirmed; order-time quantity not exposed in public page
+Q1,JSCJ,MMBT2222A 1P,C8512,513300,2026-09-19,https://www.lcsc.com/product-detail/C8512.html,
+Q2,JSCJ,MMBT2222A 1P,C8512,513300,2026-09-19,https://www.lcsc.com/product-detail/C8512.html,
+D1,Texas Instruments,TPD2E2U06DRLR,C1972959,9085,2026-09-19,https://www.lcsc.com/product-detail/C1972959.html,
+D2,Nexperia,"PESD5V0S1BA,115",C19224,20155,2026-09-19,https://www.lcsc.com/product-detail/C19224.html,
+D3,Littelfuse,SMF5.0A,C151296,42985,2026-09-19,https://www.lcsc.com/product-detail/C151296.html,
+D4,JSCJ,1N4148WS,C2128,659100,2026-09-19,https://www.lcsc.com/product-detail/C2128.html,
+D5,JSCJ,1N4148WS,C2128,659100,2026-09-19,https://www.lcsc.com/product-detail/C2128.html,
+F1,BHFUSE,BSMD1206-100-6V,C883129,54490,2026-09-19,https://www.lcsc.com/product-detail/C883129.html,1A hold at 25C; 1.8A trip; 0.27 ohm R1 max; public search snapshot crawled 2 months ago; external 5V supply
+C1,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,1845340,2026-09-19,https://www.lcsc.com/product-detail/C15850.html,10uF 25V X5R 0805
+C8,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,1845340,2026-09-19,https://www.lcsc.com/product-detail/C15850.html,10uF 25V X5R 0805
+C2,Samsung Electro-Mechanics,CL31A226KAHNNNE,C12891,416640,2026-09-20,https://www.lcsc.com/product-detail/C12891.html,22uF 25V X5R 1206; verify effective capacitance at operating bias
+C3,Samsung Electro-Mechanics,CL31A226KAHNNNE,C12891,416640,2026-09-20,https://www.lcsc.com/product-detail/C12891.html,22uF 25V X5R 1206; verify effective capacitance at operating bias
+C11,Samsung Electro-Mechanics,CL10A105KO8NNNC,C1592,3783100,2026-09-19,https://www.lcsc.com/product-detail/C1592.html,1uF 16V X5R 0603
+C4,YAGEO,CC0603KRX7R9BB104,C14663,5995000,2026-09-19,https://www.lcsc.com/product-detail/C14663.html,100nF 50V X7R 0603
+C5,YAGEO,CC0603KRX7R9BB104,C14663,5995000,2026-09-19,https://www.lcsc.com/product-detail/C14663.html,100nF 50V X7R 0603
+C7,YAGEO,CC0603KRX7R9BB104,C14663,5995000,2026-09-19,https://www.lcsc.com/product-detail/C14663.html,100nF 50V X7R 0603
+C9,YAGEO,CC0603KRX7R9BB104,C14663,5995000,2026-09-19,https://www.lcsc.com/product-detail/C14663.html,100nF 50V X7R 0603
+C10,YAGEO,CC0603KRX7R9BB104,C14663,5995000,2026-09-19,https://www.lcsc.com/product-detail/C14663.html,100nF 50V X7R 0603
+C6,Samsung Electro-Mechanics,CL31A226KAHNNNE,C12891,416640,2026-09-20,https://www.lcsc.com/product-detail/C12891.html,22uF 25V X5R 1206; verify effective capacitance at operating bias
+R1,UNI-ROYAL,0603WAF5101T5E,C23186,22046700,2026-09-19,https://www.lcsc.com/product-detail/C23186.html,5.1k 1% 0603
+R2,UNI-ROYAL,0603WAF5101T5E,C23186,22046700,2026-09-19,https://www.lcsc.com/product-detail/C23186.html,5.1k 1% 0603
+R4,UNI-ROYAL,0603WAF1002T5E,C25804,640600,2026-09-19,https://www.lcsc.com/product-detail/C25804.html,10k 1% 0603
+R5,UNI-ROYAL,0603WAF1002T5E,C25804,640600,2026-09-19,https://www.lcsc.com/product-detail/C25804.html,10k 1% 0603
+R6,UNI-ROYAL,0603WAF1002T5E,C25804,640600,2026-09-19,https://www.lcsc.com/product-detail/C25804.html,10k 1% 0603
+R7,UNI-ROYAL,0603WAF1002T5E,C25804,640600,2026-09-19,https://www.lcsc.com/product-detail/C25804.html,10k 1% 0603
+R8,UNI-ROYAL,0603WAF1002T5E,C25804,640600,2026-09-19,https://www.lcsc.com/product-detail/C25804.html,10k 1% 0603
+R9,UNI-ROYAL,0603WAF1002T5E,C25804,640600,2026-09-19,https://www.lcsc.com/product-detail/C25804.html,10k 1% 0603
+R10,UNI-ROYAL,0603WAF1002T5E,C25804,640600,2026-09-19,https://www.lcsc.com/product-detail/C25804.html,10k 1% 0603
+R11,UNI-ROYAL,0603WAF4700T5E,C23179,5225100,2026-09-19,https://www.lcsc.com/product-detail/C23179.html,470R 1% 0603
+R12,UNI-ROYAL,0603WAF4700T5E,C23179,5225100,2026-09-19,https://www.lcsc.com/product-detail/C23179.html,470R 1% 0603
+R18,UNI-ROYAL,0603WAF4700T5E,C23179,5225100,2026-09-19,https://www.lcsc.com/product-detail/C23179.html,470R 1% 0603
+R13,UNI-ROYAL,0603WAF1001T5E,C21190,9480500,2026-09-19,https://www.lcsc.com/product-detail/C21190.html,1k 1% 0603
+R14,UNI-ROYAL,0603WAF1001T5E,C21190,9480500,2026-09-19,https://www.lcsc.com/product-detail/C21190.html,1k 1% 0603
+R15,UNI-ROYAL,0603WAF1001T5E,C21190,9480500,2026-09-19,https://www.lcsc.com/product-detail/C21190.html,1k 1% 0603
+R16,UNI-ROYAL,0603WAF1001T5E,C21190,9480500,2026-09-19,https://www.lcsc.com/product-detail/C21190.html,1k 1% 0603
+LED1,LITEON,LTST-C170KGKT,C98221,259120,2026-09-19,https://www.lcsc.com/product-detail/C98221.html,Yellow-green 0805
+LED2,Hubei KENTO Elec,KT-0805B,C2293,38650,2026-09-19,https://www.lcsc.com/product-detail/C2293.html,Blue 0805; brightness at 3.3V requires test
+LED3,Hubei KENTO Elec,KT-0805Y,C2296,332000,2026-09-19,https://www.lcsc.com/product-detail/C2296.html,Yellow 0805
+SW1,E-Switch,TL3342F160QG,C2886898,2477,2026-09-19,https://www.lcsc.com/product-detail/C2886898.html,
+SW2,E-Switch,TL3342F160QG,C2886898,2477,2026-09-19,https://www.lcsc.com/product-detail/C2886898.html,
+SW3,E-Switch,TL3342F160QG,C2886898,2477,2026-09-19,https://www.lcsc.com/product-detail/C2886898.html,
+C12,YAGEO,CC0603KRX7R9BB104,C14663,5995000,2026-09-20,https://www.lcsc.com/product-detail/C14663.html,100nF 50V X7R 0603; BST-SW
+C13,YAGEO,CC0603KRX7R9BB104,C14663,5995000,2026-09-20,https://www.lcsc.com/product-detail/C14663.html,100nF 50V X7R 0603; VIN-GND
+L1,TDK,VLS5045EX-4R7M,C307876,4335,2026-09-20,https://www.lcsc.com/product-detail/C307876.html,4.7uH +/-20%; Isat 4.4A; Itemp 3.2A; DCR 36mohm +/-30%; public page crawled yesterday

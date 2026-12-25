@@ -1,0 +1,56 @@
+# KiCad project .gitignore
+# Tracks source files (.kicad_pro, .kicad_sch, .kicad_pcb, symbol/footprint libs)
+# and ignores auto-generated, backup, and per-user files.
+
+# Editor local history (VSCode local-history extension 등)
+.history/
+
+# macOS Finder 메타데이터
+.DS_Store
+**/.DS_Store
+.idea/
+
+# Backups
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*_saved.kicad_pcb
+*.bak
+*.000
+
+# Auto-save / temporary files
+\#auto_saved_files\#
+*~
+*.tmp
+
+# Lock files
+*.lck
+~*.lck
+
+# Per-user project local settings (UI state, not meant to be shared)
+*.kicad_prl
+
+# Cache files
+fp-info-cache
+*.cache.lib
+sym-lib-table.bak
+
+# Netlist / exports
+*.net
+*.dsn
+*.ses
+
+# Local library table overrides
+fp-lib-table-local
+
+# Fabrication / generated outputs
+/gerbers/
+*.zip
+
+# Local archives and standalone assets outside the public release
+/production/
+/variants/
+/libraries/
+/fp-lib-table
+/sym-lib-table
+/AGENTS.md

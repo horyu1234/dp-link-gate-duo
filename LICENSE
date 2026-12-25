@@ -1,0 +1,30 @@
+DP Link Gate Duo
+Copyright (c) 2026 horyu1234 and contributors
+Source Location: https://github.com/horyu1234/dp-link-gate-duo
+
+This repository uses separate licenses by material. They are not a choice
+of alternative licenses for the same work.
+
+Hardware — CERN-OHL-S-2.0
+The original hardware design, including the KiCad project, schematics,
+PCB, design rules, BOM and any original hardware library contributions,
+is licensed under the CERN Open Hardware Licence Version 2 – Strongly
+Reciprocal. See LICENSES/CERN-OHL-S-2.0.txt. The design is distributed
+WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, including merchantability or
+fitness for a particular purpose. Keep the Source Location notice.
+
+Software — AGPL-3.0-only
+Original software, including scripts and source code examples in
+documentation, is licensed under the GNU Affero General Public License
+version 3 only. See LICENSES/AGPL-3.0-only.txt. This software is provided
+without warranty, including merchantability or fitness for a particular
+purpose. No device firmware is distributed in this revision.
+
+Documentation — CC-BY-SA-4.0
+Original prose and illustrations in the READMEs and docs are licensed
+under Creative Commons Attribution-ShareAlike 4.0 International. Attribute
+DP Link Gate Duo contributors, link to the source and license, and
+indicate changes. See LICENSES/CC-BY-SA-4.0.txt.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Third-party materials retain their own terms. See THIRD_PARTY_NOTICES.md.
