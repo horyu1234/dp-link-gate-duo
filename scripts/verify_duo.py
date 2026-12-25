@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: AGPL-3.0-only
-"""Check the D04 pin map, assembly table and ERC with KiCad 10."""
+"""Check the D05 pin map, assembly table and ERC with KiCad 10."""
 import csv
 import json
 import subprocess
@@ -38,10 +38,19 @@ def expected_pins():
                        ('-', 'H8 J8 H5 J5 J3 J7'), ('MUX_EN', 'B7'), ('SEL_B', 'A1')]:
         for ball in group.split():
             pins['U1.' + ball] = net
-    assign('U2', 'MON_HPD GND - C_HPD V5 HPD_EN')
-    assign('U3', 'V3V3 EN LED1 LED2 LED_OFF KEY1 STRAP8 BOOT GND KEY2 KEY_OFF '
-                 'MB_RX USB_DM_M USB_DP_M HPD_EN STRAP2 SEL_B MUX_EN GND')
-    assign('U4', 'V3V3 V5 V5 GND BUCK_SW BST')
+    assign('U2', 'HPD_LED GND C_HPD MON_HPD')
+    assign('R20', 'HPD_EN HPD_LED')
+    for i in range(24):
+        assign(f'D{9+i}', f'{"ABC"[i//8]}_ML{i%8//2}_{"PN"[i%2]} GND')
+    assign('U3', 'V3V3 EN LED1 LED2 LED_OFF KEY1 STRAP8 BOOT GND KEY2 MB_RX '
+                 'OFF_IN USB_DM_M USB_DP_M HPD_EN STRAP2 SEL_B MUX_EN GND')
+    assign('U4', 'V3V3 V5_SW V5_SW GND BUCK_SW BST')
+    assign('R21', 'KEY_OFF OFF_IN')
+    assign('U6', 'V5 GND V5 SLEW - V5_SW')
+    assign('C13', 'V5 GND')
+    assign('C14', 'V5 SLEW')
+    for i, signal in enumerate('CC1 CC2 KEY1 KEY2 KEY_OFF BOOT EN'.split(), 33):
+        assign(f'D{i}', signal + ' GND')
     assign('J4', 'V3V3 GND SEL_B MUX_EN')
     for side, cc in [('A', 'CC1'), ('B', 'CC2')]:
         for pin, net in zip([1, 4, 5, 6, 7, 8, 9, 12],
@@ -52,7 +61,9 @@ def expected_pins():
     assign('D5', '- - USB_DP GND USB_DM')
     assign('L1', 'BUCK_SW V3V3')
     assign('F1', 'VBUS V5')
-    for i, net in enumerate('V3V3 V3V3 V3V3 V3V3 EN V5 V5 V5 BST V3V3 V3V3'.split(), 1):
+    for i, net in enumerate('V3V3 V3V3 V3V3 V3V3 EN - V5_SW V5_SW BST V3V3 V3V3'.split(), 1):
+        if i == 6:  # retired U2 bypass
+            continue
         assign(f'C{i}', net + (' BUCK_SW' if i == 9 else ' GND'))
     for i, net in enumerate('KEY1 KEY2 KEY_OFF BOOT EN'.split(), 1):
         assign(f'SW{i}', net + ' GND')

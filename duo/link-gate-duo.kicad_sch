@@ -3,465 +3,14 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "dd9a1bd6-0b72-45b0-8c59-a19827c119d8")
-	(paper "A2")
+	(paper "User" 594 520)
 	(title_block
 		(title "Link Gate Duo / LGD-DP2 / 2:1 Video Switch + RS-485")
 		(date "2026-12-25")
-		(rev "D04")
+		(rev "D05")
 		(company "Hyunoh Ryu")
 	)
 	(lib_symbols
-		(symbol "Analog_Switch:TS5A3160DBV"
-			(pin_names
-				(offset 0.127)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -3.175 4.699 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "TS5A3160DBV"
-				(at -3.175 2.921 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-				(at 0.635 -13.335 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ts5a3160.pdf"
-				(at 0.635 -11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "Single SPDT Analog Switch, 1.65-V to 5.5-V Single-Supply Operation, 1Ohm Ron, SOT-23-6"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Analog Switch"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TS5A3160DBV_1_1"
-				(polyline
-					(pts
-						(xy -5.08 0) (xy -2.794 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -3.81 4.445)
-					(end 3.81 -4.445)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center -2.159 0)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.651 0.127) (xy 2.54 1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.254) (xy 0 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.254) (xy 0 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.254) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.762) (xy 0 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.778) (xy 0 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.286) (xy 0 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.794) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.302) (xy 0 -3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.81) (xy 0 -3.556)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -4.318) (xy 0 -4.064)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -5.08) (xy 0 -4.572)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.159 2.54)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.159 -2.54)
-					(radius 0.508)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 2.794 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 -2.54) (xy 2.794 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TS5A3160DBV_2_0"
-				(pin power_in line
-					(at 0 -12.7 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 12.7 270)
-					(length 2.54)
-					(name "V+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TS5A3160DBV_2_1"
-				(rectangle
-					(start -3.81 10.16)
-					(end 3.81 -10.16)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -2462,6 +2011,167 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Duo:AQY212GS"
+			(pin_names
+				(offset 0.8)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AQY212GS"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Duo:PhotoMOS_SOP4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AQY212GS_1_1"
+				(rectangle
+					(start -10.16 6.35)
+					(end 10.16 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 3.81) (xy 1.27 -3.81)
+					)
+					(stroke
+						(width 0.3)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -15.24 3.81 0)
+					(length 5.08)
+					(name "LED+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -3.81 0)
+					(length 5.08)
+					(name "LED-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -3.81 180)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 3.81 180)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
 							)
 						)
 					)
@@ -4617,6 +4327,212 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Management:TPS22917DBV"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -6.35 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS22917DBV"
+				(at 2.54 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps22917.pdf"
+				(at 1.27 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "1V to 5.5V, 2A, 80mΩ Ultra-Low Leakage Load Switch, SOT23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "high-side power distribution switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS22917DBV_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS22917DBV_1_1"
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "ON"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "CT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "QOD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:TPD2E2U06DRL"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -6009,7 +5925,7 @@
 		)
 		(uuid "1a4545a3-ae81-45c3-829c-8e3d5041292f")
 	)
-	(text "GPIO8 TX after boot. GPIO21 RX via R18. SW6 ON: 120R at bus ends only."
+	(text "GPIO8 TX after boot. GPIO20 RX via R18. SW6 ON: 120R at bus ends only."
 		(exclude_from_sim no)
 		(at 398.78 388.62 0)
 		(effects
@@ -6097,7 +6013,7 @@
 		)
 		(uuid "58291888-c3da-4e15-8420-b4067ad99114")
 	)
-	(text "1   HPD_EN low, then MUX_EN low."
+	(text "1   HPD_EN low, wait for U2 release, then MUX_EN low."
 		(exclude_from_sim no)
 		(at 394.97 292.1 0)
 		(effects
@@ -6152,7 +6068,7 @@
 		)
 		(uuid "85a55086-8271-47b4-abef-103c50266477")
 	)
-	(text "D04    ENGINEERING DRAFT    /    NOT FOR FABRICATION"
+	(text "D05    ENGINEERING DRAFT    /    NOT FOR FABRICATION"
 		(exclude_from_sim no)
 		(at 106.68 25.4 0)
 		(effects
@@ -6173,6 +6089,17 @@
 			(justify left)
 		)
 		(uuid "970aac66-e061-42cf-b96d-4432ec7341c3")
+	)
+	(text "07    /    ESD    /    MAIN LINK A, B, C    /    CC AND KEYS"
+		(exclude_from_sim no)
+		(at 25.4 415.29 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left bottom)
+		)
+		(uuid "9751fa92-4ad9-4893-a119-0abaf31e110f")
 	)
 	(text "USB D- = GPIO18    /    D+ = GPIO19"
 		(exclude_from_sim no)
@@ -6217,6 +6144,17 @@
 			(justify left)
 		)
 		(uuid "b6e6d87a-d37e-472c-bfdc-c1342a39b9a6")
+	)
+	(text "V5 SOFT START    /    CT to VIN"
+		(exclude_from_sim no)
+		(at 229.87 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1e47f68-bd42-4fa9-a99b-774e0ea4c7a3")
 	)
 	(text "Monitor J4 only. No second supply."
 		(exclude_from_sim no)
@@ -6264,10 +6202,6 @@
 		(uuid "1f2b0f92-4cbd-44fe-8520-66331891ed38")
 	)
 	(no_connect
-		(at 433.07 232.41)
-		(uuid "1f566d73-f574-41f1-b892-815a590747df")
-	)
-	(no_connect
 		(at 346.71 74.93)
 		(uuid "1f7a6a64-39f3-49d9-9074-4776d8ce17b6")
 	)
@@ -6282,6 +6216,10 @@
 	(no_connect
 		(at 346.71 97.79)
 		(uuid "4a3e6dfb-af5b-44c4-818d-2fa0fdb0d9c6")
+	)
+	(no_connect
+		(at 266.7 66.04)
+		(uuid "4b2de2f1-d3b1-4b83-bb4d-6698ef531d3a")
 	)
 	(no_connect
 		(at 278.13 375.92)
@@ -6513,16 +6451,6 @@
 	)
 	(wire
 		(pts
-			(xy 425.45 242.57) (xy 425.45 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d6b336e-d5e0-42fe-ab98-25aa9c6b1afc")
-	)
-	(wire
-		(pts
 			(xy 144.78 219.71) (xy 149.86 219.71)
 		)
 		(stroke
@@ -6613,16 +6541,6 @@
 	)
 	(wire
 		(pts
-			(xy 490.22 247.65) (xy 490.22 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15761508-de05-4122-a150-513ac86c43b7")
-	)
-	(wire
-		(pts
 			(xy 469.9 43.18) (xy 473.71 43.18)
 		)
 		(stroke
@@ -6630,16 +6548,6 @@
 			(type default)
 		)
 		(uuid "16111936-e76a-4a14-9dc7-3afb927a1f8b")
-	)
-	(wire
-		(pts
-			(xy 490.22 222.25) (xy 490.22 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16c1b9ff-ef82-4875-bb61-572b2e096446")
 	)
 	(wire
 		(pts
@@ -8233,16 +8141,6 @@
 	)
 	(wire
 		(pts
-			(xy 537.21 252.73) (xy 533.4 252.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a70f9d9f-ccbb-4a30-b515-8fa10aef9223")
-	)
-	(wire
-		(pts
 			(xy 148.59 289.56) (xy 144.78 289.56)
 		)
 		(stroke
@@ -8403,16 +8301,6 @@
 	)
 	(wire
 		(pts
-			(xy 417.83 234.95) (xy 414.02 234.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b76ddffc-36a8-456f-9a96-31325f06acc0")
-	)
-	(wire
-		(pts
 			(xy 162.56 57.15) (xy 157.48 57.15)
 		)
 		(stroke
@@ -8520,16 +8408,6 @@
 			(type default)
 		)
 		(uuid "c481e753-3efb-477f-aa07-6faa46887d58")
-	)
-	(wire
-		(pts
-			(xy 433.07 237.49) (xy 436.88 237.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c57959a9-dd6a-49a5-b0b1-9731a8278243")
 	)
 	(wire
 		(pts
@@ -9043,16 +8921,6 @@
 	)
 	(wire
 		(pts
-			(xy 537.21 245.11) (xy 533.4 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa9f80d7-68be-49e8-ae72-a66d313e3356")
-	)
-	(wire
-		(pts
 			(xy 553.72 69.85) (xy 549.91 69.85)
 		)
 		(stroke
@@ -9142,6 +9010,16 @@
 		(uuid "02739faa-178d-49ff-9e1f-6cc2b617b2ba")
 	)
 	(label "GND"
+		(at 373.38 430.53 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "02c5c763-dd2a-4d78-9ee3-3470ebe83a6c")
+	)
+	(label "GND"
 		(at 330.2 372.11 0)
 		(effects
 			(font
@@ -9171,26 +9049,6 @@
 		)
 		(uuid "0357ca72-712a-41ca-86f9-496ae6fd2f66")
 	)
-	(label "V5"
-		(at 490.22 218.44 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "03bd64f0-e196-42df-bafe-7820101b2788")
-	)
-	(label "C_HPD"
-		(at 414.02 234.95 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "057d37fd-d34d-4176-bff7-f17cc0103042")
-	)
 	(label "B_HPD"
 		(at 367.03 363.22 180)
 		(effects
@@ -9200,6 +9058,26 @@
 			(justify right bottom)
 		)
 		(uuid "0652dd8c-f7db-4c8d-a952-8c686aae7753")
+	)
+	(label "EN"
+		(at 430.53 487.68 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "0675e7fd-e7e1-4adc-82f0-79bae3d4cc1c")
+	)
+	(label "MON_HPD"
+		(at 492.76 231.14 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "0a179bd5-2b6b-463e-95db-b5a8895ff0b4")
 	)
 	(label "B_HPD"
 		(at 157.48 140.97 180)
@@ -9220,6 +9098,16 @@
 			(justify right bottom)
 		)
 		(uuid "0a92e737-1c8d-400e-bae7-33cbb47396a4")
+	)
+	(label "C_ML1_P"
+		(at 171.45 468.63 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "0b1aab89-cafe-4858-95fd-6040fd617e4f")
 	)
 	(label "C_ML3_P"
 		(at 223.52 76.2 0)
@@ -9320,6 +9208,16 @@
 			(justify right bottom)
 		)
 		(uuid "14e9783c-5206-47c8-8918-452b7c8f8007")
+	)
+	(label "HPD_EN"
+		(at 426.72 231.14 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "14f60b66-3fca-49b5-a2e1-ce543845c019")
 	)
 	(label "A_ML1_N"
 		(at 157.48 64.77 180)
@@ -9432,6 +9330,16 @@
 		(uuid "1b731407-7bc9-412b-9975-eda78ab1c907")
 	)
 	(label "GND"
+		(at 49.53 430.53 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c331c7b-2669-44f1-a8cf-aa671644e8cb")
+	)
+	(label "GND"
 		(at 101.6 308.61 180)
 		(effects
 			(font
@@ -9471,6 +9379,16 @@
 		)
 		(uuid "1da516d6-6f1b-4a81-b394-88c54ae23739")
 	)
+	(label "KEY_OFF"
+		(at 300.99 487.68 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "1e9c9758-b68b-4222-8919-60bd50915c63")
+	)
 	(label "GND"
 		(at 66.04 209.55 0)
 		(effects
@@ -9501,7 +9419,7 @@
 		)
 		(uuid "2059ec65-e8b5-4bee-8357-9a83f83f3ec8")
 	)
-	(label "MB_RX"
+	(label "OFF_IN"
 		(at 474.98 45.72 0)
 		(effects
 			(font
@@ -9520,6 +9438,16 @@
 			(justify right bottom)
 		)
 		(uuid "213a5eaa-86cd-45c0-a85f-ccb53f9ec30f")
+	)
+	(label "C_ML3_P"
+		(at 430.53 468.63 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "218e8966-6481-478d-b900-0e2dc5bed2c3")
 	)
 	(label "GND"
 		(at 234.95 327.66 180)
@@ -9561,7 +9489,7 @@
 		)
 		(uuid "24b592ee-b20b-4560-ba59-d72265a6bcea")
 	)
-	(label "V5"
+	(label "V5_SW"
 		(at 234.95 320.04 180)
 		(effects
 			(font
@@ -9612,6 +9540,16 @@
 		(uuid "265676cd-f140-49bf-9855-a742608e6095")
 	)
 	(label "GND"
+		(at 179.07 430.53 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "26760be3-c089-4564-9767-dda8bde0359a")
+	)
+	(label "GND"
 		(at 224.79 304.8 0)
 		(effects
 			(font
@@ -9630,6 +9568,16 @@
 			(justify left bottom)
 		)
 		(uuid "288fdb1b-792a-46cb-b0ae-99fefce3d5a5")
+	)
+	(label "GND"
+		(at 373.38 487.68 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "28b5371e-ba43-420f-87fe-2dfeaba1ac4b")
 	)
 	(label "KEY1"
 		(at 459.74 137.16 180)
@@ -9661,15 +9609,25 @@
 		)
 		(uuid "290880e7-a073-40de-b433-543dea29820b")
 	)
-	(label "HPD_EN"
-		(at 425.45 246.38 0)
+	(label "GND"
+		(at 462.28 238.76 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "299175d1-3883-4afe-837e-fe1c3a07e42f")
+	)
+	(label "GND"
+		(at 243.84 449.58 0)
 		(effects
 			(font
 				(size 1.016 1.016)
 			)
 			(justify left bottom)
 		)
-		(uuid "2959e635-3d3c-4360-b316-03309e2ee19e")
+		(uuid "2a21cebb-cea0-4c7b-895b-cef7b1f27dcd")
 	)
 	(label "USB_DP"
 		(at 144.78 300.99 180)
@@ -9721,6 +9679,16 @@
 		)
 		(uuid "2daf2f83-3027-4a45-a1fb-9a751d3cca23")
 	)
+	(label "V5"
+		(at 237.49 90.17 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "2e1fd43d-3ff8-45be-af3e-cf5e899fa36a")
+	)
 	(label "STRAP8"
 		(at 331.47 198.12 180)
 		(effects
@@ -9770,6 +9738,16 @@
 			(justify left bottom)
 		)
 		(uuid "31967ea3-20ab-45f6-9453-5c1f24f6a933")
+	)
+	(label "KEY_OFF"
+		(at 246.38 151.13 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "31fc2c9e-056c-4d52-a255-0e25445703a2")
 	)
 	(label "C_ML3_N"
 		(at 351.79 25.4 0)
@@ -9821,15 +9799,15 @@
 		)
 		(uuid "3436b7ad-cefa-4498-ac47-a316e7038a37")
 	)
-	(label "MON_HPD"
-		(at 436.88 237.49 0)
+	(label "B_ML0_N"
+		(at 106.68 449.58 180)
 		(effects
 			(font
 				(size 1.016 1.016)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "35ffe8ef-0349-414f-a43f-4e1ab1dac953")
+		(uuid "3576d2ef-fe54-443b-baaa-a3ae795557ce")
 	)
 	(label "SEL_B"
 		(at 157.48 151.13 180)
@@ -9861,6 +9839,16 @@
 		)
 		(uuid "38c2956e-0813-4598-bb5e-b8fa9a351d0a")
 	)
+	(label "GND"
+		(at 502.92 468.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "38ea53a5-3fae-46ee-94c6-4bc1fe8d5de7")
+	)
 	(label "C_ML0_N"
 		(at 351.79 59.69 0)
 		(effects
@@ -9870,6 +9858,26 @@
 			(justify left bottom)
 		)
 		(uuid "391f7f8b-21dc-4569-956a-35baa781bdab")
+	)
+	(label "OFF_IN"
+		(at 246.38 158.75 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "39a2990b-001b-47c2-bceb-2d83b690fe96")
+	)
+	(label "B_ML3_P"
+		(at 430.53 449.58 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c3a2d79-33b0-4b27-b8fb-76dfc41cede8")
 	)
 	(label "RS_TERM"
 		(at 325.12 241.3 180)
@@ -9901,6 +9909,16 @@
 		)
 		(uuid "3fc3b8bb-9519-4ff7-ba16-68e3f81f0e56")
 	)
+	(label "A_ML2_N"
+		(at 365.76 430.53 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "3fc4f2a4-2ba9-4185-86ef-031542bd17a6")
+	)
 	(label "C_ML1_P"
 		(at 351.79 55.88 0)
 		(effects
@@ -9920,6 +9938,16 @@
 			(justify right bottom)
 		)
 		(uuid "40d3c11b-b5a7-449f-b00a-b9c3bf7cea28")
+	)
+	(label "C_HPD"
+		(at 492.76 238.76 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "41083b9c-bce7-482b-9b47-86d894a9677f")
 	)
 	(label "B_ML3_N"
 		(at 66.04 194.31 0)
@@ -10041,6 +10069,16 @@
 		)
 		(uuid "4b6cfb24-d07c-49a6-97da-43438373e1cc")
 	)
+	(label "C_ML2_N"
+		(at 365.76 468.63 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "4d861472-784d-4caf-84d2-de9d85ba7771")
+	)
 	(label "GND"
 		(at 351.79 113.03 0)
 		(effects
@@ -10091,6 +10129,16 @@
 		)
 		(uuid "4fe43b44-8590-4704-aa05-804034b02867")
 	)
+	(label "GND"
+		(at 114.3 468.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "5046d78a-381b-4e84-a2a1-2feefcecc449")
+	)
 	(label "V3V3"
 		(at 549.91 77.47 180)
 		(effects
@@ -10110,6 +10158,16 @@
 			(justify right bottom)
 		)
 		(uuid "508fabd2-7580-41f2-8254-ed2abe68397c")
+	)
+	(label "SLEW"
+		(at 270.51 97.79 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "50cd7c73-1a51-4b6d-b282-9005a9580813")
 	)
 	(label "B_ML3_N"
 		(at 157.48 129.54 180)
@@ -10171,6 +10229,16 @@
 		)
 		(uuid "55981ac0-7c21-4654-bba2-5556dfc9f316")
 	)
+	(label "C_ML0_N"
+		(at 106.68 468.63 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "559adc51-d62c-4199-91dc-c296c7ca2136")
+	)
 	(label "B_ML0_P"
 		(at 66.04 152.4 0)
 		(effects
@@ -10190,6 +10258,26 @@
 			(justify left bottom)
 		)
 		(uuid "58842d62-9380-4b69-818c-02ef5f1fe353")
+	)
+	(label "A_ML1_N"
+		(at 236.22 430.53 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "588d6aae-7252-42a9-91da-7183c82d9a1e")
+	)
+	(label "GND"
+		(at 502.92 430.53 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "58b62bf8-a22e-4d3d-a944-1dcd67b9224f")
 	)
 	(label "A_ML0_N"
 		(at 66.04 33.02 0)
@@ -10251,6 +10339,26 @@
 		)
 		(uuid "5c21987c-c116-46f1-940d-c581877c59a1")
 	)
+	(label "A_ML3_N"
+		(at 495.3 430.53 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "5c6f3469-b022-433d-9e80-38c38ffe04e9")
+	)
+	(label "C_ML0_P"
+		(at 41.91 468.63 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "5d33aaeb-035b-4596-9026-c48dbf559102")
+	)
 	(label "GND"
 		(at 157.48 161.29 180)
 		(effects
@@ -10260,6 +10368,16 @@
 			(justify right bottom)
 		)
 		(uuid "5de4c720-bbe7-41ac-9fc2-a9e673f31b50")
+	)
+	(label "HPD_LED"
+		(at 462.28 231.14 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "5e247efb-cc2d-4946-a280-4b851c61d569")
 	)
 	(label "C_AUX_N"
 		(at 185.42 375.92 180)
@@ -10291,6 +10409,26 @@
 		)
 		(uuid "5f4f5764-fd94-4363-af58-c4a8723ae841")
 	)
+	(label "GND"
+		(at 114.3 487.68 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f9dede1-ac4e-4f5e-97b3-8cc9b3dc9abe")
+	)
+	(label "V5_SW"
+		(at 266.7 60.96 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "6164be57-9c0c-441c-97af-53b5744ba52d")
+	)
 	(label "A_HPD"
 		(at 157.48 91.44 180)
 		(effects
@@ -10311,6 +10449,16 @@
 		)
 		(uuid "61dbd4ef-66ac-434c-8ad5-f12c55d9b3f9")
 	)
+	(label "A_ML0_N"
+		(at 106.68 430.53 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "6256f5fc-2b65-4817-9dd6-34c2b2e6b452")
+	)
 	(label "GND"
 		(at 351.79 101.6 0)
 		(effects
@@ -10320,6 +10468,26 @@
 			(justify left bottom)
 		)
 		(uuid "634a93b7-a0d0-47d1-b4db-b05be3c2d2d9")
+	)
+	(label "CC1"
+		(at 41.91 487.68 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "63600c86-891b-4355-a3cd-fa285bf306b2")
+	)
+	(label "B_ML3_N"
+		(at 495.3 449.58 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "640df9ae-b168-4173-9652-eb4c32bf9613")
 	)
 	(label "GND"
 		(at 66.04 82.55 0)
@@ -10362,6 +10530,16 @@
 		(uuid "66f59b70-976e-41e3-a442-636b16b6df29")
 	)
 	(label "GND"
+		(at 373.38 468.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "69281131-2d58-42cc-b202-9f2727d12c09")
+	)
+	(label "GND"
 		(at 123.19 384.81 0)
 		(effects
 			(font
@@ -10370,6 +10548,16 @@
 			(justify left bottom)
 		)
 		(uuid "6a0d8560-2b75-4a09-aa7b-5c1c5c02593b")
+	)
+	(label "KEY2"
+		(at 236.22 487.68 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "6a614b8d-f2ff-4d28-b575-123e25363473")
 	)
 	(label "BUCK_SW"
 		(at 273.05 327.66 180)
@@ -10421,6 +10609,16 @@
 		)
 		(uuid "71413877-c475-4194-a97b-f7c1b34368fd")
 	)
+	(label "GND"
+		(at 179.07 449.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "714fa047-8743-49ac-8c75-2147361c3616")
+	)
 	(label "EN"
 		(at 435.61 43.18 180)
 		(effects
@@ -10441,6 +10639,16 @@
 		)
 		(uuid "71be0147-239f-4494-9922-4d3028da82ec")
 	)
+	(label "V5"
+		(at 246.38 60.96 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "71e08928-1f53-4cd9-bc05-2d2e78a9b8bf")
+	)
 	(label "LED_OFF"
 		(at 435.61 63.5 180)
 		(effects
@@ -10460,6 +10668,16 @@
 			(justify right bottom)
 		)
 		(uuid "73b56130-104c-4c84-85b1-82a204a2b3dd")
+	)
+	(label "GND"
+		(at 179.07 468.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "751a27b0-6cf2-49fe-b390-659a49429e47")
 	)
 	(label "GND"
 		(at 185.42 220.98 180)
@@ -10501,6 +10719,16 @@
 		)
 		(uuid "7744c4fb-4042-4345-99af-cce672cc4a75")
 	)
+	(label "GND"
+		(at 308.61 487.68 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a53e22c-0da2-4f27-bf2f-5eb2f2d8be4a")
+	)
 	(label "BUCK_SW"
 		(at 284.48 288.29 180)
 		(effects
@@ -10510,6 +10738,16 @@
 			(justify right bottom)
 		)
 		(uuid "7a8b6147-d488-4814-a5d6-8bcd3b76d9c7")
+	)
+	(label "GND"
+		(at 308.61 468.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b2b8e27-c982-47e8-848f-abb2b0a6106d")
 	)
 	(label "B_AUX_N"
 		(at 111.76 375.92 180)
@@ -10611,16 +10849,6 @@
 		)
 		(uuid "84319243-a91b-4a7b-ad35-673fbfbdce27")
 	)
-	(label "GND"
-		(at 490.22 251.46 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "851afb36-ab1e-49dd-a6c7-b5e32b904b46")
-	)
 	(label "USB_DM_M"
 		(at 144.78 289.56 180)
 		(effects
@@ -10640,6 +10868,16 @@
 			(justify right bottom)
 		)
 		(uuid "86b0e61f-f6eb-4f6a-a0a3-de82bd9fc442")
+	)
+	(label "GND"
+		(at 237.49 97.79 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "879210d8-c606-4ef9-8119-e750d7a293e9")
 	)
 	(label "C_ML0_P"
 		(at 223.52 53.34 0)
@@ -10661,15 +10899,45 @@
 		)
 		(uuid "89d417af-7a2c-4dfa-a673-e41892d9508d")
 	)
-	(label "V5"
-		(at 533.4 245.11 180)
+	(label "GND"
+		(at 179.07 487.68 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a19ff88-98b8-4ab1-8c7d-889db737ed19")
+	)
+	(label "GND"
+		(at 243.84 468.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a7b9920-86fa-49c5-b204-f558781cc945")
+	)
+	(label "B_ML2_P"
+		(at 300.99 449.58 180)
 		(effects
 			(font
 				(size 1.016 1.016)
 			)
 			(justify right bottom)
 		)
-		(uuid "8d57a447-024c-439c-b0ad-157658e868f4")
+		(uuid "8a822a77-3465-4535-91ce-a556428477b6")
+	)
+	(label "CC2"
+		(at 106.68 487.68 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "8b95fa62-343a-4b42-821a-ab393eb297cf")
 	)
 	(label "AN_OFF"
 		(at 563.88 184.15 0)
@@ -10681,6 +10949,16 @@
 		)
 		(uuid "8ec4e773-c3fd-4523-b61b-edeb0e3a66c3")
 	)
+	(label "B_ML0_P"
+		(at 41.91 449.58 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ec7abd0-b5d4-495d-86c0-744f605db5d0")
+	)
 	(label "GND"
 		(at 196.85 384.81 0)
 		(effects
@@ -10690,6 +10968,16 @@
 			(justify left bottom)
 		)
 		(uuid "8eda5595-b120-42cb-a863-22e515a0580a")
+	)
+	(label "GND"
+		(at 438.15 487.68 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f23f885-6f79-4bd3-8819-26e7be4666a5")
 	)
 	(label "V3V3"
 		(at 238.76 295.91 0)
@@ -10752,6 +11040,66 @@
 		(uuid "928386c4-bd54-423a-8d9e-63787e5372c9")
 	)
 	(label "GND"
+		(at 49.53 449.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "92944d59-a41b-4154-9aa2-008eec5facf8")
+	)
+	(label "C_ML1_N"
+		(at 236.22 468.63 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "93acc4f8-68df-4cae-b178-94e4edd0f54f")
+	)
+	(label "GND"
+		(at 438.15 449.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "95229b65-fb70-4e6e-8f83-58e1dddf50d2")
+	)
+	(label "A_ML0_P"
+		(at 41.91 430.53 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "95c20040-501a-447b-835c-2f37a2cb82ff")
+	)
+	(label "A_ML3_P"
+		(at 430.53 430.53 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "98ec7565-4f7c-4e39-8d38-5c211eaf057c")
+	)
+	(label "GND"
+		(at 373.38 449.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a4c0aa5-36ee-4c5d-92d3-d544627495bc")
+	)
+	(label "GND"
 		(at 270.51 384.81 0)
 		(effects
 			(font
@@ -10760,6 +11108,16 @@
 			(justify left bottom)
 		)
 		(uuid "9a8b2e4e-378e-463e-9f58-7ecb24ee2222")
+	)
+	(label "GND"
+		(at 49.53 487.68 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b91aece-eca6-4580-87a1-6c1be8735ac6")
 	)
 	(label "KEY2"
 		(at 408.94 162.56 180)
@@ -10790,6 +11148,16 @@
 			(justify left bottom)
 		)
 		(uuid "9ef06862-95b9-459c-bda8-9b856d8f04da")
+	)
+	(label "A_ML2_P"
+		(at 300.99 430.53 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f119d96-61f0-4c2f-838f-29410145d40c")
 	)
 	(label "B_AUX_N"
 		(at 157.48 137.16 180)
@@ -10831,6 +11199,16 @@
 		)
 		(uuid "a19e234c-506f-46bb-9457-da6ba840e7c7")
 	)
+	(label "A_ML1_P"
+		(at 171.45 430.53 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "a21ce7c8-7974-42ee-8b08-8a25af2d48c8")
+	)
 	(label "B_ML1_N"
 		(at 157.48 114.3 180)
 		(effects
@@ -10840,6 +11218,16 @@
 			(justify right bottom)
 		)
 		(uuid "a4fe0ccb-2399-4f0c-aea4-5da3b7274469")
+	)
+	(label "V5"
+		(at 270.51 90.17 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "a58910a3-2852-4999-aad2-fa895e780e2c")
 	)
 	(label "A_ML3_P"
 		(at 157.48 76.2 180)
@@ -10860,6 +11248,16 @@
 			(justify left bottom)
 		)
 		(uuid "a74839f6-b14d-4b0b-8bd1-2f09ce54bd49")
+	)
+	(label "BOOT"
+		(at 365.76 487.68 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "a7c2bc42-d898-4ffe-85d6-cf395092cc2f")
 	)
 	(label "MUX_EN"
 		(at 226.06 213.36 180)
@@ -10941,6 +11339,16 @@
 		)
 		(uuid "adbd2dbf-90c9-4a1c-a42a-462afea82bdf")
 	)
+	(label "V5"
+		(at 246.38 66.04 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "afab196e-5ffc-442c-9a15-e96d71542682")
+	)
 	(label "B_ML2_N"
 		(at 66.04 182.88 0)
 		(effects
@@ -11002,16 +11410,6 @@
 		(uuid "b331c44b-be34-417c-9f93-53b426f78dc9")
 	)
 	(label "GND"
-		(at 533.4 252.73 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "b33cba23-1a54-4ff6-924c-df059645f14c")
-	)
-	(label "GND"
 		(at 351.79 82.55 0)
 		(effects
 			(font
@@ -11051,7 +11449,7 @@
 		)
 		(uuid "b4de4d04-35d4-472d-907e-c3613c3fdf1f")
 	)
-	(label "V5"
+	(label "V5_SW"
 		(at 210.82 295.91 180)
 		(effects
 			(font
@@ -11130,6 +11528,26 @@
 			(justify right bottom)
 		)
 		(uuid "b9c5fd2c-ccf7-4b78-a008-c77d4a7e210b")
+	)
+	(label "GND"
+		(at 49.53 468.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "b9f8bbea-9511-4307-987b-518d3e81ef5f")
+	)
+	(label "GND"
+		(at 243.84 430.53 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "bc2256db-4f5c-4d69-9b50-73d0811cbd27")
 	)
 	(label "GND"
 		(at 66.04 190.5 0)
@@ -11241,6 +11659,26 @@
 		)
 		(uuid "c54fa9cc-7e1b-4df0-a3e5-3cbd3310c9e6")
 	)
+	(label "GND"
+		(at 502.92 449.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5e365fa-6151-4526-ba91-8ca6e7d2d82b")
+	)
+	(label "SLEW"
+		(at 246.38 63.5 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "c688d794-2902-4dec-ad7f-fccb7df1b71d")
+	)
 	(label "A_HPD"
 		(at 314.96 372.11 180)
 		(effects
@@ -11271,6 +11709,16 @@
 		)
 		(uuid "c824f365-930f-4c60-8d5a-6f71a8bc3c05")
 	)
+	(label "GND"
+		(at 114.3 449.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "c950c9a6-0872-4e2c-88bb-7263ad07bed4")
+	)
 	(label "BOOT"
 		(at 435.61 71.12 180)
 		(effects
@@ -11291,7 +11739,7 @@
 		)
 		(uuid "caad6478-4118-470e-a8c6-4dada2bcf558")
 	)
-	(label "KEY_OFF"
+	(label "MB_RX"
 		(at 473.71 43.18 0)
 		(effects
 			(font
@@ -11351,6 +11799,16 @@
 		)
 		(uuid "d5baeca6-beea-4142-9434-0e124d861254")
 	)
+	(label "GND"
+		(at 308.61 430.53 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6932538-adcd-413e-8400-21ab9d7fa735")
+	)
 	(label "V5"
 		(at 100.33 330.2 180)
 		(effects
@@ -11360,6 +11818,16 @@
 			(justify right bottom)
 		)
 		(uuid "d7e2cac9-d342-42bf-bb00-c46bc100f31b")
+	)
+	(label "B_ML1_N"
+		(at 236.22 449.58 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "d80cb799-3c49-45ba-b574-62a28bda3de7")
 	)
 	(label "GND"
 		(at 66.04 232.41 0)
@@ -11421,7 +11889,7 @@
 		)
 		(uuid "de274328-a6ba-4536-99c3-51148cd30345")
 	)
-	(label "V5"
+	(label "V5_SW"
 		(at 196.85 320.04 180)
 		(effects
 			(font
@@ -11440,6 +11908,16 @@
 			(justify left bottom)
 		)
 		(uuid "dee8685c-688d-4d2a-9d4c-5caa0b2f1304")
+	)
+	(label "C_ML3_N"
+		(at 495.3 468.63 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "e37dfbf9-b8d1-4486-9d70-9bdb717f4801")
 	)
 	(label "C_ML0_P"
 		(at 351.79 67.31 0)
@@ -11491,6 +11969,16 @@
 		)
 		(uuid "e562da52-f67b-4c91-89c7-2f733639c0a0")
 	)
+	(label "HPD_LED"
+		(at 426.72 238.76 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "e5f0be24-13af-48e5-b95e-2e85601c119b")
+	)
 	(label "B_HPD"
 		(at 307.34 198.12 180)
 		(effects
@@ -11511,6 +11999,36 @@
 		)
 		(uuid "e6a8cf4f-015e-46f1-b370-4764a495c5af")
 	)
+	(label "B_ML2_N"
+		(at 365.76 449.58 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "e7f76e8b-b2ca-498d-b6d0-9afd13f32ff4")
+	)
+	(label "GND"
+		(at 438.15 468.63 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8616ff8-c878-413d-a3ac-f4409db431e7")
+	)
+	(label "C_ML2_P"
+		(at 300.99 468.63 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "e862b083-c60c-4ce5-8186-62f70913eeab")
+	)
 	(label "GND"
 		(at 66.04 109.22 0)
 		(effects
@@ -11520,6 +12038,16 @@
 			(justify left bottom)
 		)
 		(uuid "e8bf2e0d-4d5c-4e5d-b119-eb77163695c7")
+	)
+	(label "GND"
+		(at 308.61 449.58 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8f9aa9c-7968-4a01-bb81-84535c6b9afc")
 	)
 	(label "A_AUX_P"
 		(at 38.1 370.84 180)
@@ -11562,6 +12090,16 @@
 		(uuid "ed9889d5-c53d-454a-9733-261ff4ee4b77")
 	)
 	(label "GND"
+		(at 256.54 71.12 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee24d82d-340c-4e7f-8a23-ce862e5a3c6c")
+	)
+	(label "GND"
 		(at 508 77.47 180)
 		(effects
 			(font
@@ -11580,6 +12118,16 @@
 			(justify right bottom)
 		)
 		(uuid "eeea2503-9fd3-4ddd-b08f-261129071e80")
+	)
+	(label "B_ML1_P"
+		(at 171.45 449.58 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "eeef2b96-8a32-4a2b-807c-91bbb9944442")
 	)
 	(label "RS_B"
 		(at 485.14 365.76 0)
@@ -11640,6 +12188,16 @@
 			(justify right bottom)
 		)
 		(uuid "f17b6983-66c4-4a30-8f1f-c0c708954c77")
+	)
+	(label "KEY1"
+		(at 171.45 487.68 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "f1f08ec1-26b1-42a6-961c-c88956b991e5")
 	)
 	(label "MUX_EN"
 		(at 149.86 224.79 0)
@@ -11741,7 +12299,7 @@
 		)
 		(uuid "f6730905-9a8f-4876-841f-5180b71a26e9")
 	)
-	(label "V5"
+	(label "V5_SW"
 		(at 210.82 290.83 180)
 		(effects
 			(font
@@ -11750,6 +12308,16 @@
 			(justify right bottom)
 		)
 		(uuid "f69e1dc0-ebea-476b-8abb-3f9d1ef1bd93")
+	)
+	(label "GND"
+		(at 114.3 430.53 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "f74850a2-c6e9-4aee-8164-722fea0ceee2")
 	)
 	(label "GND"
 		(at 548.64 184.15 180)
@@ -11770,6 +12338,16 @@
 			(justify right bottom)
 		)
 		(uuid "f9c86a5a-381c-4007-954a-9ed804b82391")
+	)
+	(label "GND"
+		(at 438.15 430.53 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa28613d-06fd-455c-9e4d-764e9ffba940")
 	)
 	(label "KEY2"
 		(at 459.74 158.75 180)
@@ -11812,6 +12390,16 @@
 		(uuid "fc2b27f0-2108-4a7d-89d3-8d02816e5c36")
 	)
 	(label "GND"
+		(at 243.84 487.68 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "fd9e8615-8a5b-4c26-a4ab-6114c11f0aa3")
+	)
+	(label "GND"
 		(at 426.72 184.15 0)
 		(effects
 			(font
@@ -11850,6 +12438,117 @@
 			(justify right bottom)
 		)
 		(uuid "fee3bfad-e188-4c48-b66e-c3f0f9ee5017")
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 110.49 468.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01d22670-f1b1-40a3-842e-cfb113a91b04")
+		(property "Reference" "D26"
+			(at 110.49 461.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 110.49 463.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 110.49 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 110.49 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 468.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 110.49 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 110.49 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 110.49 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15ef307e-7cbb-4e20-b99c-380e291e3cea")
+		)
+		(pin "2"
+			(uuid "7660b6d5-868e-491b-a5aa-4591b8f554ce")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D26")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
@@ -11957,129 +12656,6 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Analog_Switch:TS5A3160DBV")
-		(at 425.45 234.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0764fd73-3d91-4460-a854-ff1e613d1f26")
-		(property "Reference" "U2"
-			(at 425.45 222.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "TS5A3160DBVR"
-			(at 425.45 224.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 425.45 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ts5a3160.pdf"
-			(at 425.45 229.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 425.45 234.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C185770"
-			(at 425.45 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS5A3160DBVR"
-			(at 425.45 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 425.45 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fc1b3e09-63dd-4b95-b28d-9f53c1739fcb")
-		)
-		(pin "3"
-			(uuid "9378cb3e-9ad6-471e-92d5-dd490301366a")
-		)
-		(pin "4"
-			(uuid "debb3f11-b815-45fd-bb86-5d5aacba1d50")
-		)
-		(pin "6"
-			(uuid "9cba6baf-32b2-4070-8898-bb341eacb563")
-		)
-		(pin "2"
-			(uuid "72c71773-03c9-4d9d-b7d6-82acbdb2227d")
-		)
-		(pin "5"
-			(uuid "d605eca1-faa1-4f6f-9d5f-3a579a8377b6")
-		)
-		(instances
-			(project "link-gate-duo"
-				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
-					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -12272,6 +12848,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 175.26 430.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c21ecfa-0ff6-49e2-b0b3-1fc795b786c4")
+		(property "Reference" "D11"
+			(at 175.26 422.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 175.26 425.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 175.26 427.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 175.26 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 430.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 175.26 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 175.26 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 175.26 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6b72b7d-e635-4968-bece-3d29d09df1aa")
+		)
+		(pin "2"
+			(uuid "74f9ad4b-c6d2-4b9b-b678-7e885ba9677e")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 556.26 162.56 0)
 		(unit 1)
@@ -12383,6 +13070,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 240.03 430.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e9f511b-b820-4dc4-940f-b0d1d8d77749")
+		(property "Reference" "D12"
+			(at 240.03 422.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 240.03 425.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 240.03 427.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 240.03 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 430.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 240.03 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 240.03 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 240.03 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5a82af4-92c6-4ace-9c06-6fb8a2c9aa61")
+		)
+		(pin "2"
+			(uuid "9d0bb2d7-5fe3-4e74-bf71-01c1cf2f9015")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 511.81 55.88 0)
 		(unit 1)
@@ -12488,6 +13286,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 240.03 449.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12766e51-61cd-408e-a2d9-3fc5cd0c84f0")
+		(property "Reference" "D20"
+			(at 240.03 441.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 240.03 444.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 240.03 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 240.03 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 449.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 240.03 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 240.03 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 240.03 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a7d4812-b970-4c4a-9137-7427cc9fd084")
+		)
+		(pin "2"
+			(uuid "b7468e7e-4191-4cad-a83d-ebb8f568901d")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -12675,6 +13584,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 45.72 449.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "185e9192-0126-4683-91dd-c8577fe9d561")
+		(property "Reference" "D17"
+			(at 45.72 441.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 45.72 444.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 45.72 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 45.72 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 449.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 45.72 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 45.72 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 45.72 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5ff59bb-e16a-4bde-8eaa-a9b054ab5d19")
+		)
+		(pin "2"
+			(uuid "c89524f9-93f3-42e1-be5a-1ff08e757db6")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -13248,6 +14268,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 175.26 487.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ba65d3f-391c-43fe-b51c-748a9b42deed")
+		(property "Reference" "D35"
+			(at 175.26 480.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E10B06"
+			(at 175.26 482.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPY2"
+			(at 175.26 485.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf"
+			(at 175.26 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 487.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C48260"
+			(at 175.26 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E10B06DPYR"
+			(at 175.26 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 175.26 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ac4bc988-5b15-4f8b-9794-0f94d5ac6635")
+		)
+		(pin "2"
+			(uuid "69c9bd57-9779-4a13-a4e7-1c2c3d0a4d57")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 511.81 363.22 0)
 		(unit 1)
@@ -13353,6 +14484,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 369.57 430.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2da2a48b-d07c-461b-a537-b43888460ca1")
+		(property "Reference" "D14"
+			(at 369.57 422.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 369.57 425.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 369.57 427.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 369.57 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 369.57 430.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 369.57 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 369.57 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 369.57 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a235586-7fbd-4946-bc31-0ac2d1c90a92")
+		)
+		(pin "2"
+			(uuid "0566a991-b94e-472d-80d1-c093216da633")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -13510,6 +14752,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 45.72 468.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f646a00-72ba-4662-b25e-1f4590e2a17e")
+		(property "Reference" "D25"
+			(at 45.72 461.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 45.72 463.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 45.72 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 45.72 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 468.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 45.72 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 45.72 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 45.72 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a70d7eec-52dd-4c5c-8686-7ea51a706c6d")
+		)
+		(pin "2"
+			(uuid "c9fc3091-53ff-4417-940e-963244b2a595")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 417.83 140.97 0)
 		(unit 1)
@@ -13616,129 +14969,6 @@
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "SW1")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Analog_Switch:TS5A3160DBV")
-		(at 490.22 234.95 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "42fb95e7-3b0f-4c13-9522-e11c26c1ed40")
-		(property "Reference" "U2"
-			(at 490.22 212.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "TS5A3160DBVR"
-			(at 490.22 214.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 490.22 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ts5a3160.pdf"
-			(at 490.22 219.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 490.22 234.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C185770"
-			(at 490.22 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TS5A3160DBVR"
-			(at 490.22 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 490.22 234.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e895536c-2973-4d18-bf80-989b94a02b64")
-		)
-		(pin "5"
-			(uuid "d4a2be30-297c-4564-b947-1453a345c8ee")
-		)
-		(pin "1"
-			(uuid "0d2f3579-f847-4e9e-a066-9fa1d856ae51")
-		)
-		(pin "3"
-			(uuid "d9174a9d-dbc5-4bbc-93ec-6d4425a96075")
-		)
-		(pin "4"
-			(uuid "9961bc9c-b6bf-4587-9cbc-9bb3e29e5025")
-		)
-		(pin "6"
-			(uuid "881e945f-585f-4760-bf8c-9506957bb180")
-		)
-		(instances
-			(project "link-gate-duo"
-				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
-					(reference "U2")
-					(unit 2)
 				)
 			)
 		)
@@ -14351,6 +15581,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 175.26 449.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "49e69621-b645-4632-8cf7-39df312c940b")
+		(property "Reference" "D19"
+			(at 175.26 441.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 175.26 444.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 175.26 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 175.26 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 449.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 175.26 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 175.26 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 175.26 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d263ab2c-af23-4dfe-a7f4-d712ffef727a")
+		)
+		(pin "2"
+			(uuid "475cf7c2-3834-42ce-be68-fdcfcc3f42bf")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 553.72 38.1 0)
 		(unit 1)
@@ -14456,6 +15797,339 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 434.34 449.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4ba15855-0312-452a-b633-2ed9cf3e7b3c")
+		(property "Reference" "D23"
+			(at 434.34 441.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 434.34 444.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 434.34 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 434.34 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 434.34 449.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 434.34 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 434.34 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 434.34 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26fdfae7-bdc3-4e75-8326-7c9325e08e50")
+		)
+		(pin "2"
+			(uuid "cbe9b37c-d9f1-4667-b9e2-d4e7ad7ce08b")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 304.8 449.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4eda23b6-5b96-4444-b25d-2a3d6422744d")
+		(property "Reference" "D21"
+			(at 304.8 441.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 304.8 444.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 304.8 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 304.8 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 449.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 304.8 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 304.8 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 304.8 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e927270-e390-4c37-8279-3981f6e8aaa0")
+		)
+		(pin "2"
+			(uuid "28bcdcc7-6c62-448a-81eb-422319c27b2e")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 434.34 468.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "50e58415-9b3a-4125-99b2-364b3efdc803")
+		(property "Reference" "D31"
+			(at 434.34 461.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 434.34 463.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 434.34 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 434.34 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 434.34 468.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 434.34 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 434.34 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 434.34 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63dc132a-7a69-4252-a9b8-a376dc38e29a")
+		)
+		(pin "2"
+			(uuid "f127528b-2b24-4304-8f6f-deb008c803a1")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -14642,6 +16316,228 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 369.57 449.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56f9d38b-a4d6-42a2-acb0-874cb49c3789")
+		(property "Reference" "D22"
+			(at 369.57 441.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 369.57 444.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 369.57 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 369.57 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 369.57 449.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 369.57 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 369.57 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 369.57 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16a17e36-75eb-476b-94dd-4bb817cdc001")
+		)
+		(pin "2"
+			(uuid "b81f0ca5-7e42-4629-84cb-60e28cadc59b")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 434.34 487.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5787e9a7-aa22-438a-83c7-7ba39a813d05")
+		(property "Reference" "D39"
+			(at 434.34 480.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E10B06"
+			(at 434.34 482.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPY2"
+			(at 434.34 485.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf"
+			(at 434.34 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 434.34 487.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C48260"
+			(at 434.34 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E10B06DPYR"
+			(at 434.34 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 434.34 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "213151a6-c24f-4ec6-9e8e-049103a01544")
+		)
+		(pin "2"
+			(uuid "91f4c24f-e7fc-4b3c-a940-13068ce6c943")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -14864,6 +16760,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 434.34 430.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5da2f71e-3ad3-4949-9840-f26cd7cbd555")
+		(property "Reference" "D15"
+			(at 434.34 422.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 434.34 425.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 434.34 427.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 434.34 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 434.34 430.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 434.34 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 434.34 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 434.34 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f885a37c-5a2e-4da7-90bc-87fd2d4df785")
+		)
+		(pin "2"
+			(uuid "ebf73eab-7dd4-454a-a793-1fc8453c2319")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -15167,6 +17174,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 240.03 487.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "67f4c739-4522-4234-a9d2-57a7fb1790fe")
+		(property "Reference" "D36"
+			(at 240.03 480.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E10B06"
+			(at 240.03 482.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPY2"
+			(at 240.03 485.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf"
+			(at 240.03 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 487.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C48260"
+			(at 240.03 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E10B06DPYR"
+			(at 240.03 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 240.03 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "772b1a86-38cc-4289-81fd-a8fc125f39dc")
+		)
+		(pin "2"
+			(uuid "b42cc0b0-5e05-4f74-b4ec-05fe8658ed40")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Power_Protection:TPD2E2U06DRL")
 		(at 49.53 373.38 0)
 		(unit 1)
@@ -15398,6 +17516,339 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 246.38 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7152bb3f-26ce-4f3d-8ac0-7acde5f575f1")
+		(property "Reference" "R21"
+			(at 252.73 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 252.73 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 252.73 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C21190"
+			(at 246.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1001T5E"
+			(at 246.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 246.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc7e5f13-3621-4acf-8350-857d76b8123d")
+		)
+		(pin "2"
+			(uuid "1521a0e8-34bf-45fe-b77e-1fdab03e2d20")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 175.26 468.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "717962f7-8998-4307-ac92-cac76b2f6a8f")
+		(property "Reference" "D27"
+			(at 175.26 461.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 175.26 463.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 175.26 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 175.26 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 468.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 175.26 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 175.26 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 175.26 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cfa0bba6-27f4-4c47-ae61-e01698be8bfd")
+		)
+		(pin "2"
+			(uuid "c3079d16-ce3e-4d19-ac40-3d9b34324cf2")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 240.03 468.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "72ab7854-fd5b-482e-8e01-cc2801e8f9e7")
+		(property "Reference" "D28"
+			(at 240.03 461.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 240.03 463.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 240.03 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 240.03 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 240.03 468.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 240.03 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 240.03 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 240.03 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c275e4cf-c142-48c9-bd33-5ddc9c409fa5")
+		)
+		(pin "2"
+			(uuid "a6107ac3-e542-40f0-8af2-cbfaf6b3b924")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 276.86 323.85 0)
 		(unit 1)
@@ -15503,6 +17954,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 110.49 449.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79f072dc-857c-4bd2-a1e4-690f348223d9")
+		(property "Reference" "D18"
+			(at 110.49 441.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 110.49 444.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 110.49 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 110.49 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 449.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 110.49 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 110.49 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 110.49 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4fb2b788-93f3-4aa3-ac7c-fb1d301cd3f5")
+		)
+		(pin "2"
+			(uuid "9927640c-db93-46d2-bf95-323ec54797f2")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -15623,8 +18185,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 537.21 248.92 0)
+		(lib_id "Power_Management:TPS22917DBV")
+		(at 256.54 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15632,9 +18194,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "82d1d32a-d191-455a-a88a-aad3105d15db")
-		(property "Reference" "C6"
-			(at 543.56 247.65 0)
+		(uuid "804856bf-c8cf-4000-8309-b76e969880df")
+		(property "Reference" "U6"
+			(at 256.54 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15643,8 +18205,8 @@
 				)
 			)
 		)
-		(property "Value" "100n"
-			(at 543.56 250.19 0)
+		(property "Value" "TPS22917DBVR"
+			(at 256.54 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15653,8 +18215,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 543.56 252.73 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 256.54 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15664,8 +18226,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 543.56 255.27 0)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps22917.pdf"
+			(at 256.54 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15676,7 +18238,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 537.21 248.92 0)
+			(at 256.54 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15685,8 +18247,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C14663"
-			(at 537.21 248.92 0)
+		(property "LCSC Part" "C2681320"
+			(at 256.54 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15696,8 +18258,8 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 537.21 248.92 0)
+		(property "MPN" "TPS22917DBVR"
+			(at 256.54 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15707,8 +18269,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
-			(at 537.21 248.92 0)
+		(property "Manufacturer" "Texas Instruments"
+			(at 256.54 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15719,15 +18281,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "25d0ef91-b79b-44c6-afe5-b97f1e829b7f")
+			(uuid "d75841b0-4427-4d55-af98-5269837636b5")
 		)
 		(pin "2"
-			(uuid "abd4af0c-01a5-46f8-91a9-9c4068f7fbf0")
+			(uuid "6a826e1a-74bd-4978-b9db-1ae1d2ecb244")
+		)
+		(pin "3"
+			(uuid "eda9d566-92bc-467c-be72-0cb97906c353")
+		)
+		(pin "4"
+			(uuid "47362920-ab2a-4f8b-9c68-ef9a30f58210")
+		)
+		(pin "5"
+			(uuid "12bb1a11-2885-4fb1-8ad9-196f6fe5e085")
+		)
+		(pin "6"
+			(uuid "b36934b0-c9c9-423a-840b-55c1c022d489")
 		)
 		(instances
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
-					(reference "C6")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -16127,6 +18701,228 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 499.11 430.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8682a16c-8dd9-4fd3-8e4c-809612f2b95b")
+		(property "Reference" "D16"
+			(at 499.11 422.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 499.11 425.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 499.11 427.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 499.11 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 499.11 430.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 499.11 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 499.11 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 499.11 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "033ef6a5-dabc-4c3d-9570-bbcd02a275fc")
+		)
+		(pin "2"
+			(uuid "b855f212-ab5c-43b2-bea2-5c62d83ed3a9")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 304.8 468.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86e20a9d-0666-4562-926b-54560db147be")
+		(property "Reference" "D29"
+			(at 304.8 461.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 304.8 463.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 304.8 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 304.8 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 468.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 304.8 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 304.8 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 304.8 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20f96abe-4d7a-4275-bcd7-15ce87862614")
+		)
+		(pin "2"
+			(uuid "1ac2d6cc-27c3-4517-8d8e-6cbd9fa43527")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D29")
 					(unit 1)
 				)
 			)
@@ -16889,6 +19685,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 499.11 449.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9dba88f0-60f4-41c5-93ac-6a1422c715c5")
+		(property "Reference" "D24"
+			(at 499.11 441.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 499.11 444.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 499.11 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 499.11 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 499.11 449.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 499.11 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 499.11 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 499.11 449.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c705a5a-7a4f-46a4-b165-431579ffe596")
+		)
+		(pin "2"
+			(uuid "0f3ac17a-bedd-4676-9b7e-7191768a3aff")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 415.29 364.49 0)
 		(unit 1)
@@ -17105,6 +20012,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 45.72 487.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9fef79a8-0151-4995-837b-4601f48c9fb5")
+		(property "Reference" "D33"
+			(at 45.72 480.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E10B06"
+			(at 45.72 482.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPY2"
+			(at 45.72 485.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf"
+			(at 45.72 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 487.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C48260"
+			(at 45.72 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E10B06DPYR"
+			(at 45.72 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 45.72 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f57e1c0f-d78f-4cdc-b4f5-e17f8a234247")
+		)
+		(pin "2"
+			(uuid "975fabe4-5ed2-4077-a9f5-22e1f1d2c138")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D33")
 					(unit 1)
 				)
 			)
@@ -17741,6 +20759,228 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 426.72 234.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b08c2060-0089-4161-937c-00f6f3f58777")
+		(property "Reference" "R20"
+			(at 433.07 233.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "180R"
+			(at 433.07 236.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 433.07 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 433.07 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 426.72 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C22828"
+			(at 426.72 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1800T5E"
+			(at 426.72 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 426.72 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "afb11609-5658-4b1c-8b5a-4d4a562dbf69")
+		)
+		(pin "2"
+			(uuid "f5042f37-6a03-40f8-af5d-0808c01e6999")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 369.57 468.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0c01411-b4b7-4d0a-a3ee-03cca36a2494")
+		(property "Reference" "D30"
+			(at 369.57 461.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 369.57 463.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 369.57 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 369.57 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 369.57 468.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 369.57 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 369.57 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 369.57 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "894311be-31bf-40b4-8339-a93340da1304")
+		)
+		(pin "2"
+			(uuid "f733094b-2727-4114-8494-c0778aa2f571")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 511.81 73.66 0)
 		(unit 1)
@@ -17963,6 +21203,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 304.8 487.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b54d3814-eeae-4e01-b36a-fbc0a37a116a")
+		(property "Reference" "D37"
+			(at 304.8 480.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E10B06"
+			(at 304.8 482.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPY2"
+			(at 304.8 485.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf"
+			(at 304.8 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 487.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C48260"
+			(at 304.8 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E10B06DPYR"
+			(at 304.8 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 304.8 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca421fff-1363-45c6-a35c-6625c5f5334c")
+		)
+		(pin "2"
+			(uuid "242394e0-100f-4ddf-8380-48c49a09b8d4")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 360.68 184.15 0)
 		(unit 1)
@@ -18149,6 +21500,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 45.72 430.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b94cf3e7-b04e-49f8-b90b-c5f1bacdf358")
+		(property "Reference" "D9"
+			(at 45.72 422.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 45.72 425.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 45.72 427.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 45.72 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 430.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 45.72 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 45.72 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 45.72 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef8754eb-1b0c-47a9-b992-920173a4576f")
+		)
+		(pin "2"
+			(uuid "adcead15-848d-4dae-95f3-ef4ddbdeab25")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 336.55 198.12 0)
 		(unit 1)
@@ -18218,6 +21680,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 304.8 430.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c8c80456-8bc5-47b7-b26e-18d83a897e73")
+		(property "Reference" "D13"
+			(at 304.8 422.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 304.8 425.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 304.8 427.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 304.8 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.8 430.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 304.8 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 304.8 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 304.8 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca100b86-1d8a-405f-ac6c-4c9495ae4f85")
+		)
+		(pin "2"
+			(uuid "b5e6224a-0613-4adc-8fa4-af5b0227da3d")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -18845,6 +22418,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 369.57 487.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d80a26f2-7723-4d7c-b8fe-082c6b96ca9d")
+		(property "Reference" "D38"
+			(at 369.57 480.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E10B06"
+			(at 369.57 482.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPY2"
+			(at 369.57 485.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf"
+			(at 369.57 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 369.57 487.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C48260"
+			(at 369.57 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E10B06DPYR"
+			(at 369.57 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 369.57 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca6502e0-d869-46b7-b2d2-461ec5aacd88")
+		)
+		(pin "2"
+			(uuid "e4c4c849-2aea-4495-b73f-ae26b939804c")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Duo:DP20")
 		(at 40.64 195.58 0)
 		(unit 1)
@@ -19016,6 +22700,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 270.51 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da38ec8d-fb7a-4b5a-bf6b-0d066f414910")
+		(property "Reference" "C14"
+			(at 276.86 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "1n"
+			(at 276.86 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 276.86 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 276.86 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1636"
+			(at 270.51 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603CG102J500NT"
+			(at 270.51 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 270.51 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "21909f78-8922-42db-bb87-2746a94fc848")
+		)
+		(pin "2"
+			(uuid "edfcdb38-6b32-4e23-a5ae-87bc1cf2c620")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -19253,6 +23048,234 @@
 		)
 	)
 	(symbol
+		(lib_id "Duo:AQY212GS")
+		(at 477.52 234.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e2ef4ad6-d230-47c9-b963-eec6b629ad59")
+		(property "Reference" "U2"
+			(at 477.52 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "AQY212GS"
+			(at 477.52 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:PhotoMOS_SOP4"
+			(at 477.52 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy212gs"
+			(at 477.52 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 477.52 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C719745"
+			(at 477.52 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AQY212GS"
+			(at 477.52 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic"
+			(at 477.52 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5db8382-a2d5-40da-8ab0-794fc5f0a648")
+		)
+		(pin "3"
+			(uuid "6c554ce1-56f0-4495-aab6-37cde185e407")
+		)
+		(pin "4"
+			(uuid "1457f81d-dd47-4ffb-b4b8-550331b1e9e7")
+		)
+		(pin "2"
+			(uuid "7a76bfcf-97a2-4de7-b0ff-55eab2d5fee0")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 110.49 487.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7ca21c1-ea8a-4d39-845d-4f1d3a10d2fc")
+		(property "Reference" "D34"
+			(at 110.49 480.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E10B06"
+			(at 110.49 482.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPY2"
+			(at 110.49 485.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e10b06.pdf"
+			(at 110.49 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 487.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C48260"
+			(at 110.49 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E10B06DPYR"
+			(at 110.49 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 110.49 487.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de1d9d5d-d03d-46f8-a12b-66d071f9a444")
+		)
+		(pin "2"
+			(uuid "1fdb6d1b-a642-4478-a3ad-fa01fdecd072")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Duo:BENCH_4")
 		(at 127 217.17 0)
 		(unit 1)
@@ -19331,6 +23354,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 110.49 430.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb67f7a8-15cb-485e-a3f1-5355763bb626")
+		(property "Reference" "D10"
+			(at 110.49 422.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 110.49 425.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 110.49 427.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 110.49 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 430.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 110.49 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 110.49 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 110.49 430.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cc43d12a-5e5c-4121-8367-b6d0154f832d")
+		)
+		(pin "2"
+			(uuid "b672cd90-dd6b-43bf-b7ad-fec38fd6192e")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -20036,6 +24170,117 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 237.49 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fce4a50d-8e6c-41d9-a550-a5913591481b")
+		(property "Reference" "C13"
+			(at 243.84 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 243.84 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 243.84 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 237.49 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1592"
+			(at 237.49 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KO8NNNC"
+			(at 237.49 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 237.49 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f966b4fb-a885-44a8-ad17-f019c9a5aa76")
+		)
+		(pin "2"
+			(uuid "a0ac6811-03d2-4f3b-942e-efdc7b12281b")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 508 162.56 0)
 		(unit 1)
@@ -20141,6 +24386,117 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 499.11 468.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe79f1c2-699d-4d91-bf1e-3542dd59e53e")
+		(property "Reference" "D32"
+			(at 499.11 461.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "TPD1E01B04"
+			(at 499.11 463.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Duo:DPL2"
+			(at 499.11 466.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd1e01b04.pdf"
+			(at 499.11 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 499.11 468.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1972949"
+			(at 499.11 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD1E01B04DPLR"
+			(at 499.11 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 499.11 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80f83411-3345-4142-b32f-29961d216e11")
+		)
+		(pin "2"
+			(uuid "06f11037-5ea9-4dc9-8d1a-312ef1ec5a62")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "D32")
 					(unit 1)
 				)
 			)

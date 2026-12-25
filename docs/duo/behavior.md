@@ -1,4 +1,4 @@
-# Link Gate Duo · LGD-DP2 · REV D04 · 연결 상태와 전환
+# Link Gate Duo · LGD-DP2 · REV D05 · 연결 상태와 전환
 
 [문서 홈](../README.md) · [회로 후보](architecture.md) · [검증 계획](validation.md)
 
@@ -18,9 +18,15 @@ PC 1을 선택하면 PC 1이 모니터의 실제 EDID와 DPCD를 읽고 링크�
 
 ## 전환 규칙 제안
 
-1. 1에서 2로 바꿀 때 먼저 전달을 끈다. D04에서는 HPD_EN을 LOW로 내린 뒤 MUX_EN을 LOW로 내린다.
+1. 1에서 2로 바꿀 때 먼저 전달을 끈다. D05에서는 HPD_EN을 LOW로 내리고 U2가 열린 뒤 MUX_EN을 LOW로 내린다.
 2. 양쪽이 분리된 동안에만 포트를 선택한다. OFF 요청은 이 상태에서 전환을 중단한다.
-3. 전원과 선택 신호가 안정된 뒤 새 경로를 켠다. D04에서는 MUX_EN을 HIGH로 올리고 AUX가 준비된 후 HPD_EN을 HIGH로 올린다.
+3. 전원과 선택 신호가 안정된 뒤 새 경로를 켠다. D05에서는 MUX_EN을 HIGH로 올리고 AUX가 준비된 후 HPD_EN을 HIGH로 올린다.
 4. 반대 방향에도 같은 순서를 적용한다. 같은 입력을 다시 선택하면 링크를 재훈련시키지 않는다. 부팅 후에는 명시적인 선택을 기다린다.
 
 전환 간격은 파형과 OS 이벤트로 결정한다. 기존 1:1 예제의 30ms를 고정값으로 사용하지 않는다. 물리 버튼은 Wi-Fi 없이 동작해야 한다. MQTT·REST API·Home Assistant는 후속 범위이며 동일한 상태 전환을 사용한다.
+
+## D05 펌웨어 인계
+
+[U2 특성표](https://industry.panasonic.com/global/en/products/control/relay/photomos/number/aqy212gs)의 지정 조건에서 열림 최대 0.5ms, 닫힘 최대 5ms다. TP4는 LED 구동 명령만 나타낸다. TP5와 TP6/7을 함께 측정해 온도·부하별 여유를 정한다. 전환 중 OFF가 들어오면 대기 중인 연결 명령을 취소한다. MCU 리셋과 전원 강하는 순서를 보장하지 않으므로 별도 시험한다.
+
+GPIO20은 RS-485 RX, GPIO21은 부트 TX 종료 후 OFF 입력이다. UART0 로그를 이 핀으로 계속 보내지 않는다. GPIO8은 스트랩 샘플링 후 유휴 HIGH인 TX로 설정한다. 수신 에코를 명령으로 처리하지 않는다. Wi-Fi 재접속이나 OTA 중에도 원치 않는 입력 복귀를 허용하지 않는다.

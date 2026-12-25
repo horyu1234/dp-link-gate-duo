@@ -4,13 +4,17 @@
 
 **Two PCs share one DisplayPort monitor.** Select PC 1 and the monitor should disappear from PC 2’s active display list just as it would if you unplugged the cable. Press OFF to disconnect both PCs.
 
-| Enclosure · 케이스 | PCB front · PCB 앞면 | PCB back · PCB 뒷면 |
-|:---:|:---:|:---:|
-| ![Enclosure · 케이스](docs/duo/enclosure.png) | ![PCB front · PCB 앞면](docs/duo/pcb-top.png) | ![PCB back · PCB 뒷면](docs/duo/pcb-bottom.png) |
+| Enclosure | Base engraving |
+|:---:|:---:|
+| ![Enclosure](docs/duo/enclosure.png) | ![Base engraving](docs/duo/enclosure-bottom.png) |
+| **PCB front** | **PCB back** |
+| ![PCB front](docs/duo/pcb-top.png) | ![PCB back](docs/duo/pcb-bottom.png) |
 
-LGD-DP2 REV D04 · CAD renders of the enclosure and bare PCB / 케이스와 부품 실장 전 PCB의 설계 렌더링
+LGD-DP2 REV D05 · CAD renders of the enclosure and bare PCB / 케이스와 부품 실장 전 PCB의 설계 렌더링
 
-> **Link Gate Duo · LGD-DP2 · REV D04 · [KiCad schematic](duo/link-gate-duo.kicad_sch)** — 2:1 DP switch, separate HPD gate, ESP32-C3 and USB-C power/programming. See [wiring](docs/duo/wiring.md), [candidate BOM](docs/duo/bom.csv) and [footprint checks](docs/duo/footprints.md). The [routed four-layer PCB](duo/link-gate-duo.kicad_pcb) passed [static checks](docs/duo/pcb.md). Fabrication review and hardware testing are pending. Firmware is not included. The root project and order history cover the older 1:1 board.
+> [D05 changes and outstanding checks](docs/duo/revision-d05.md) · HPD remains floating when open. The AP63203 buck is retained.
+>
+> **Link Gate Duo · LGD-DP2 · REV D05 · [KiCad schematic](duo/link-gate-duo.kicad_sch)** — 2:1 DP switch, separate HPD gate, ESP32-C3 and USB-C power/programming. See [wiring](docs/duo/wiring.md), [candidate BOM](docs/duo/bom.csv) and [footprint checks](docs/duo/footprints.md). The [routed four-layer PCB](duo/link-gate-duo.kicad_pcb) passed [static checks](docs/duo/pcb.md). Fabrication review and hardware testing are pending. Firmware is not included. The root project and order history cover the older 1:1 board.
 
 The 66 × 80 mm board includes a [non-isolated RS-485 screw terminal](docs/duo/control-options.md) and a switchable 120 Ω terminator. Set SW6 to ON only at a bus end without another terminator. Modbus RTU firmware is pending. Both DP inputs face the rear. The monitor output faces left. See the [case STEP and STL files](mechanical/README.md), [enclosure drawing](docs/duo/enclosure.dxf) and [mandatory 4K60 tests](docs/duo/validation.md). 4K60 remains unverified.
 
@@ -39,7 +43,7 @@ Each change passes through OFF before the new input connects. Both inputs should
 ## Design candidates and validation plan
 
 1. **Establish what triggers removal.** Use the [HDMI observations and DP test plan](docs/link-control.md) to compare opening HPD alone with blocking both HPD and AUX on the 1:1 board. Compare active displays and desktop layout against a physical unplug on Windows and macOS.
-2. **Verify isolation.** D04 pairs one [TI HD3SS214](https://www.ti.com/lit/ds/symlink/hd3ss214.pdf) with a TS5A3160 on the shared HPD path. Check leakage, backfeed and transient reconnections with OE disabled and again with power removed.
+2. **Verify isolation.** D05 pairs one [TI HD3SS214](https://www.ti.com/lit/ds/symlink/hd3ss214.pdf) with a normally open AQY212GS PhotoMOS on the shared HPD path. Check leakage, backfeed and transient reconnections with OE disabled and again with power removed.
 3. **Test both signal paths.** Target USB-C 5V power, a four-layer PCB and JLCPCB assembly. Verify DP 1.4 HBR3 negotiation at 8.1Gbps per lane across four lanes on each input. Check resolution, refresh rate, HDR and VRR recovery after repeated switching.
 4. **Add controls.** Test the three selection and OFF controls and status LEDs wired to the ESP32-C3. Keep local switching available without Wi-Fi, then add MQTT, a REST API and Home Assistant integration.
 

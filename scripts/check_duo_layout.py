@@ -34,15 +34,15 @@ def check_project():
                           "duo/link-gate-duo.kicad_pro").read_text())
     rules = project["board"]["design_settings"]["rules"]
     check(rules["min_track_width"] == .08 and rules["min_hole_clearance"] == .2,
-          "D04 routing constraints changed")
+          "D05 routing constraints changed")
     settings = project["net_settings"]
     classes = {item["name"]: item["clearance"] for item in settings["classes"]}
     check(classes == {"Default": .2, "Signal": .15, "Power": .15, "DP": .13},
-          "D04 clearance classes changed")
+          "D05 clearance classes changed")
     patterns = {item["pattern"]: item["netclass"] for item in settings["netclass_patterns"]}
     for name, keys in {
         "DP": "*ML?_?",
-        "Power": "/V3V3 /V5 /VBUS /BUCK_SW",
+        "Power": "/V3V3 /V5 /V5_SW /VBUS /BUCK_SW",
         "Signal": "/GND /EN /BOOT /*AUX* /*HPD* /MUX_EN /SEL_B /USB* /STRAP* /KEY* /LED* /AN* /CC* /BST /MB_* /RS_*",
     }.items():
         for key in keys.split():
@@ -76,7 +76,7 @@ def check_routes():
 def case_geometry():
     parts = {re.search(r'\(property "Reference" "([^"]+)"', f)[1]: f
              for f in blocks("footprint")}
-    check(len(parts) == 70, "component count")
+    check(len(parts) == 105, "component count")
     for ref in ["J4", *(f"TP{i}" for i in range(1, 10))]:
         count = 4 if ref == "J4" else 1
         check(parts[ref].count('(layers "B.Cu" "B.Mask")') == count

@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "D04"
+      "sch_revision": "D05"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -591,6 +591,10 @@
       {
         "netclass": "Power",
         "pattern": "/V5"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/V5_SW"
       },
       {
         "netclass": "Power",

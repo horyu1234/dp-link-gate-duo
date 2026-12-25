@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-"""LGD-DP2 D04 fit prototype. PCB top is Z=0, front is negative Y. All units mm."""
+"""LGD-DP2 D05 fit prototype. PCB top is Z=0, front is negative Y. All units mm."""
 from pathlib import Path
 import sys
 import cadquery as cq
@@ -95,7 +95,7 @@ for x, y, angle in [(25.75, 3, 0), (47, 3, 0), (2.5, 29.25, -90)]:
 for ref in ("SW4", "SW5"):
     lid = lid.cut(pin(*marks[ref], 1.1, 8, 13))
 
-for y, caption in [(29, "LINK GATE DUO"), (34, "LGD-DP2"), (40, "REV D04   /   5V DC   1A MIN"),
+for y, caption in [(29, "LINK GATE DUO"), (34, "LGD-DP2"), (40, "REV D05   /   5V DC   1A MIN"),
                    (46, "Designed by Hyunoh Ryu")]:
     mark = WP("XY").text(caption, 2.9, .6, font="Arial", combine=True)
     base = base.cut(mark.rotate((0,0,0), (0,1,0), 180).translate((33, -y, Z+.4)))
