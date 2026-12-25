@@ -72,6 +72,8 @@ def expected_pins():
     assign('SW6', '- RS_B RS_TERM')
     pins['SW6.SH'] = 'GND'
     assign('R19', 'RS_TERM RS_A')
+    for i, net in enumerate("V5 GND EN HPD_EN MON_HPD A_HPD B_HPD STRAP8 MB_RX".split(), 1):
+        assign(f"TP{i}", net)
     return pins
 
 
@@ -101,7 +103,7 @@ def verify(netlist):
         row = parts.pop(ref)
         fields = {v.get('name'): v.text or '' for v in comp.findall('fields/field')}
         dnp = comp.find("property[@name='dnp']") is not None
-        if dnp != (ref == 'J4') or row['DNP'] != ('DNP' if dnp else '') or row['Qty'] != '1':
+        if dnp != (ref == 'J4' or ref.startswith('TP')) or row['DNP'] != ('DNP' if dnp else '') or row['Qty'] != '1':
             raise ValueError(f'{ref}: assembly status')
         fields.update(Value=comp.findtext('value'), Footprint=comp.findtext('footprint'))
         for key in ('Value', 'Footprint', 'Manufacturer', 'MPN', 'LCSC Part'):

@@ -4,7 +4,7 @@
 
 ## D04 신호 경로
 
-[회로도](../../duo/link-gate-duo.kicad_sch)와 [D04 실제 배선 및 검증](wiring.md)을 기준으로 한다. J5는 전원과 USB 다운로드를 겸하며 J4는 관측 전용이다.
+[회로도](../../duo/link-gate-duo.kicad_sch)와 [D04 실제 배선 및 검증](wiring.md)을 기준으로 한다. J5는 전원과 USB 다운로드를 겸하며 J4와 TP1~TP9는 뒷면 관측 전용이다.
 
 Full-size DP 입력 두 개를 A/B에, 모니터 출력을 C에 배정한다. [TI HD3SS214 데이터시트 SLAS907C](https://www.ti.com/lit/ds/symlink/hd3ss214.pdf) 5절, 6.3절, 7.4절 및 9절을 기준으로 HD3SS214ZXHR 하나를 사용한다. 아래 번호는 ZXH 패키지의 볼 번호다. 커넥터 핀 번호와 구분한다.
 

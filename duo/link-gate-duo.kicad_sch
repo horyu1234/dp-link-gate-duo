@@ -462,6 +462,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
@@ -5930,7 +6053,7 @@
 		)
 		(uuid "3bfecb1a-1f82-496d-b798-67aaaa7e8e35")
 	)
-	(text "J4   /   3.3 V MONITOR ONLY   -   DO NOT DRIVE"
+	(text "J4   /   BACK TEST PADS 3.3 V   -   DO NOT DRIVE"
 		(exclude_from_sim no)
 		(at 106.68 189.23 0)
 		(effects
@@ -6470,6 +6593,16 @@
 	)
 	(wire
 		(pts
+			(xy 288.29 198.12) (xy 283.21 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12822efa-6512-4ada-bf10-f3898da3b758")
+	)
+	(wire
+		(pts
 			(xy 60.96 152.4) (xy 66.04 152.4)
 		)
 		(stroke
@@ -6950,6 +7083,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.55 198.12) (xy 331.47 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39b16c4e-e012-471b-b68c-2f549ec3d8be")
+	)
+	(wire
+		(pts
 			(xy 422.91 140.97) (xy 426.72 140.97)
 		)
 		(stroke
@@ -7017,6 +7160,16 @@
 			(type default)
 		)
 		(uuid "3b7af13f-4db0-426e-ac8d-06eb02565af1")
+	)
+	(wire
+		(pts
+			(xy 384.81 184.15) (xy 379.73 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e9e596a-45cc-4d70-baeb-e492d4774375")
 	)
 	(wire
 		(pts
@@ -7110,6 +7263,16 @@
 	)
 	(wire
 		(pts
+			(xy 336.55 184.15) (xy 331.47 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48f04c0b-6f91-4cd7-8171-d320e92892bd")
+	)
+	(wire
+		(pts
 			(xy 490.22 105.41) (xy 494.03 105.41)
 		)
 		(stroke
@@ -7147,6 +7310,16 @@
 			(type default)
 		)
 		(uuid "4abb5564-a929-4f5b-b294-275c34ce36b0")
+	)
+	(wire
+		(pts
+			(xy 288.29 184.15) (xy 283.21 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e091de7-0e5a-498b-a65f-e136886df02d")
 	)
 	(wire
 		(pts
@@ -7470,6 +7643,16 @@
 	)
 	(wire
 		(pts
+			(xy 360.68 184.15) (xy 355.6 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d149e5a-e4b9-412e-b03d-2566010451a2")
+	)
+	(wire
+		(pts
 			(xy 59.69 309.88) (xy 63.5 309.88)
 		)
 		(stroke
@@ -7577,6 +7760,16 @@
 			(type default)
 		)
 		(uuid "797182eb-a121-4d43-ab5d-8b1c0229857c")
+	)
+	(wire
+		(pts
+			(xy 360.68 198.12) (xy 355.6 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "798e0f56-d42e-4800-ae64-83a9f13a7d36")
 	)
 	(wire
 		(pts
@@ -7827,6 +8020,16 @@
 			(type default)
 		)
 		(uuid "9087af59-45b6-45bc-ad41-0bf4a40dc367")
+	)
+	(wire
+		(pts
+			(xy 312.42 198.12) (xy 307.34 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90a41ac9-9a81-43ac-8ce2-d8f346c2a71a")
 	)
 	(wire
 		(pts
@@ -8870,6 +9073,16 @@
 	)
 	(wire
 		(pts
+			(xy 312.42 184.15) (xy 307.34 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb2f1c89-f793-40c2-9ded-269ac680e56d")
+	)
+	(wire
+		(pts
 			(xy 439.42 50.8) (xy 435.61 50.8)
 		)
 		(stroke
@@ -9047,6 +9260,16 @@
 			(justify left bottom)
 		)
 		(uuid "0d76cad2-511d-4ad4-890a-ae55d55c5871")
+	)
+	(label "HPD_EN"
+		(at 355.6 184.15 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "1096e8e3-d669-4a89-b8c2-722df6f93f44")
 	)
 	(label "B_AUX_N"
 		(at 66.04 213.36 0)
@@ -9498,6 +9721,16 @@
 		)
 		(uuid "2daf2f83-3027-4a45-a1fb-9a751d3cca23")
 	)
+	(label "STRAP8"
+		(at 331.47 198.12 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "2ea1dd76-e6f5-404e-a461-ee68ddb0f81c")
+	)
 	(label "CC1"
 		(at 63.5 294.64 0)
 		(effects
@@ -9758,6 +9991,26 @@
 		)
 		(uuid "45844bb7-5293-4a88-b2e8-a8e52c0b5858")
 	)
+	(label "MON_HPD"
+		(at 379.73 184.15 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "45a15571-93c4-42b8-a1ef-002bcc613e98")
+	)
+	(label "EN"
+		(at 331.47 184.15 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "476f7d96-074d-44de-9a55-9877fe77bd15")
+	)
 	(label "GND"
 		(at 508 59.69 180)
 		(effects
@@ -9987,6 +10240,16 @@
 			(justify left bottom)
 		)
 		(uuid "5c0bd5d1-6a9c-4225-bd99-ea4d901529bc")
+	)
+	(label "A_HPD"
+		(at 283.21 198.12 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "5c21987c-c116-46f1-940d-c581877c59a1")
 	)
 	(label "GND"
 		(at 157.48 161.29 180)
@@ -10668,6 +10931,16 @@
 		)
 		(uuid "acc85dfc-b4db-4c26-be77-92374b427f5d")
 	)
+	(label "GND"
+		(at 307.34 184.15 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "adbd2dbf-90c9-4a1c-a42a-462afea82bdf")
+	)
 	(label "B_ML2_N"
 		(at 66.04 182.88 0)
 		(effects
@@ -11028,6 +11301,16 @@
 		)
 		(uuid "cb71b427-ca5c-4afd-aa31-3e090731b6dd")
 	)
+	(label "MB_RX"
+		(at 355.6 198.12 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "ce0a2db2-b3ce-4196-b149-cd0ca563ffe4")
+	)
 	(label "GND"
 		(at 223.52 156.21 0)
 		(effects
@@ -11188,6 +11471,16 @@
 		)
 		(uuid "e3aa4330-0e8b-4087-9a86-10d6afca4188")
 	)
+	(label "V5"
+		(at 283.21 184.15 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "e4721c54-3014-4933-ab22-af1c46874ef5")
+	)
 	(label "CC2"
 		(at 101.6 300.99 180)
 		(effects
@@ -11197,6 +11490,16 @@
 			(justify right bottom)
 		)
 		(uuid "e562da52-f67b-4c91-89c7-2f733639c0a0")
+	)
+	(label "B_HPD"
+		(at 307.34 198.12 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "e624e963-1be9-4b85-9701-ad094f32220e")
 	)
 	(label "A_ML0_P"
 		(at 157.48 53.34 180)
@@ -11777,6 +12080,81 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 336.55 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "07d30d7c-83df-47f4-bee4-3a9c874f6221")
+		(property "Reference" "TP3"
+			(at 336.55 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EN"
+			(at 336.55 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 336.55 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 336.55 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 336.55 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7db99af8-5c6b-437d-a4e2-b4feb2484e6f")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -12981,6 +13359,81 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 312.42 198.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "2dbc5d1b-0b1e-4b52-b7b3-182940895003")
+		(property "Reference" "TP7"
+			(at 312.42 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "B_HPD"
+			(at 312.42 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 312.42 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 312.42 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99255ce1-2345-48cf-b7f6-158ee1fc500f")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 334.01 293.37 0)
 		(unit 1)
@@ -14120,6 +14573,81 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 384.81 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "562471f6-aa08-4364-aaa8-a67e197b750a")
+		(property "Reference" "TP5"
+			(at 384.81 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MON_HPD"
+			(at 384.81 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 384.81 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 384.81 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 384.81 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50b296d0-339f-495c-a60a-77fee5a5d002")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 190.5 217.17 0)
 		(unit 1)
@@ -14558,6 +15086,81 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 288.29 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "661c965f-83be-4723-8f10-33fd7865a07c")
+		(property "Reference" "TP1"
+			(at 288.29 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "V5"
+			(at 288.29 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 288.29 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 288.29 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 288.29 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e83fbe08-f171-4420-86ba-196c6e1f52ea")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -15869,6 +16472,81 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 360.68 198.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "916cf8a2-6155-4cb5-988a-f6d5229a366a")
+		(property "Reference" "TP9"
+			(at 360.68 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MB_RX"
+			(at 360.68 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 360.68 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0ba9a178-c5ab-4dc0-8c96-f447c31fe5ab")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 508 140.97 0)
 		(unit 1)
@@ -16988,6 +17666,81 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 288.29 198.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "af0bfc29-17ea-482d-8914-e7a1050b582c")
+		(property "Reference" "TP6"
+			(at 288.29 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "A_HPD"
+			(at 288.29 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 288.29 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 288.29 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 288.29 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83ed2321-4957-4439-9c47-b46f5300455b")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 511.81 73.66 0)
 		(unit 1)
@@ -17210,6 +17963,81 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 360.68 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b7900c21-c5a4-4c38-b875-98bd3bebc073")
+		(property "Reference" "TP4"
+			(at 360.68 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HPD_EN"
+			(at 360.68 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 360.68 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 360.68 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91e6aaab-928f-47a7-8bfb-1072ff6c2936")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 553.72 91.44 0)
 		(unit 1)
@@ -17315,6 +18143,81 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 336.55 198.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "c1e0b0ba-9c56-47fa-8a2b-cb88d4c0486a")
+		(property "Reference" "TP8"
+			(at 336.55 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "STRAP8"
+			(at 336.55 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 336.55 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 336.55 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 336.55 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df6a5819-1c59-456f-8b53-1330fb0610f6")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -18380,7 +19283,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+		(property "Footprint" "Duo:Monitor_4Pad_P2.54mm"
 			(at 127 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -19052,6 +19955,81 @@
 			(project "link-gate-duo"
 				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
 					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 312.42 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "fc17c9e9-4705-4609-8483-1b8f8b98c3f1")
+		(property "Reference" "TP2"
+			(at 312.42 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 312.42 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 312.42 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 312.42 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b4c21e83-9303-421d-998b-20f8d44a55b4")
+		)
+		(instances
+			(project "link-gate-duo"
+				(path "/dd9a1bd6-0b72-45b0-8c59-a19827c119d8"
+					(reference "TP2")
 					(unit 1)
 				)
 			)

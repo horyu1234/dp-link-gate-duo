@@ -14,7 +14,7 @@ PC 두 대가 모니터 한 대를 공유한다. 선택하지 않은 PC에서는
 | 2 | [회로 구성과 부품 검토](duo/architecture.md) | MUX 비활성 상태, HPD 독립 제어 필요성, 포트별 핀 대응 확인 |
 | 3 | [시험 절차와 판정표](duo/validation.md) | 두 입력에서 실제 케이블 분리와 비교하고 링크 품질 기록 |
 
-[D04 KiCad 프로젝트](../duo/link-gate-duo.kicad_pro)와 [전체 배선표](duo/wiring.md)를 먼저 확인한다. D04에서 J4는 관측 전용이고 전원은 J5로 공급한다. [후보 BOM](duo/bom.csv)은 60개 실장 위치와 미실장 J4 한 곳을 포함한다. [랜드와 제조 조건](duo/footprints.md)을 확인한다. [4층 PCB 배치·배선과 DRC 결과](duo/pcb.md)를 확인한다. 펌웨어는 없다. 아래 그림은 선택 경로의 개요이며 공통 HPD만 U2를 추가로 거친다. DP 1.4 HBR3 및 전원 제거 시 분리 동작은 미검증이다.
+[D04 KiCad 프로젝트](../duo/link-gate-duo.kicad_pro)와 [전체 배선표](duo/wiring.md)를 먼저 확인한다. D04에서 J4와 TP1~TP9는 뒷면 관측 전용이고 전원은 J5로 공급한다. [후보 BOM](duo/bom.csv)은 60개 실장 위치와 뒷면 관측용 J4 및 TP1~TP9을 포함한다. [랜드와 제조 조건](duo/footprints.md)을 확인한다. [4층 PCB 배치·배선과 DRC 결과](duo/pcb.md)를 확인한다. 펌웨어는 없다. 아래 그림은 선택 경로의 개요이며 공통 HPD만 U2를 추가로 거친다. DP 1.4 HBR3 및 전원 제거 시 분리 동작은 미검증이다.
 
 ```text
 PC 1 ──    IN 1 ── A ┐

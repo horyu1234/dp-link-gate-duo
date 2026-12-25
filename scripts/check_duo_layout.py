@@ -76,7 +76,11 @@ def check_routes():
 def case_geometry():
     parts = {re.search(r'\(property "Reference" "([^"]+)"', f)[1]: f
              for f in blocks("footprint")}
-    check(len(parts) == 61, "component count")
+    check(len(parts) == 70, "component count")
+    for ref in ["J4", *(f"TP{i}" for i in range(1, 10))]:
+        count = 4 if ref == "J4" else 1
+        check(parts[ref].count('(layers "B.Cu" "B.Mask")') == count
+              and parts[ref].count('(pad "') == count and '(drill ' not in parts[ref], ref)
     for ref, pos, rot in (("J1", (25.75, 10.96), 180), ("J2", (47, 10.96), 180),
                           ("J3", (10.96, 29.25), -90), ("J5", (3.15, 68), -90)):
         check(local(parts[ref], "at") == pos and coords(parts[ref], "at")[2] == rot, ref)
