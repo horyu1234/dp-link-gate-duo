@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: AGPL-3.0-only
-"""Check the D06 pin map, assembly table and ERC with KiCad 10."""
+"""Check the D12 pin map, assembly table and ERC with KiCad 10."""
 import csv
 import json
 import subprocess
@@ -19,16 +19,25 @@ def expected_pins():
         for i, name in enumerate(nets.split(), 1):
             pins[f'{ref}.{i}'] = name
 
-    balls = ('B4 A4 B5 A5 B6 A6 A8 A9 H9 J9 J2',
-             'B8 B9 D8 D9 E8 E9 F8 F9 H6 J6 H3',
-             'B2 B1 D2 D1 E2 E1 F2 F1 H2 H1 J1')
+    # Passive paths cross P/N at both ends to preserve connector polarity.
+    assign('U1', 'MUX_EN SEL_RC SEL_RC C_ML0_P C_ML0_N C_ML1_P C_ML1_N '
+                 'C_ML2_P C_ML2_N C_ML3_P C_ML3_N A_HPD B_HPD C_HPD GND '
+                 'C_AUX_P A_AUX_P GND B_AUX_P B_ML3_N B_ML3_P B_ML2_N B_ML2_P '
+                 'B_ML1_N B_ML1_P B_ML0_N B_ML0_P A_ML3_N A_ML3_P A_ML2_N A_ML2_P '
+                 'A_ML1_N A_ML1_P A_ML0_N A_ML0_P V3V3 GND B_AUX_N A_AUX_N C_AUX_N GND')
+    assign('D40', 'VISO V3V3')
+    assign('R40', 'VBIAS VISO')
+    assign('R31', 'VBIAS GND')
+    for lane in range(4):
+        for offset, polarity in enumerate('PN'):
+            assign(f'R{32 + 2 * lane + offset}', f'C_ML{lane}_{polarity} VBIAS')
+            assign(f'C{18 + 2 * lane + offset}', f'MON_ML{lane}_{polarity} C_ML{lane}_{polarity}')
+    assign('C17', 'VBIAS GND')
     for i, port in enumerate('ABC'):
         pairs = [f'{port}_ML{lane}_{pol}' for lane in range(4) for pol in 'PN']
         pairs += [f'{port}_AUX_P', f'{port}_AUX_N', f'{port}_HPD']
-        for ball, net in zip(balls[i].split(), pairs):
-            pins['U1.' + ball] = net
         hpd = 'MON_HPD' if port == 'C' else pairs[-1]
-        data = pairs[:8] if i < 2 else pairs[7::-1]
+        data = pairs[:8] if i < 2 else ['MON_' + name[2:] for name in pairs[7::-1]]
         lanes = [f'{data[j]} GND {data[j+1]}' for j in range(0, 8, 2)]
         assign(f'J{i+1}', ' '.join(lanes) +
                f' {port}_CFG1 {port}_CFG2 {pairs[8]} GND {pairs[9]} {hpd} GND - GND GND GND GND')
@@ -36,17 +45,16 @@ def expected_pins():
             assign(f'R{22+2*i+j}', f'{port}_CFG{j+1} GND')
         assign(f'D{i+2}', f'- - {pairs[8]} GND {pairs[9]}')
         assign(f'D{i+6}', hpd + ' GND')
-    for net, group in [('V3V3', 'A2 J4'), ('GND', 'B3 C8 G2 G8 H4 H7 C2'),
-                       ('-', 'H8 J8 H5 J5 J3 J7'), ('MUX_EN', 'B7'), ('SEL_RC', 'A1')]:
-        for ball in group.split():
-            pins['U1.' + ball] = net
     assign('U2', 'HPD_LED GND C_HPD MON_HPD')
     assign('R20', 'HPD_EN HPD_LED')
     for i in range(24):
-        assign(f'D{9+i}', f'{"ABC"[i//8]}_ML{i%8//2}_{"PN"[i%2]} GND')
+        assign(f'D{9+i}', f'{("A", "B", "MON")[i//8]}_ML{i%8//2}_{"PN"[i%2]} GND')
     assign('U3', 'V3V3 EN LED1 LED2 LED_OFF KEY1 STRAP8 BOOT GND KEY2 MB_RX '
                  'OFF_IN USB_DM_M USB_DP_M HPD_EN STRAP2 SEL_B MUX_EN GND')
-    assign('U4', 'V3V3 V5_SW V5_SW GND BUCK_SW BST')
+    assign('R29', 'V3V3 BUCK_FB')
+    assign('R30', 'BUCK_FB GND')
+    assign('C16', 'V3V3 BUCK_FB')
+    assign('U4', 'BUCK_FB V5_SW V5_SW GND BUCK_SW BST')
     assign('R28', 'SEL_B SEL_RC')
     assign('C15', 'GND SEL_RC')
     assign('R21', 'KEY_OFF OFF_IN')
@@ -111,6 +119,18 @@ def verify(netlist):
     with (ROOT / 'docs/duo/bom.csv').open(encoding='utf-8-sig', newline='') as f:
         rows = list(csv.DictReader(f))
     parts = {row['Reference']: row for row in rows}
+    if (parts['U1']['MPN'], parts['U1']['LCSC Part']) != ('TMUXHS4612IRETT', 'C44538837'):
+        raise ValueError('Check D12 U1 sourcing and package')
+    for ref in range(31, 41):
+        row = parts[f'R{ref}']
+        expected_part = ('1k', 'C21190', '0603WAF1001T5E') if ref in (31, 40) else (
+            '10k', 'C473048', '0201WMF1002TEE')
+        if (row['Value'], row['LCSC Part'], row['MPN']) != expected_part:
+            raise ValueError(f'R{ref}: check common-port bias')
+    for ref in range(18, 26):
+        row = parts[f'C{ref}']
+        if (row['Value'], row['LCSC Part'], row['MPN']) != ('220n', 'C76936', 'GRM033R61A224KE90D'):
+            raise ValueError(f'C{ref}: check common-port coupling')
     if len(parts) != len(rows):
         raise ValueError('Duplicate BOM reference')
     for comp in netlist.findall('./components/comp'):

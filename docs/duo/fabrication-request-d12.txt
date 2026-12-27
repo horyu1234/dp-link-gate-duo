@@ -1,0 +1,55 @@
+LGD-DP2 REV D12 | JLCPCB FABRICATION AND ASSEMBLY REQUEST
+QUOTE AND CAM REVIEW. HOLD PRODUCTION UNTIL WRITTEN CUSTOMER APPROVAL.
+Quantity: 5 panels, 1 board per panel. Do not reuse data from earlier revisions.
+
+1. PCB
+- 4 layers, FR-4, ENIG, 1 oz outer copper, 0.5 oz inner copper.
+- Finished thickness 1.6 mm nominal, standard +/-10% accepted. The DP
+  connector drawing prefers 1.60 +/-0.05 mm, so report the expected value.
+- Stackup JLC04161H-3313, nominal um from top:
+  35 / 99.4 / 15.2 / 1265 / 15.2 / 99.4 / 35, plus solder mask.
+  F.Cu signal / In1.Cu GND / In2.Cu GND / B.Cu signal.
+- Impedance control: see impedance.csv. Main Link is 100 ohm differential
+  +/-10%. AUX and USB are report-only. Return calculated values before
+  production. Do not change trace width, gap or routing without approval.
+
+2. PANEL (see panel-drawing.pdf)
+- The Gerber is already a customer panel, 80 x 100 mm, 1 board of 66 x 80 mm.
+  Do not panelise again and do not add rails.
+- Routed slots and mouse bites only. No V-cut. No tabs at top or bottom.
+- 6 tabs, 9 NPTH 0.50 mm per tab at 0.75 mm pitch.
+- 4 NPTH 2.00 mm tooling holes, 3 top-side fiducials. Confirm their positions.
+- J1, J2 and J3 overhang the board by about 1.0 mm, J5 by about 0.6 mm,
+  the SW6 lever by about 0.9 mm and the U3 antenna by 5.55 mm. All remain
+  inside the panel slots.
+- Four 2.50 mm circles inside the board are routed mounting cut-outs.
+  They are only on the Edge.Cuts layer.
+
+3. HOLES
+- Plated slots: 0.60 x 2.20 and 0.60 x 1.70 mm finished on J1-J3, plus the
+  J5 shield slots. J6 holes 1.05 mm. Standard hole tolerances accepted.
+- U1 exposed pad has six 0.30 mm plated GND holes between paste windows.
+  U3 exposed pad has twelve 0.30 mm plated GND holes.
+  These are component pads in the design, so an automatic via filling option
+  may skip them. Standard process accepted: plated, open on top, tented on
+  the bottom. Filled and capped is preferred if offered at no redesign.
+  Report any solder wicking concern.
+
+4. ASSEMBLY
+- Standard PCBA, top side. 126 placements per panel, 40 part numbers.
+  J6 is through-hole and is installed last. Do not install J4 or TP1-TP9.
+- No substitutions. Report shortages before production.
+- U1 TMUXHS4612IRETT: WQFN, 0.40 mm pitch, 40 perimeter pads 0.45 x 0.20 mm,
+  exposed pad 1.70 x 4.50 mm. Four paste windows, about 55% of the pad area.
+  Confirm stencil thickness and apertures, and X-ray inspection.
+- 0201 parts: R32-R39 and C18-C25, pads 0.30 mm square on 0.50 mm centres.
+  D9-D32 DPL package, pads 0.25 x 0.30 mm on 0.43 mm centres.
+  Confirm stencil apertures.
+- CPL: mm, top view, origin at the PANEL lower-left corner, X right, Y up,
+  rotation counter-clockwise in KiCad convention. J1-J3, J6 and U3 use body
+  centres. Library rotation corrections have NOT been applied.
+- Return the final placement drawing. Check pin 1 of every polarised part
+  against placement-reference.csv, especially:
+  U1 pin 1 (35.650, 63.775), U2-U6, D1-D8, D40, LED1-LED3, D15 at 225 deg
+  and D16 at 45 deg. J1/J2 face up, J3/J5 face left, J6 and the SW6 lever
+  face right, and the U3 antenna faces down.

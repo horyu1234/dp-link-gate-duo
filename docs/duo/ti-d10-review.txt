@@ -1,0 +1,24 @@
+Subject: TMUXHS4412 and TMUX1574 powered-off limits in a DisplayPort switch
+
+We are reviewing a passive two-input DisplayPort switch with separately
+powered sources, monitor and board. Both muxes share a 3.3 V rail. All
+grounds are common. The board supply can be disconnected with both PCs
+and the monitor powered. No DP_PWR connection is used.
+
+1. TMUXHS4412IRUAR carries four Main Link pairs. D0-D3 P/N have individual
+10 kohm pulldowns to ground. DA/DB have no external DC bias on our PCB.
+RSVD has 4.7 kohm to ground. No series capacitors are fitted on this board.
+Please confirm acceptable single-ended voltages, maximum pin and supply
+injection currents, port-to-port leakage and any sequencing restrictions
+with VCC at zero, ramping or brownout. Are DA, DB and common D guaranteed
+isolated in these states? Is additional protection required with external
+AC coupling and a possible receiver bias? Please distinguish these limits
+from IHIZ specified with PD high and rated VCC.
+
+2. TMUX1574PWR switches AUX and HPD. PC ports are SxA/SxB and the monitor
+is on Dx. HPD has a normally open PhotoMOS on the common side. Please
+confirm powered-off leakage and supply injection limits when Dx is driven
+with Sx floating or driven, for terminal voltages from 0 to 3.6 V. What
+restrictions apply during supply ramps, particularly near VDD = 1.5 V?
+
+Please identify any conditions that require a different device or circuit.

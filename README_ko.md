@@ -12,9 +12,9 @@
 
 LGD-DP2 REV D06 · 케이스와 부품 실장 전 PCB의 설계 렌더링 / CAD renders of the enclosure and bare PCB
 
-> [D06 변경 사항과 남은 제작 조건](docs/duo/revision-d06.md) · HPD 개방과 AP63203 벅을 유지합니다.
+> [D12 변경 및 검증](docs/duo/revision-d12.md) · 모니터 쪽 AC 결합 커패시터와 U1 접지 홀을 추가하고 3313 적층으로 바꿨습니다. 패널과 제조 파일은 견적 요청용으로 준비했으며, 제조사 회신 전까지 생산 승인을 보류합니다. [발주 전 최종 검토](docs/duo/order-d12.md)
 >
-> **Link Gate Duo · LGD-DP2 · REV D06 · [KiCad 회로도](duo/link-gate-duo.kicad_sch)** — DP 2:1 MUX, 독립 HPD 게이트, ESP32-C3와 USB-C 전원·다운로드 회로를 포함합니다. [전체 배선](docs/duo/wiring.md), [후보 BOM](docs/duo/bom.csv), [풋프린트 검증](docs/duo/footprints.md)을 확인하세요. [4층 PCB](duo/link-gate-duo.kicad_pcb)의 배치·배선과 [정적 검사](docs/duo/pcb.md)를 마쳤습니다. 제작 검토와 실물 시험은 남아 있으며 펌웨어는 포함하지 않습니다. 루트 프로젝트와 발주 기록은 기존 1:1 보드용입니다.
+> **Link Gate Duo · LGD-DP2 · REV D12 · [KiCad 회로도](duo/link-gate-duo.kicad_sch)** — DP 2:1 MUX, 독립 HPD 게이트, ESP32-C3와 USB-C 전원·다운로드 회로를 포함합니다. [전체 배선](docs/duo/wiring.md), [후보 BOM](docs/duo/bom.csv), [풋프린트 검증](docs/duo/footprints.md)을 확인하세요. [4층 PCB](duo/link-gate-duo.kicad_pcb)의 배치·배선과 [정적 검사](docs/duo/pcb.md)를 마쳤습니다. 제작 검토와 실물 시험은 남아 있으며 펌웨어는 포함하지 않습니다. 루트 프로젝트와 발주 기록은 기존 1:1 보드용입니다.
 
 66×80mm 보드 오른쪽에 [비절연 RS-485 나사 단자대](docs/duo/control-options.md)와 120Ω 종단 스위치를 배치했습니다. 버스 끝에서 별도 종단이 없을 때만 SW6을 켭니다. Modbus RTU 펌웨어는 미구현입니다. DP 입력 두 개는 후면, 모니터 출력은 왼쪽입니다. [케이스 STEP·STL과 조립 안내](mechanical/README.md), [케이스 기준 도면](docs/duo/enclosure.dxf)과 [4K 60Hz 필수 시험](docs/duo/validation.md)을 확인하세요. 실물 성능은 아직 검증하지 않았습니다.
 
@@ -43,7 +43,7 @@ PC 2 ───── IN 2 ──┘        │
 ## 설계 후보와 검증 순서
 
 1. **분리 조건 확인.** [기존 HDMI 관찰과 DP 비교 시험](docs/link-control.md)을 바탕으로 1:1 보드에서 HPD 단독 개방과 AUX 동시 차단을 비교합니다. Windows와 macOS에서 실제 케이블 분리 시의 화면 목록·배치와 대조합니다.
-2. **격리 검증.** [TI HD3SS214](https://www.ti.com/lit/ds/symlink/hd3ss214.pdf) 한 개와 AQY212GS PhotoMOS 공통 HPD 게이트를 사용합니다. OE 비활성화와 무전원 상태를 따로 시험해 누설·역급전·순간 재연결을 확인합니다.
+2. **격리 검증.** 공통 HPD에는 AQY212GS PhotoMOS를 유지했습니다. MUX_EN LOW와 무전원 상태에서 누설·역급전·순간 재연결을 따로 확인합니다. 외부 기기 연결 전 U1의 무전원 허용 조건을 TI에 확인해야 합니다.
 3. **두 입력의 링크 품질 확인.** USB-C 5V 전원, 4층 PCB와 JLCPCB 조립을 목표로 합니다. 두 경로 모두에서 DP 1.4 HBR3(8.1Gbps/lane × 4) 협상과 반복 전환 후 해상도·주사율·HDR·VRR 복구를 확인합니다.
 4. **제어 기능 구현.** ESP32-C3에 연결한 선택·OFF 버튼 3개와 상태 LED 3개를 시험합니다. Wi-Fi 없이도 버튼으로 전환하고, 이후 MQTT·REST API와 Home Assistant 연동을 추가할 계획입니다.
 

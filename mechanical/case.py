@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-"""LGD-DP2 D06 fit prototype. PCB top is Z=0, front is negative Y. All units mm."""
+"""LGD-DP2 D10 fit prototype. PCB top is Z=0, front is negative Y. All units mm."""
 from pathlib import Path
 import sys
 import cadquery as cq
@@ -109,7 +109,7 @@ for key, solid in parts.items():
     for env in ports + [box(31, 75.55, 18, 20, 0, 3.5)]:
         clear(solid, env, key+" component")
     if key.startswith("key"):
-        for dz in (-.35, 0, .5):
+        for dz in (-.35, -.30, -.05, 0, .05, .5):
             clear(solid.translate((0, 0, dz)), lid, key+" stroke")
 clear(base, lid, "seam")
 

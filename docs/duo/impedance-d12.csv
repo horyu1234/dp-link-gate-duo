@@ -1,0 +1,7 @@
+Signal,Net pattern,Target ohms differential,Tolerance,Layer,Reference,Trace width mm,Main edge gaps mm,Instructions
+DP Main Link A,/A_ML[0-3]_[PN],100,+/-10%,F.Cu,In1.Cu,0.130 where the gap is below about 0.2 / 0.145 / 0.1552 at connectors,0.17-0.22 / 0.26 / 0.43 / 0.69,Width changes with gap on purpose. Report value for each combination. No signal vias.
+DP Main Link B,/B_ML[0-3]_[PN],100,+/-10%,F.Cu,In1.Cu,0.130 where the gap is below about 0.2 / 0.145 / 0.1552 at connectors,0.17-0.19 / 0.26 / 0.41 / 1.03,As above.
+DP Main Link C,/C_ML[0-3]_[PN],100,+/-10%,F.Cu,In1.Cu,0.130 / 0.145 beside capacitors,0.15 / 0.17,U1 to C18-C25. Ignore capacitor and resistor lands.
+DP Main Link MON,/MON_ML[0-3]_[PN],100,+/-10%,F.Cu,In1.Cu,0.130 / 0.145 and 0.1552 at connector,0.17,C18-C25 to J3. Ignore capacitor and ESD lands.
+DP AUX,/[ABC]_AUX_[PN],100,Report only,F.Cu / B.Cu,In1.Cu / In2.Cu,0.150 / 0.135,Not constant,Low speed and loosely coupled. Do not adjust geometry.
+USB 2.0 Full Speed,/USB_D[PM] and /USB_D[PM]_M,90,Report only,F.Cu,In1.Cu,0.150,Not constant,12 Mbps. Do not adjust geometry.

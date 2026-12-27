@@ -33,17 +33,17 @@ def check_project():
     project = json.loads((Path(__file__).resolve().parents[1] /
                           "duo/link-gate-duo.kicad_pro").read_text())
     rules = project["board"]["design_settings"]["rules"]
-    check(rules["min_track_width"] == .08 and rules["min_hole_clearance"] == .2,
-          "D06 routing constraints changed")
+    check(rules["min_track_width"] == .1 and rules["min_hole_clearance"] == .2,
+          "D12 routing constraints changed")
     settings = project["net_settings"]
     classes = {item["name"]: item["clearance"] for item in settings["classes"]}
     check(classes == {"Default": .2, "Signal": .15, "Power": .15, "DP": .13},
-          "D06 clearance classes changed")
+          "D12 clearance classes changed")
     patterns = {item["pattern"]: item["netclass"] for item in settings["netclass_patterns"]}
     for name, keys in {
         "DP": "*ML?_?",
         "Power": "/V3V3 /V5 /V5_SW /VBUS /BUCK_SW",
-        "Signal": "/GND /EN /BOOT /*AUX* /*HPD* /MUX_EN /SEL_B /SEL_RC /USB* /STRAP* /KEY* /LED* /AN* /CC* /BST /MB_* /RS_*",
+        "Signal": "/GND /EN /BOOT /*AUX* /*HPD* /MUX_EN /VBIAS /VISO /SEL_B /SEL_RC /USB* /STRAP* /KEY* /LED* /AN* /CC* /BST /MB_* /RS_*",
     }.items():
         for key in keys.split():
             check(patterns.get(key) == name, f"Unexpected class for {key}")
@@ -61,8 +61,11 @@ def check_routes():
                 if "_ML" in net:
                     check('(layer "F.Cu")' in item, net)
                 length[net] += math.dist(coords(item, "start"), coords(item, "end"))
-    for group in "ABC":
+    # C18-C25 split each common-port line into MON (J3 side) and C (U1 side).
+    for group in ("A", "B", "C", "MON"):
         for pair in ("ML0", "ML1", "ML2", "ML3", "AUX"):
+            if group == "MON" and pair == "AUX":
+                continue
             name = f"/{group}_{pair}"
             nets = [name + suffix for suffix in ("_P", "_N")]
             p, n = (length[net] for net in nets)
@@ -71,12 +74,16 @@ def check_routes():
             check(aux or max(p, n) <= 25, name)
             check(all(vias[net] == (2 if aux else 0) for net in nets), name)
             print(f"{name} P {p:.4f} N {n:.4f} delta {abs(p-n):.4f} mm")
+    for lane in range(4):
+        p, n = (length[f"/MON_ML{lane}_{pol}"] + length[f"/C_ML{lane}_{pol}"] for pol in "PN")
+        check(max(p, n) <= 25 and abs(p - n) <= 0.127, f"J3 to U1 ML{lane}")
+        print(f"J3 to U1 ML{lane} P {p:.4f} N {n:.4f} delta {abs(p-n):.4f} mm")
 
 
 def case_geometry():
     parts = {re.search(r'\(property "Reference" "([^"]+)"', f)[1]: f
              for f in blocks("footprint")}
-    check(len(parts) == 113, "component count")
+    check(len(parts) == 136, "component count")
     for ref in ["J4", *(f"TP{i}" for i in range(1, 10))]:
         count = 4 if ref == "J4" else 1
         check(parts[ref].count('(layers "B.Cu" "B.Mask")') == count
@@ -100,6 +107,14 @@ def case_geometry():
     check(markers["J6"] == (62.6, 28.5), "RS485 exit")
     for i, x in enumerate((13, 33, 53), 1):
         check(markers[f"SW{i}"] == (x, 46.5) and markers[f"LED{i}"] == (x, 40.5), "panel")
+    for i in range(1, 6):
+        switch = parts[f"SW{i}"]
+        check('(footprint "Duo:TS-1187A-B-A-B"' in switch and
+              len(coords(switch, "at")) == 2, f"SW{i} footprint or orientation")
+        pads = re.findall(r'\(pad "([12])" smd rect(.*?)\n\t\t\)', switch, re.S)
+        check({(pin, coords(pad, "at"), coords(pad, "size")) for pin, pad in pads} ==
+              {(pin, (x, y), (1, .75)) for x in (-3, 3)
+               for pin, y in [("1", -1.875), ("2", 1.875)]}, f"SW{i} contact rows")
     check(markers["SW4"] == (55, 73) and markers["SW5"] == (55, 64), "service")
     check(markers["SW6"] == (63.95, 20.65) and coords(parts["SW6"], "at")[2] == 90, "termination")
     return lines, holes, markers

@@ -1,9 +1,14 @@
 (version 1)
 (rule "DP pair trace"
  (condition "A.NetName == '*ML?_?'")
- (constraint track_width (min 0.08mm) (max 0.1552mm))
+ (constraint track_width (min 0.125mm) (max 0.1552mm)))
+(rule "Direct ML on B and C ports"
+ (condition "A.NetName == '/B_ML?_?' || A.NetName == '/C_ML?_?' || A.NetName == '/MON_ML?_?'")
  (constraint via_count (max 0)))
-(rule "U1 ZXH local pad escape"
+(rule "Port A direct"
+ (condition "A.NetName == '/A_ML?_?'")
+ (constraint via_count (max 0)))
+(rule "U1 RET0040 local pad escape"
  (condition "A.Type == 'Pad' && A.memberOfFootprint('U1') && B.Type == 'Track'")
  (constraint clearance (min 0.10mm)))
 (rule "Main Link matched pairs"

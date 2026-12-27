@@ -1,0 +1,8 @@
+(footprint "C_0201_AC" (version 20260206)(generator pcbnew)(layer "F.Cu")(attr smd)
+(property "Reference" "REF**" (at 0 -1.2)(layer "F.SilkS")(hide yes)(effects(font(size 0.7 0.7)(thickness 0.12))))
+(property "Value" "C_0201_AC" (at 0 1.2)(layer "F.Fab")(hide yes)(effects(font(size 0.7 0.7)(thickness 0.12))))
+(fp_rect(start -0.3 -0.15)(end 0.3 0.15)(stroke(width 0.05)(type default))(fill no)(layer "F.Fab"))
+(fp_rect(start -0.475 -0.25)(end 0.475 0.25)(stroke(width 0.05)(type default))(fill no)(layer "F.CrtYd"))
+(pad "1" smd roundrect(at -0.25 0)(size 0.3 0.3)(layers "F.Cu" "F.Paste" "F.Mask")(roundrect_rratio 0.15))
+(pad "2" smd roundrect(at 0.25 0)(size 0.3 0.3)(layers "F.Cu" "F.Paste" "F.Mask")(roundrect_rratio 0.15))
+)

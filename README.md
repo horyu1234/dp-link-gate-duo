@@ -12,9 +12,9 @@
 
 LGD-DP2 REV D06 · CAD renders of the enclosure and bare PCB / 케이스와 부품 실장 전 PCB의 설계 렌더링
 
-> [D06 changes and outstanding checks](docs/duo/revision-d06.md) · HPD remains floating when open. The AP63203 buck is retained.
+> [D12 changes and verification](docs/duo/revision-d12.md) · Adds AC-coupling capacitors on the monitor side, ground holes under U1 and the 3313 stackup. The assembly panel and manufacturing files are ready for quotation. Production approval is on hold pending manufacturer review. [Final pre-order review (Korean)](docs/duo/order-d12.md)
 >
-> **Link Gate Duo · LGD-DP2 · REV D06 · [KiCad schematic](duo/link-gate-duo.kicad_sch)** — 2:1 DP switch, separate HPD gate, ESP32-C3 and USB-C power/programming. See [wiring](docs/duo/wiring.md), [candidate BOM](docs/duo/bom.csv) and [footprint checks](docs/duo/footprints.md). The [routed four-layer PCB](duo/link-gate-duo.kicad_pcb) passed [static checks](docs/duo/pcb.md). Fabrication review and hardware testing are pending. Firmware is not included. The root project and order history cover the older 1:1 board.
+> **Link Gate Duo · LGD-DP2 · REV D12 · [KiCad schematic](duo/link-gate-duo.kicad_sch)** — 2:1 DP switch, separate HPD gate, ESP32-C3 and USB-C power/programming. See [wiring](docs/duo/wiring.md), [candidate BOM](docs/duo/bom.csv) and [footprint checks](docs/duo/footprints.md). The [routed four-layer PCB](duo/link-gate-duo.kicad_pcb) passed [static checks](docs/duo/pcb.md). Fabrication review and hardware testing are pending. Firmware is not included. The root project and order history cover the older 1:1 board.
 
 The 66 × 80 mm board includes a [non-isolated RS-485 screw terminal](docs/duo/control-options.md) and a switchable 120 Ω terminator. Set SW6 to ON only at a bus end without another terminator. Modbus RTU firmware is pending. Both DP inputs face the rear. The monitor output faces left. See the [case STEP and STL files](mechanical/README.md), [enclosure drawing](docs/duo/enclosure.dxf) and [mandatory 4K60 tests](docs/duo/validation.md). 4K60 remains unverified.
 
@@ -43,7 +43,7 @@ Each change passes through OFF before the new input connects. Both inputs should
 ## Design candidates and validation plan
 
 1. **Establish what triggers removal.** Use the [HDMI observations and DP test plan](docs/link-control.md) to compare opening HPD alone with blocking both HPD and AUX on the 1:1 board. Compare active displays and desktop layout against a physical unplug on Windows and macOS.
-2. **Verify isolation.** D06 pairs one [TI HD3SS214](https://www.ti.com/lit/ds/symlink/hd3ss214.pdf) with a normally open AQY212GS PhotoMOS on the shared HPD path. Check leakage, backfeed and transient reconnections with OE disabled and again with power removed.
+2. **Verify isolation.** D12 retains the AQY212GS PhotoMOS on the shared HPD path. Check leakage, backfeed and transient reconnections with MUX_EN low and again with power removed. Confirm U1 power-off limits with TI before connecting external sources.
 3. **Test both signal paths.** Target USB-C 5V power, a four-layer PCB and JLCPCB assembly. Verify DP 1.4 HBR3 negotiation at 8.1Gbps per lane across four lanes on each input. Check resolution, refresh rate, HDR and VRR recovery after repeated switching.
 4. **Add controls.** Test the three selection and OFF controls and status LEDs wired to the ESP32-C3. Keep local switching available without Wi-Fi, then add MQTT, a REST API and Home Assistant integration.
 
