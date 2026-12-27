@@ -10,7 +10,7 @@
 | **PCB 앞면** | **PCB 뒷면** |
 | ![PCB 앞면](docs/duo/pcb-top.png) | ![PCB 뒷면](docs/duo/pcb-bottom.png) |
 
-LGD-DP2 REV D06 · 케이스와 부품 실장 전 PCB의 설계 렌더링 / CAD renders of the enclosure and bare PCB
+LGD-DP2 · D12 케이스와 D06 미실장 PCB 렌더링
 
 > [D12 변경 및 검증](docs/duo/revision-d12.md) · 모니터 쪽 AC 결합 커패시터와 U1 접지 홀을 추가하고 3313 적층으로 바꿨습니다. 패널과 제조 파일은 견적 요청용으로 준비했으며, 제조사 회신 전까지 생산 승인을 보류합니다. [발주 전 최종 검토](docs/duo/order-d12.md)
 >

@@ -10,7 +10,7 @@
 | **PCB front** | **PCB back** |
 | ![PCB front](docs/duo/pcb-top.png) | ![PCB back](docs/duo/pcb-bottom.png) |
 
-LGD-DP2 REV D06 · CAD renders of the enclosure and bare PCB / 케이스와 부품 실장 전 PCB의 설계 렌더링
+LGD-DP2 · D12 enclosure / D06 bare PCB
 
 > [D12 changes and verification](docs/duo/revision-d12.md) · Adds AC-coupling capacitors on the monitor side, ground holes under U1 and the 3313 stackup. The assembly panel and manufacturing files are ready for quotation. Production approval is on hold pending manufacturer review. [Final pre-order review (Korean)](docs/duo/order-d12.md)
 >
